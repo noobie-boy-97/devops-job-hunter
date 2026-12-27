@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T05:41:04+00:00",
+  "updated_at": "2026-12-27T09:28:35+00:00",
   "jobs": {
     "2981bb0c7ac8d692": {
       "id": "2981bb0c7ac8d692",
@@ -26,7 +26,7 @@
       "posted_at": "2026-12-16T16:37:54+00:00",
       "discovered_at": "2026-12-21T17:09:59+00:00",
       "updated_at": "2026-12-21T17:09:59+00:00",
-      "last_seen_at": "2026-12-27T05:34:02+00:00",
+      "last_seen_at": "2026-12-27T09:28:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -38809,7 +38809,7 @@
       "posted_at": "2026-12-15T09:51:46+00:00",
       "discovered_at": "2026-12-21T18:21:52+00:00",
       "updated_at": "2026-12-26T02:22:01+00:00",
-      "last_seen_at": "2026-12-27T05:34:02+00:00",
+      "last_seen_at": "2026-12-27T09:28:27+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'Send your resume' next to mathiyazhagan.chinnadurai@innovasolutions.com",
@@ -46996,7 +46996,7 @@
       "posted_at": "2026-12-03T17:14:00+00:00",
       "discovered_at": "2026-12-22T03:34:01+00:00",
       "updated_at": "2026-12-24T05:02:51+00:00",
-      "last_seen_at": "2026-12-27T05:34:02+00:00",
+      "last_seen_at": "2026-12-27T09:28:27+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'share resume' next to srinivas.tholem@connectedxinc.com",
@@ -78578,7 +78578,7 @@
       "posted_at": "2026-12-11T06:52:51+00:00",
       "discovered_at": "2026-12-27T05:34:02+00:00",
       "updated_at": "2026-12-27T05:34:02+00:00",
-      "last_seen_at": "2026-12-27T05:34:02+00:00",
+      "last_seen_at": "2026-12-27T09:28:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -78646,8 +78646,8 @@
       "company": "Unknown company",
       "location": "USA",
       "work_mode": "remote",
-      "experience_text": null,
-      "exp_min": null,
+      "experience_text": "12+ Years",
+      "exp_min": 12.0,
       "exp_max": null,
       "skills": [
         "AWS"
@@ -78661,8 +78661,8 @@
       "posting_id": "linkedin:7538355606836056064",
       "posted_at": "2026-12-14T21:33:52+00:00",
       "discovered_at": "2026-12-27T05:34:02+00:00",
-      "updated_at": "2026-12-27T05:34:02+00:00",
-      "last_seen_at": "2026-12-27T05:34:02+00:00",
+      "updated_at": "2026-12-27T09:28:27+00:00",
+      "last_seen_at": "2026-12-27T09:28:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -78672,7 +78672,7 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 59,
+        "score": 56,
         "category": "Reject",
         "primary": false,
         "matched_skills": [
@@ -78681,27 +78681,25 @@
         "missing_skills": [],
         "matched_certifications": [],
         "missing_certifications": [],
-        "explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; experience requirement not stated; remote but restricted (Remote (USA)",
-        "gaps": "senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+        "explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 12+ yrs (candidate 3.4); remote but restricted (Remote (USA)",
+        "gaps": "needs 12+ yrs (candidate 3.4); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
         "breakdown": {
           "title": 1.0,
           "skills": 0.5,
           "cloud": 1.0,
-          "experience": 0.5,
+          "experience": 0.0,
           "seniority": 0.65,
           "location": 0.15,
           "projects": 0.0,
           "certifications": 0.7
         },
-        "caps_applied": [
-          "capped at 59: location not open to the candidate (remote but restricted (Remote (USA))"
-        ],
+        "caps_applied": [],
         "closest_target_role": "AWS DevOps Engineer",
         "filter_reasons": [
           "classification NO_EMAIL_FOUND",
           "no verified recruiter email",
           "no saved evidence sentence",
-          "match score 59 < 60"
+          "match score 56 < 60"
         ],
         "apply_link": false
       },
@@ -99243,6 +99241,176 @@
       "evidence_type": "api_description",
       "engagement": "job",
       "contact": {}
+    },
+    "a5c8105f637f8cf3": {
+      "id": "a5c8105f637f8cf3",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Kubernetes Engineer",
+      "company": "Harvinder Ghotra ...",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "Kubernetes"
+      ],
+      "certifications": [],
+      "description": "Kubernetes Engineer Job Opening | Harvinder Ghotra ...\nKubernetes Engineer Job Opening. If you love Kubernetes, enjoy building infrastructure components, If you know Kubernetes and DevOps, understand LLM ...",
+      "original_url": "https://www.linkedin.com/posts/ghotra_weve-been-quietly-cooking-for-a-while-and-activity-7540433150666186752-LfQh",
+      "linkedin_url": "https://www.linkedin.com/posts/ghotra_weve-been-quietly-cooking-for-a-while-and-activity-7540433150666186752-LfQh",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7540433150666186752",
+      "posted_at": "2026-12-20T15:09:17+00:00",
+      "discovered_at": "2026-12-27T09:28:27+00:00",
+      "updated_at": "2026-12-27T09:28:27+00:00",
+      "last_seen_at": "2026-12-27T09:28:27+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 67,
+        "category": "Moderate Match",
+        "primary": false,
+        "matched_skills": [
+          "Kubernetes"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: Kubernetes; title close to 'Kubernetes Engineer'; experience requirement not stated; location not stated",
+        "gaps": "full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.708,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.5,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Kubernetes Engineer",
+        "filter_reasons": [
+          "classification NO_EMAIL_FOUND",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "beecec1e239f429c13eff5824134ac95648f56b4",
+        "posting_id": "a5c8105f637f8cf3851695af6a051d62288049fa",
+        "company_title": "c8e0e0cdcf002970ec745b1470cbbe177edba56d",
+        "description": "4f8b34de20b953b62c16cc2c1c450d340c72539e"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/ghotra_weve-been-quietly-cooking-for-a-while-and-activity-7540433150666186752-LfQh"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "ef88452907d2c0c0": {
+      "id": "ef88452907d2c0c0",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "SENIOR AWS DevOps ENGINEER",
+      "company": "Unknown company",
+      "location": "Remote",
+      "work_mode": "remote",
+      "experience_text": "10+ years",
+      "exp_min": 10.0,
+      "exp_max": null,
+      "skills": [
+        "AWS"
+      ],
+      "certifications": [],
+      "description": "Senior AWS DevOps Engineer Cleveland OH Remote ...\nWE ARE HIRING – SENIOR AWS DEVOPS ENGINEER. Need 10+ years Profiles only. Max rate - $53/hr on C2C … please reach me on 408-335-6231",
+      "original_url": "https://www.linkedin.com/posts/followprakash_work-hiring-awsjobs-activity-7539404356484448256-iOZz",
+      "linkedin_url": "https://www.linkedin.com/posts/followprakash_work-hiring-awsjobs-activity-7539404356484448256-iOZz",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7539404356484448256",
+      "posted_at": "2026-12-17T19:01:13+00:00",
+      "discovered_at": "2026-12-27T09:28:27+00:00",
+      "updated_at": "2026-12-27T09:28:27+00:00",
+      "last_seen_at": "2026-12-27T09:28:27+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 59,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "AWS"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 10+ yrs (candidate 3.4); remote",
+        "gaps": "needs 10+ yrs (candidate 3.4); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.5,
+          "cloud": 1.0,
+          "experience": 0.0,
+          "seniority": 0.65,
+          "location": 1.0,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [
+          "capped at 59: needs 10+ yrs, candidate has 3.4"
+        ],
+        "closest_target_role": "AWS DevOps Engineer",
+        "filter_reasons": [
+          "no contact method (email, LinkedIn DM or WhatsApp) in the post",
+          "match score 59 < 60"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "71fca575008dc88353001f9d4d9ed4c985ccd32e",
+        "posting_id": "ef88452907d2c0c069cc212b14c18e450c2d6232",
+        "description": "6fe4d688def6da4dfa7539d7828ef82a4416d59f"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/followprakash_work-hiring-awsjobs-activity-7539404356484448256-iOZz"
+      ],
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2026-12-27T09:28:35+00:00"
+      },
+      "evidence_type": "search_snippet",
+      "engagement": "freelance",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false
+      }
     }
   }
 }
