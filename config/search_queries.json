@@ -280,7 +280,78 @@
       "description": "Company career pages. type: greenhouse | lever | ashby | html. html pages are read via schema.org JobPosting JSON-LD and robots.txt is honoured.",
       "min_interval_minutes": 360,
       "max_links_per_page": 15,
-      "companies": [],
+      "companies": [
+        {
+          "company": "Okta",
+          "type": "greenhouse",
+          "board": "okta"
+        },
+        {
+          "company": "Zscaler",
+          "type": "greenhouse",
+          "board": "zscaler"
+        },
+        {
+          "company": "MongoDB",
+          "type": "greenhouse",
+          "board": "mongodb"
+        },
+        {
+          "company": "Stripe",
+          "type": "greenhouse",
+          "board": "stripe"
+        },
+        {
+          "company": "HackerRank",
+          "type": "greenhouse",
+          "board": "hackerrank"
+        },
+        {
+          "company": "Netskope",
+          "type": "greenhouse",
+          "board": "netskope"
+        },
+        {
+          "company": "JFrog",
+          "type": "greenhouse",
+          "board": "jfrog"
+        },
+        {
+          "company": "Sumo Logic",
+          "type": "greenhouse",
+          "board": "sumologic"
+        },
+        {
+          "company": "Fivetran",
+          "type": "greenhouse",
+          "board": "fivetran"
+        },
+        {
+          "company": "GitLab",
+          "type": "greenhouse",
+          "board": "gitlab"
+        },
+        {
+          "company": "Twilio",
+          "type": "greenhouse",
+          "board": "twilio"
+        },
+        {
+          "company": "Databricks",
+          "type": "greenhouse",
+          "board": "databricks"
+        },
+        {
+          "company": "Rubrik",
+          "type": "greenhouse",
+          "board": "rubrik"
+        },
+        {
+          "company": "Elastic",
+          "type": "greenhouse",
+          "board": "elastic"
+        }
+      ],
       "_example_companies": [
         {
           "company": "Example Co",
@@ -302,7 +373,8 @@
           "type": "html",
           "url": "https://careers.example.com/jobs"
         }
-      ]
+      ],
+      "_note": "Greenhouse public job-board API; boards picked 27 Dec for DevOps/SRE hiring in India or remote. Add more as {company,type,board}."
     }
   },
   "excluded_job_types": [
