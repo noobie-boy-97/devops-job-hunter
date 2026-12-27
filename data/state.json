@@ -53,11 +53,11 @@
       "last_count": 236
     },
     "career_pages": {
-      "last_run": "2026-12-27T05:34:02+00:00",
-      "last_success": "2026-12-27T05:34:02+00:00",
+      "last_run": "2026-12-27T05:40:29+00:00",
+      "last_success": "2026-12-27T05:40:29+00:00",
       "last_status": "ok",
       "last_error": null,
-      "last_count": 0
+      "last_count": 287
     },
     "linkedin_freelance": {
       "last_run": "2026-12-27T05:33:08+00:00",
@@ -2773,8 +2773,37 @@
         "configured": true,
         "deferred": 0
       }
+    },
+    {
+      "started_at": "2026-12-27T05:40:29+00:00",
+      "finished_at": "2026-12-27T05:41:04+00:00",
+      "postings": 287,
+      "sources": {
+        "career_pages": {
+          "status": "ok",
+          "postings": 287,
+          "seconds": 19.9
+        }
+      },
+      "jobs": {
+        "new": 197,
+        "updated": 90,
+        "unchanged": 0,
+        "classifications": {
+          "EXTERNAL_ATS_ONLY": 285,
+          "EXPIRED_OR_CLOSED": 2
+        }
+      },
+      "primary_jobs": 44,
+      "notifications": {
+        "sent": 11,
+        "failed": 0,
+        "skipped": 0,
+        "configured": true,
+        "deferred": 0
+      }
     }
   ],
-  "last_run": "2026-12-27T05:37:21+00:00",
-  "last_successful_scan": "2026-12-27T05:37:21+00:00"
+  "last_run": "2026-12-27T05:40:29+00:00",
+  "last_successful_scan": "2026-12-27T05:40:29+00:00"
 }
