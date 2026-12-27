@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T23:05:50+00:00",
+  "updated_at": "2026-12-27T02:35:46+00:00",
   "jobs": {
     "2981bb0c7ac8d692": {
       "id": "2981bb0c7ac8d692",
@@ -26,7 +26,7 @@
       "posted_at": "2026-12-16T16:37:54+00:00",
       "discovered_at": "2026-12-21T17:09:59+00:00",
       "updated_at": "2026-12-21T17:09:59+00:00",
-      "last_seen_at": "2026-12-26T23:05:33+00:00",
+      "last_seen_at": "2026-12-27T02:35:39+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -7301,7 +7301,7 @@
       "posted_at": "2026-12-21T14:47:07+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-25T09:32:56+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:40+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/catapult-sports/senior-devops-engineer-cologne-8269)"
@@ -8320,7 +8320,7 @@
       "posted_at": "2026-12-21T09:31:29+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-26T02:22:01+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:40+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-platform-engineer-basel-173766)"
@@ -10653,7 +10653,7 @@
       "posted_at": "2026-12-18T12:31:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-26T19:44:32+00:00",
+      "last_seen_at": "2026-12-27T02:35:41+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-25128)"
@@ -11751,7 +11751,7 @@
       "posted_at": "2026-12-18T12:31:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-26T19:44:32+00:00",
+      "last_seen_at": "2026-12-27T02:35:41+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/cloud-and-platform-engineer-zurich-261365)"
@@ -11842,7 +11842,7 @@
       "posted_at": "2026-12-18T12:31:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-26T19:44:32+00:00",
+      "last_seen_at": "2026-12-27T02:35:41+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-infrastructure-engineer-bern-122345)"
@@ -44265,7 +44265,7 @@
       "posted_at": "2026-12-12T05:43:00+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-24T05:02:51+00:00",
+      "last_seen_at": "2026-12-27T02:35:39+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -51532,8 +51532,8 @@
       "posting_id": "arbeitnow:senior-cloud-developer-bonn-371389",
       "posted_at": "2026-12-22T18:31:32+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
-      "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "updated_at": "2026-12-27T02:35:39+00:00",
+      "last_seen_at": "2026-12-27T02:35:39+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-cloud-developer-bonn-371389)"
@@ -51591,7 +51591,8 @@
         "arbeitnow"
       ],
       "urls_seen": [
-        "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-cloud-developer-bonn-371389"
+        "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-cloud-developer-bonn-371389",
+        "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-cloud-developer-bonn-226571"
       ],
       "notification": {},
       "evidence_type": "api_description",
@@ -51624,8 +51625,8 @@
       "posting_id": "arbeitnow:remote-cloud-platform-engineer-betrieb-bonn-486301",
       "posted_at": "2026-12-22T18:31:32+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
-      "updated_at": "2026-12-25T09:33:03+00:00",
-      "last_seen_at": "2026-12-26T23:05:44+00:00",
+      "updated_at": "2026-12-27T02:35:39+00:00",
+      "last_seen_at": "2026-12-27T02:35:39+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-486301)"
@@ -51679,7 +51680,8 @@
       ],
       "urls_seen": [
         "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-486301",
-        "https://himalayas.app/companies/virtual7-gmbh/jobs/cloud-platform-engineer-betrieb-m-w-d"
+        "https://himalayas.app/companies/virtual7-gmbh/jobs/cloud-platform-engineer-betrieb-m-w-d",
+        "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-395908"
       ],
       "notification": {},
       "evidence_type": "api_description",
@@ -51714,8 +51716,8 @@
       "posting_id": "arbeitnow:remote-senior-cloud-software-engineer-bonn-218839",
       "posted_at": "2026-12-22T18:31:32+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
-      "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-23T17:54:52+00:00",
+      "updated_at": "2026-12-27T02:35:39+00:00",
+      "last_seen_at": "2026-12-27T02:35:39+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-218839)"
@@ -51772,7 +51774,8 @@
         "arbeitnow"
       ],
       "urls_seen": [
-        "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-218839"
+        "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-218839",
+        "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-115614"
       ],
       "notification": {},
       "evidence_type": "api_description",
@@ -54770,7 +54773,7 @@
       "posted_at": "2026-12-23T08:30:51+00:00",
       "discovered_at": "2026-12-23T10:58:04+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-26T19:44:32+00:00",
+      "last_seen_at": "2026-12-27T02:35:41+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/senior-net-software-engineer-aws-bern-291503)"
@@ -55581,7 +55584,7 @@
       "posted_at": "2026-12-23T11:00:41+00:00",
       "discovered_at": "2026-12-23T12:54:41+00:00",
       "updated_at": "2026-12-23T12:54:41+00:00",
-      "last_seen_at": "2026-12-26T19:44:32+00:00",
+      "last_seen_at": "2026-12-27T02:35:41+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/data-engineer-azure-databricks-data-lakehouse-zurich-448388)"
@@ -55666,7 +55669,7 @@
       "posted_at": "2026-12-23T11:00:41+00:00",
       "discovered_at": "2026-12-23T12:54:41+00:00",
       "updated_at": "2026-12-23T12:54:41+00:00",
-      "last_seen_at": "2026-12-26T19:44:32+00:00",
+      "last_seen_at": "2026-12-27T02:35:41+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/upgreat-ag/systems-engineer-it-operations-80-100-m-w-bern-429952)"
@@ -56971,7 +56974,7 @@
       "posted_at": "2026-12-23T15:31:34+00:00",
       "discovered_at": "2026-12-23T17:54:51+00:00",
       "updated_at": "2026-12-23T17:54:51+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:40+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/oepfelbaum-it-management-ag/senior-devops-engineer-zurich-22801)"
@@ -62249,7 +62252,7 @@
       "posted_at": "2026-12-24T03:55:29+00:00",
       "discovered_at": "2026-12-24T05:02:51+00:00",
       "updated_at": "2026-12-24T05:02:51+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:40+00:00",
       "classification": "NEEDS_MANUAL_VERIFICATION",
       "classification_reasons": [
         "email application mentioned but no address present in the readable text"
@@ -63723,7 +63726,7 @@
       "posted_at": "2026-12-24T09:30:43+00:00",
       "discovered_at": "2026-12-24T17:28:49+00:00",
       "updated_at": "2026-12-24T17:28:49+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:40+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/mb-software-und-systeme-gmbh/devops-engineer-ki-orchestrator-wissen-433215)"
@@ -63908,7 +63911,7 @@
       "posted_at": "2026-12-24T15:40:16+00:00",
       "discovered_at": "2026-12-24T17:28:49+00:00",
       "updated_at": "2026-12-24T17:28:49+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:40+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/eh-energy/facility-infrastructure-manager-nyon-303548)"
@@ -63985,7 +63988,7 @@
       "posted_at": "2026-12-24T12:40:18+00:00",
       "discovered_at": "2026-12-24T17:28:49+00:00",
       "updated_at": "2026-12-24T17:28:49+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:40+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/intonate/senior-software-engineer-platform-zurich-14619)"
@@ -64074,7 +64077,7 @@
       "posted_at": "2026-12-24T12:30:44+00:00",
       "discovered_at": "2026-12-24T17:28:49+00:00",
       "updated_at": "2026-12-24T17:28:49+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:40+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/senior-security-software-engineer-devsecops-zurich-29611)"
@@ -66275,7 +66278,7 @@
       "posted_at": "2026-12-24T18:40:12+00:00",
       "discovered_at": "2026-12-24T22:13:24+00:00",
       "updated_at": "2026-12-26T15:43:06+00:00",
-      "last_seen_at": "2026-12-26T19:44:30+00:00",
+      "last_seen_at": "2026-12-27T02:35:39+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/thought-machine/senior-software-engineer-infrastructure-london-106683)"
@@ -66371,7 +66374,7 @@
       "posted_at": "2026-12-24T17:20:04+00:00",
       "discovered_at": "2026-12-24T22:13:24+00:00",
       "updated_at": "2026-12-24T22:13:24+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:41+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-platform-devops-sre-engineer-paris-322007)"
@@ -66551,7 +66554,7 @@
       "posted_at": "2026-12-25T00:40:14+00:00",
       "discovered_at": "2026-12-25T02:37:16+00:00",
       "updated_at": "2026-12-25T02:37:16+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:40+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/infrastructure-program-manager-munich-320395)"
@@ -67279,7 +67282,7 @@
       "posted_at": "2026-12-25T03:07:29+00:00",
       "discovered_at": "2026-12-25T09:32:56+00:00",
       "updated_at": "2026-12-25T09:32:56+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:41+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/orasio/senior-devops-sre-engineer-paris-282495)"
@@ -67372,7 +67375,7 @@
       "posted_at": "2026-12-25T03:07:24+00:00",
       "discovered_at": "2026-12-25T09:32:56+00:00",
       "updated_at": "2026-12-25T09:32:56+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:40+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/optotune/rd-senior-systems-engineer-dietikon-zurich-302490)"
@@ -67767,7 +67770,7 @@
       "posted_at": "2026-12-25T10:30:43+00:00",
       "discovered_at": "2026-12-25T16:53:49+00:00",
       "updated_at": "2026-12-25T16:53:49+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:40+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/smarobix/platform-security-engineer-dresden-117042)"
@@ -67846,7 +67849,7 @@
       "posted_at": "2026-12-25T10:30:42+00:00",
       "discovered_at": "2026-12-25T16:53:49+00:00",
       "updated_at": "2026-12-25T16:53:49+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:40+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/smarobix/runtime-systems-engineer-dresden-398390)"
@@ -67925,7 +67928,7 @@
       "posted_at": "2026-12-25T15:55:33+00:00",
       "discovered_at": "2026-12-25T16:53:49+00:00",
       "updated_at": "2026-12-25T16:53:49+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:41+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-technical-product-manager-inference-platform-281432)"
@@ -68008,7 +68011,7 @@
       "posted_at": "2026-12-25T15:55:33+00:00",
       "discovered_at": "2026-12-25T16:53:49+00:00",
       "updated_at": "2026-12-25T16:53:49+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:41+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-software-engineer-data-platform-c-london-314824)"
@@ -68100,7 +68103,7 @@
       "posted_at": "2026-12-25T15:55:33+00:00",
       "discovered_at": "2026-12-25T16:53:49+00:00",
       "updated_at": "2026-12-25T16:53:49+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:41+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-site-reliability-engineer-token-factory-inference-platform-london-18105)"
@@ -68196,7 +68199,7 @@
       "posted_at": "2026-12-25T15:55:33+00:00",
       "discovered_at": "2026-12-25T16:53:49+00:00",
       "updated_at": "2026-12-25T16:53:49+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:41+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-site-reliability-engineer-sre-london-246806)"
@@ -68288,7 +68291,7 @@
       "posted_at": "2026-12-25T15:55:33+00:00",
       "discovered_at": "2026-12-25T16:53:49+00:00",
       "updated_at": "2026-12-25T16:53:49+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:41+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-site-reliability-engineer-devtools-london-470543)"
@@ -68378,7 +68381,7 @@
       "posted_at": "2026-12-25T15:55:24+00:00",
       "discovered_at": "2026-12-25T16:53:49+00:00",
       "updated_at": "2026-12-25T16:53:49+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:41+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/capco/senior-data-engineer-aws-436404)"
@@ -68753,7 +68756,7 @@
       "posted_at": "2026-12-25T12:40:25+00:00",
       "discovered_at": "2026-12-25T16:53:50+00:00",
       "updated_at": "2026-12-25T16:53:50+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:40+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/drone-system-reliability-technician-and-pilot-orly-388817)"
@@ -68832,7 +68835,7 @@
       "posted_at": "2026-12-25T12:40:20+00:00",
       "discovered_at": "2026-12-25T16:53:50+00:00",
       "updated_at": "2026-12-25T16:53:50+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:40+00:00",
       "classification": "NEEDS_MANUAL_VERIFICATION",
       "classification_reasons": [
         "email application mentioned but no address present in the readable text"
@@ -68915,7 +68918,7 @@
       "posted_at": "2026-12-25T15:55:33+00:00",
       "discovered_at": "2026-12-25T16:53:50+00:00",
       "updated_at": "2026-12-25T16:53:50+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:40+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/nebius/cloud-infrastructure-capacity-manager-agentic-search-amsterdam-306631)"
@@ -69002,7 +69005,7 @@
       "posted_at": "2026-12-25T15:31:24+00:00",
       "discovered_at": "2026-12-25T16:53:50+00:00",
       "updated_at": "2026-12-25T16:53:50+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:40+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/athora-netherlands/interim-azure-data-platform-engineer-amsterdam-65779)"
@@ -69665,7 +69668,7 @@
       "posted_at": "2026-12-25T18:40:11+00:00",
       "discovered_at": "2026-12-25T21:57:48+00:00",
       "updated_at": "2026-12-25T21:57:48+00:00",
-      "last_seen_at": "2026-12-26T19:44:30+00:00",
+      "last_seen_at": "2026-12-27T02:35:40+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/se3/senior-systems-infrastructure-engineer-munich-11756)"
@@ -70018,7 +70021,7 @@
       "posted_at": "2026-12-26T00:55:25+00:00",
       "discovered_at": "2026-12-26T02:22:01+00:00",
       "updated_at": "2026-12-26T09:07:50+00:00",
-      "last_seen_at": "2026-12-26T23:05:33+00:00",
+      "last_seen_at": "2026-12-27T02:35:40+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/dataiku/remote-sr-data-platform-engineer-448429)"
@@ -70123,7 +70126,7 @@
       "posted_at": "2026-12-26T00:55:22+00:00",
       "discovered_at": "2026-12-26T02:22:01+00:00",
       "updated_at": "2026-12-26T02:22:01+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:41+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/nearform/senior-devops-engineer-430011)"
@@ -70218,7 +70221,7 @@
       "posted_at": "2026-12-25T21:40:11+00:00",
       "discovered_at": "2026-12-26T02:22:01+00:00",
       "updated_at": "2026-12-26T02:22:01+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:41+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/wayve/engineering-manager-compute-and-data-platform-london-223951)"
@@ -70306,7 +70309,7 @@
       "posted_at": "2026-12-25T21:40:12+00:00",
       "discovered_at": "2026-12-26T02:22:01+00:00",
       "updated_at": "2026-12-26T02:22:01+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:40+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/pennylane-sas/devops-engineer-w-m-remote-134332)"
@@ -70939,7 +70942,7 @@
       "posted_at": "2026-12-26T03:40:15+00:00",
       "discovered_at": "2026-12-26T09:07:47+00:00",
       "updated_at": "2026-12-26T09:07:47+00:00",
-      "last_seen_at": "2026-12-26T19:44:30+00:00",
+      "last_seen_at": "2026-12-27T02:35:39+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/vaeridion/mechanical-systems-engineer-landing-gear-all-genders-munich-409957)"
@@ -71016,7 +71019,7 @@
       "posted_at": "2026-12-26T03:55:25+00:00",
       "discovered_at": "2026-12-26T09:07:48+00:00",
       "updated_at": "2026-12-26T09:07:48+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:40+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/skdse/senior-uav-systems-engineer-all-genders-swindon-250293)"
@@ -71093,7 +71096,7 @@
       "posted_at": "2026-12-26T06:55:22+00:00",
       "discovered_at": "2026-12-26T09:07:48+00:00",
       "updated_at": "2026-12-26T09:07:48+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:40+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/ewor/ai-infrastructure-co-founder-head-of-product-100-remote-nantes-210118)"
@@ -71177,7 +71180,7 @@
       "posted_at": "2026-12-26T06:52:07+00:00",
       "discovered_at": "2026-12-26T09:07:48+00:00",
       "updated_at": "2026-12-26T09:07:48+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:40+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/rh-partners/ingenieur-systemes-reseaux-et-cloud-h-f-bordeaux-211524)"
@@ -71262,7 +71265,7 @@
       "posted_at": "2026-12-26T03:55:20+00:00",
       "discovered_at": "2026-12-26T09:07:48+00:00",
       "updated_at": "2026-12-26T09:07:48+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:40+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/veeamsoftware/senior-sales-systems-engineer-paris-186756)"
@@ -71349,7 +71352,7 @@
       "posted_at": "2026-12-26T03:09:31+00:00",
       "discovered_at": "2026-12-26T09:07:48+00:00",
       "updated_at": "2026-12-26T09:07:48+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:40+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/loftorbital/senior-software-engineer-test-infrastructure-toulouse-occitanie-436873)"
@@ -71532,7 +71535,7 @@
       "posted_at": "2026-12-26T11:01:01+00:00",
       "discovered_at": "2026-12-26T15:43:06+00:00",
       "updated_at": "2026-12-26T15:43:06+00:00",
-      "last_seen_at": "2026-12-26T19:44:30+00:00",
+      "last_seen_at": "2026-12-27T02:35:39+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/p3a/head-of-capital-formation-platform-community-berlin-171230)"
@@ -71609,7 +71612,7 @@
       "posted_at": "2026-12-26T12:55:18+00:00",
       "discovered_at": "2026-12-26T15:43:06+00:00",
       "updated_at": "2026-12-26T15:43:06+00:00",
-      "last_seen_at": "2026-12-26T19:44:30+00:00",
+      "last_seen_at": "2026-12-27T02:35:39+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/wundermanthompson/enterprise-architect-salesforce-marketing-cloud-london-154698)"
@@ -71700,7 +71703,7 @@
       "posted_at": "2026-12-26T12:40:14+00:00",
       "discovered_at": "2026-12-26T15:43:06+00:00",
       "updated_at": "2026-12-26T15:43:06+00:00",
-      "last_seen_at": "2026-12-26T19:44:31+00:00",
+      "last_seen_at": "2026-12-27T02:35:40+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/thought-machine/senior-site-reliability-engineer-london-424090)"
@@ -73350,6 +73353,165 @@
       ],
       "urls_seen": [
         "https://himalayas.app/companies/leidos/jobs/cloud-security-engineer-senior"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "a2fc4673bee33961": {
+      "id": "a2fc4673bee33961",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Snowflake Platform Engineer",
+      "company": "Unknown company",
+      "location": "India",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [],
+      "certifications": [],
+      "description": "Snowflake Platform Engineer Wanted in India\nWe are seeking a hands-on Snowflake Platform Engineer to architect, manage, and optimize our cloud data platform. The position is based in India, offering full ...",
+      "original_url": "https://www.linkedin.com/posts/besttalentreach_hiring-indiajobs-snowflake-activity-7539918737903386624-PDBb",
+      "linkedin_url": "https://www.linkedin.com/posts/besttalentreach_hiring-indiajobs-snowflake-activity-7539918737903386624-PDBb",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7539918737903386624",
+      "posted_at": "2026-12-19T05:05:12+00:00",
+      "discovered_at": "2026-12-27T02:35:39+00:00",
+      "updated_at": "2026-12-27T02:35:39+00:00",
+      "last_seen_at": "2026-12-27T02:35:39+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 64,
+        "category": "Moderate Match",
+        "primary": false,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "title close to 'Platform Engineer'; experience requirement not stated; in India; relevant experience: data platform",
+        "gaps": "full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.5,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.85,
+          "projects": 0.333,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Platform Engineer",
+        "filter_reasons": [
+          "classification NO_EMAIL_FOUND",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ]
+      },
+      "fingerprints": {
+        "url": "d90ddb500c3ee7148608d326aea5a85581a5b10b",
+        "posting_id": "a2fc4673bee339618101efba61c4e15b642b1e9c",
+        "description": "a02b8d769b8eef69138d51db5758c6d85459c6af"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/besttalentreach_hiring-indiajobs-snowflake-activity-7539918737903386624-PDBb"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "b1dd967d40d5a28c": {
+      "id": "b1dd967d40d5a28c",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Senior/Staff Software Engineer, Data Platform",
+      "company": "Evervault",
+      "location": "London",
+      "work_mode": "onsite",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "Databricks",
+        "Observability",
+        "Kafka"
+      ],
+      "certifications": [],
+      "description": "Senior/Staff Software Engineer, Data Platform\nAbout Evervault\n\nEvervault offers modular payments infrastructure for companies building their own payments stack. We keep raw card data off your systems, cut PCI compliance work, improve acceptance, mitigate fraud and chargebacks and decrease your cost of payments, so you keep full control. Trusted by Ramp, Rippling, Modern Treasury and Overwolf; Series B, led by Ribbit Capital.\n\nRole Overview\n\nYou’ll be the first engineer dedicated to our data platform, and you’ll design and build it largely from scratch. You’ll own the platform that collects our event data, models it, and serves it to customers with roughly 15-second freshness, including building our time-series foundations. This is a senior, hands-on role: you’ll set the architecture, write most of the code and set the bar for the data team that grows around you. You’ll work closely with our VP of Engineering, Product and our leadership team. Product decides which data products to build; you own how they’re built and what the data can support.\n\nWhat You’ll Be Doing\n\nDesigning and building real-time ingestion for three sources: events our platform already emits, new instrumentation in our product, and data our customers send us\n\nRebuilding our event streaming layer, with the authority to choose how\n\nModelling structured and time-series data in ClickHouse and Databricks so aggregations, trends and benchmarks are fast and cheap at scale (our current defaults, though you can make the case for change)\n\nDesigning the external data contracts and APIs customers build on, including versioning, reliability and isolation of each customer’s data\n\nDefining the event contracts our product engineers instrument against\n\nOwning the platform in production: monitoring, data quality, cost and on-call for the systems you build\n\nYour First Year\n\nIn your first few months you’ll assess what we have, decide the platform architecture, and scope our first data product with Product and Engineering. After that, you’ll rebuild the streaming layer and ship the first external product on the new platform, most likely aggregated analytics or direct data access for customers. Later in the year you’ll help us hire a domain expert who decides which signals and benchmarks are worth building. Machine learning is out of scope for now; it comes once we have enough clean historical data.\n\nRequirements\n\nProduction experience building real-time or near-real-time ingestion with event streaming, such as Kafka, Kinesis or Redpanda\n\nDeep experience with ClickHouse or a similar analytical database, including modelling time-series data for fast aggregation at volume\n\nA track record of shipping an external, multi-tenant data product or data API that customers depended on (internal reporting pipelines alone won’t cover this)\n\nExperience migrating a messy live system to a new one without downtime or data loss\n\nSenior-level engineering habits: system design, testing, and running the services you build in production\n\nSound judgement working independently: you’ll be our most senior data voice, and we’ll rely on your technical calls\n\nA product mindset: you won’t work directly with customers, but you’ll often be the person who knows what the data can and can’t support\n\nNice to Have\n\nExperience in payments or with sensitive, regulated data\n\nDatabricks or Spark experience alongside ClickHouse\n\nExperience as an early or founding member of a data team, including hiring\n\nThis Might Not Be for You If…\n\nYou’re mainly an analyst, BI or data science specialist: this role builds the platform and the external products on it\n\nYour experience is mostly dashboards, internal reporting pipelines or modelling for analysis\n\nYou want a hands-off architect role: you’ll write most of the code\n\nYou want to work fully remotely: we’re in our Shoreditch office Tuesday to Thursday\n\nCompensation, Benefits & Why Join\n\nCompetitive salary\n\nStock options with an extended exercise window\n\nPrivate health insurance\n\nUnlimited PTO & flexible working hours\n\nDaily lunch budget\n\nBuild a company’s data platform from the first line of code, with the authority to make the big architectural calls and work directly with C-Level\n\nInterview Process\n\nRecruiter Screen\n\nHiring Manager Interview\n\nTechnical Interview\n\nSystem Design Interview\n\nFinal with our Founder\n\nReferences and Offer\n\nLocation\n\nThis role is based in London, in our Shoreditch office Tuesday to Thursday. We do not currently sponsor UK work visas.\n\nCandidates must be based in the location specified. Any applications from candidates not in the required location may not receive a response.\n\nFind Jobs in United Kingdom on Arbeitnow",
+      "original_url": "https://www.arbeitnow.co.uk/jobs/companies/evervault/senior-staff-software-engineer-data-platform-london-13820",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/evervault/senior-staff-software-engineer-data-platform-london-13820",
+      "posting_id": "arbeitnow:senior-staff-software-engineer-data-platform-london-13820",
+      "posted_at": "2026-12-26T18:40:14+00:00",
+      "discovered_at": "2026-12-27T02:35:39+00:00",
+      "updated_at": "2026-12-27T02:35:39+00:00",
+      "last_seen_at": "2026-12-27T02:35:39+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.co.uk/jobs/companies/evervault/senior-staff-software-engineer-data-platform-london-13820)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 54,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "Databricks",
+          "Observability"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: Databricks; experience requirement not stated; onsite outside India; relevant experience: data platform",
+        "gaps": "staff level is above candidate's mid level",
+        "breakdown": {
+          "title": 0.5,
+          "skills": 0.708,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.3,
+          "location": 0.35,
+          "projects": 0.333,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Platform Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 54 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "5712a69c296b57e25fa605b58c76041de4338dc1",
+        "posting_id": "b1dd967d40d5a28c6b3427a45035bb765baa0465",
+        "company_title": "8ffb3921ab25a01f4e59879b3505a40f069dbebe",
+        "description": "4f0ae74d416330e7d5b9478934d07ad20ddbd089"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.co.uk/jobs/companies/evervault/senior-staff-software-engineer-data-platform-london-13820"
       ],
       "notification": {},
       "evidence_type": "api_description",
