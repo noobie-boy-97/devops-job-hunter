@@ -4,7 +4,7 @@
   const PAGE_SIZE = 12;
   const STORE_KEY = "djh.marks.v1";
   const $ = (id) => document.getElementById(id);
-  const state = { data: null, jobs: [], review: [], free: [], tab: "main", page: 1, skills: new Set(), marks: loadMarks() };
+  const state = { data: null, jobs: [], review: [], free: [], apply: [], tab: "main", page: 1, skills: new Set(), marks: loadMarks() };
 
   function loadMarks() {
     try { return JSON.parse(localStorage.getItem(STORE_KEY)) || { saved: {}, applied: {}, hidden: {} }; }
@@ -86,11 +86,11 @@
 
   function buildFilterOptions() {
     const srcSel = $("fSource");
-    [...new Set(state.jobs.concat(state.review, state.free).map((j) => j.source_label))].sort().forEach((s) => {
+    [...new Set(state.jobs.concat(state.review, state.free, state.apply).map((j) => j.source_label))].sort().forEach((s) => {
       const o = document.createElement("option"); o.value = s; o.textContent = s; srcSel.append(o);
     });
     const counts = {};
-    state.jobs.concat(state.review, state.free).forEach((j) => (j.matched_skills || []).concat(j.skills || []).forEach((s) => { counts[s] = (counts[s] || 0) + 1; }));
+    state.jobs.concat(state.review, state.free, state.apply).forEach((j) => (j.matched_skills || []).concat(j.skills || []).forEach((s) => { counts[s] = (counts[s] || 0) + 1; }));
     const top = Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, 24).map(([s]) => s);
     const box = $("fSkills"); box.replaceChildren();
     top.forEach((s) => {
@@ -115,7 +115,7 @@
     const view = document.querySelector("input[name=view]:checked").value;
     const now = Date.now();
     const m = state.marks;
-    const source = state.tab === "review" ? state.review : state.tab === "free" ? state.free : state.jobs;
+    const source = state.tab === "review" ? state.review : state.tab === "free" ? state.free : state.tab === "apply" ? state.apply : state.jobs;
     let out = source.filter((j) => {
       if (view === "active" && m.hidden[j.id]) return false;
       if (view === "saved" && !m.saved[j.id]) return false;
@@ -200,6 +200,8 @@
       if (j.contact.dm) parts.push(link(j.contact.post_url || j.original_url, "DM / comment on LinkedIn post ↗"));
       else if (parts.length === 1) parts.push(link(j.contact.post_url || j.original_url, "No contact shown: open the post ↗"));
       row.replaceChildren(...parts.filter(Boolean));
+    } else if (state.tab === "apply") {
+      node.querySelector(".apply-row").replaceChildren(Object.assign(document.createElement("span"), { className: "label", textContent: "No email: apply on the job page" }), link(j.original_url, "Open & apply ↗"));
     } else if (j.recruiter_email) {
       em.textContent = j.recruiter_email; em.href = "mailto:" + encodeURIComponent(j.recruiter_email).replace("%40", "@");
     } else {
@@ -244,7 +246,7 @@
     const empty = $("empty");
     empty.hidden = list.length > 0;
     if (!list.length) {
-      empty.textContent = state.tab === "free" ? "No freelance projects found yet." : state.tab === "review" ? "Nothing waiting for review." : state.jobs.length
+      empty.textContent = state.tab === "apply" ? "No apply-link jobs right now." : state.tab === "free" ? "No freelance projects found yet." : state.tab === "review" ? "Nothing waiting for review." : state.jobs.length
         ? "No jobs match these filters."
         : "No confirmed email-application jobs yet. The scanner runs every 30 minutes; check Sources for status.";
     }
@@ -269,6 +271,8 @@
     $("reviewNote").hidden = t !== "review";
     $("tabFree").setAttribute("aria-selected", String(t === "free"));
     $("freeNote").hidden = t !== "free";
+    $("tabApply").setAttribute("aria-selected", String(t === "apply"));
+    $("applyNote").hidden = t !== "apply";
     render();
   }
 
@@ -276,6 +280,7 @@
     $("tabMain").addEventListener("click", () => setTab("main"));
     $("tabReview").addEventListener("click", () => setTab("review"));
     $("tabFree").addEventListener("click", () => setTab("free"));
+    $("tabApply").addEventListener("click", () => setTab("apply"));
     ["q", "fTitle", "fCompany", "fLocation"].forEach((id) => $(id).addEventListener("input", () => { state.page = 1; render(); }));
     ["fMode", "fExp", "fSource", "fPosted", "fSort"].forEach((id) => $(id).addEventListener("change", () => { state.page = 1; render(); }));
     $("fScore").addEventListener("input", (e) => { $("fScoreOut").textContent = e.target.value; state.page = 1; render(); });
@@ -308,6 +313,8 @@
     $("cntReview").textContent = `(${state.review.length})`;
     state.free = state.data.freelance_jobs || [];
     $("cntFree").textContent = `(${state.free.length})`;
+    state.apply = state.data.apply_jobs || [];
+    $("cntApply").textContent = `(${state.apply.length})`;
     if (!state.jobs.length && state.review.length) setTab("review");
     if (state.data.stats) renderStats();
     buildFilterOptions();

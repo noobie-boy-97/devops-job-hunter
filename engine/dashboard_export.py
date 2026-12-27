@@ -80,6 +80,8 @@ def build_dashboard_data(jobs: list[Job], state: dict, settings: dict) -> dict:
     # ones without a visible contact or below the match threshold are flagged, and only primary ones are notified.
     from engine.job_filter import FREELANCE_OK
     freelance = [j for j in jobs if j.engagement == "freelance" and j.classification in FREELANCE_OK]
+    apply_jobs = [j for j in jobs if j.match.get("apply_link") and not j.match.get("primary")]
+    apply_jobs.sort(key=lambda j: (j.match.get("score", 0), j.posted_at or j.discovered_at), reverse=True)
     freelance.sort(key=lambda j: (bool(j.match.get("primary")), j.match.get("score", 0), j.posted_at or j.discovered_at),
                    reverse=True)
     listed.sort(key=lambda j: (j.match.get("score", 0), j.posted_at or j.discovered_at), reverse=True)
@@ -130,6 +132,7 @@ def build_dashboard_data(jobs: list[Job], state: dict, settings: dict) -> dict:
             "listed_jobs": len(listed),
             "review_jobs": len(review),
             "freelance_projects": len(freelance),
+            "apply_link_jobs": len(apply_jobs),
             "new_today": sum(1 for j in listed if disc_date(j) == today),
             "new_7_days": sum(1 for j in listed if (d := disc_date(j)) and d >= today - timedelta(days=7)),
             "strong_matches": sum(1 for s in scores if s >= strong),
@@ -138,6 +141,8 @@ def build_dashboard_data(jobs: list[Job], state: dict, settings: dict) -> dict:
             "by_source": sources,
         },
         "jobs": [to_public(j, cfg.get("description_excerpt_chars", 600)) for j in listed],
+        "apply_jobs": [to_public(j, cfg.get("description_excerpt_chars", 600))
+                       for j in apply_jobs[: cfg.get("max_apply_jobs", 300)]],
         "freelance_jobs": [{**to_public(j, cfg.get("description_excerpt_chars", 600)), "freelance_flags": freelance_flags(j)}
                            for j in freelance[: cfg.get("max_freelance_jobs", 200)]],
         "review_jobs": [{**to_public(j, cfg.get("description_excerpt_chars", 600)), "review_reason": truncate(r, 300)}

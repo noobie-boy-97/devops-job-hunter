@@ -43,3 +43,21 @@ def primary_decision(job: Job, search_config: dict | None = None) -> tuple[bool,
         if name in excluded and rx.search(job.title or ""):
             reasons.append(f"excluded job type: {name}")
     return (not reasons), reasons
+
+
+# ---------------------------------------------------------------- apply-link jobs (job boards, no email)
+# Kishan asked (27 Dec) for jobs from every source, not only LinkedIn email posts. Board jobs almost never
+# give an email, so good matches open to India / worldwide are listed separately with their apply link.
+APPLY_LINK_CLASSES = {Classification.EXTERNAL_ATS_ONLY.value, Classification.NO_EMAIL_FOUND.value}
+_OPEN_TO_INDIA = re.compile(r"\b(india|bengaluru|bangalore|hyderabad|pune|chennai|mumbai|gurgaon|gurugram|noida|delhi|"
+                            r"kolkata|ahmedabad|jaipur|asia|apac|worldwide|anywhere|global|emea\s*&\s*apac)\b", re.I)
+
+
+def apply_link_decision(job: Job, min_score: int = 70) -> bool:
+    if job.engagement == "freelance" or (job.source or "").startswith("linkedin"):
+        return False
+    if job.classification not in APPLY_LINK_CLASSES or job.match.get("score", 0) < min_score:
+        return False
+    if not (job.original_url or "").startswith("https://"):
+        return False
+    return bool(_OPEN_TO_INDIA.search(job.location or ""))

@@ -42,6 +42,8 @@ def build_message(job: Job) -> dict:
     original = job.linkedin_url or job.original_url
     if job.engagement == "freelance":
         return _freelance_message(job, match, why, original)
+    if match.get("apply_link") and not match.get("primary"):
+        return _apply_link_message(job, match, why, original)
     lines = [
         "NEW DEVOPS JOB FOUND",
         f"Job Title: {job.title}",
@@ -116,6 +118,31 @@ def _freelance_message(job: Job, match: dict, why: str, original: str) -> dict:
         "priority": 3 if flags else 4,
         "click": original,
         "actions": actions[:3],
+    }
+
+
+def _apply_link_message(job: Job, match: dict, why: str, original: str) -> dict:
+    lines = [
+        "NEW DEVOPS JOB (APPLY ON SITE, NO EMAIL)",
+        f"Job Title: {job.title}",
+        f"Company: {job.company}",
+        f"Location: {_location(job)}",
+        f"Experience: {_exp(job)}",
+        f"Match Score: {match.get('score', 0)}/100",
+        f"Source: {job.source.split(':')[0]}",
+        "Application Method: apply on the job page (no recruiter email given)",
+        "Why it matches:",
+        f"{why}.",
+        "Apply here:",
+        f"{original}",
+    ]
+    return {
+        "title": f"APPLY LINK {match.get('score', 0)}/100: {job.title} @ {job.company}"[:250],
+        "message": "\n".join(lines)[:3900],
+        "tags": ["briefcase", "link"],
+        "priority": 3,
+        "click": original,
+        "actions": [{"action": "view", "label": "Open & apply", "url": original, "clear": False}],
     }
 
 

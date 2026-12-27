@@ -258,6 +258,13 @@ lives in the same records, so a job is notified once even across runs.
 * Workflow inputs are passed through env vars and sanitised (no `${{ }}` interpolation inside shell).
 * Only public job information is stored: no private recruiter conversations.
 
+### Apply-link jobs (job boards, no email)
+
+Job boards (Himalayas, Jobicy, Arbeitnow, Remote OK, Hacker News, Remotive) almost never give a recruiter email.
+Good matches from them (score >= `dashboard.apply_link_min_score`, default 70) whose location is open to India,
+Asia/APAC or worldwide are shown in a separate **Apply-link jobs** tab and sent as `APPLY LINK` ntfy alerts
+(only listings posted within the last 31 days). They are never in the email-jobs list and get no Gmail drafts.
+
 ## Daily Gmail drafts (4 PM IST, never sent)
 
 `.github/workflows/daily-drafts.yml` runs once a day at 10:30 UTC (16:00 IST) and puts **one Gmail draft per new

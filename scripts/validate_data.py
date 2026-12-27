@@ -81,6 +81,11 @@ def validate(site_dir: Path, data_dir: Path | None, cv_path: str | None) -> list
             errors.append(f"{jid}: freelance project without a contact method is not flagged")
         if not (j.get("original_url") or "").startswith("https://"):
             errors.append(f"{jid}: original_url is not https")
+    for j in data.get("apply_jobs", []):
+        if j.get("classification") not in ("EXTERNAL_ATS_ONLY", "NO_EMAIL_FOUND"):
+            errors.append(f"{j.get('id')}: apply-link list contains {j.get('classification')}")
+        if not (j.get("original_url") or "").startswith("https://"):
+            errors.append(f"{j.get('id')}: apply-link job without an https link")
     for j in data.get("review_jobs", []):
         if j.get("classification") not in ("EMAIL_APPLICATION_CONFIRMED", "NEEDS_MANUAL_VERIFICATION"):
             errors.append(f"{j.get('id')}: review list contains {j.get('classification')}")

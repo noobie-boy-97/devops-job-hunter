@@ -74,6 +74,7 @@ def render_job_card(job: Job, max_post_chars: int = 900) -> bytes:
                                              else f" ({job.work_mode})")),
         ("Experience", _clean(job.experience_text) or "Not stated"),
         (("Contact", _freelance_contact(job)) if job.engagement == "freelance"
+         else ("Apply", "On the job page (no email)") if (m.get("apply_link") and not m.get("primary"))
          else ("Recruiter email", job.recruiter_email or "-")),
         ("Skills matched", ", ".join(m.get("matched_skills", [])[:8]) or "-"),
     ]
@@ -94,7 +95,8 @@ def render_job_card(job: Job, max_post_chars: int = 900) -> bytes:
     d.rounded_rectangle((PAD - 20, PAD - 20, W - PAD + 20, h - PAD + 20), 28, fill=COLORS["card"], outline=COLORS["line"], width=2)
 
     x, y = PAD + 20, PAD + 10
-    label = "FREELANCE PROJECT" if job.engagement == "freelance" else "NEW DEVOPS JOB · EMAIL CV"
+    label = ("FREELANCE PROJECT" if job.engagement == "freelance" else
+             "DEVOPS JOB · APPLY ON SITE" if (m.get("apply_link") and not m.get("primary")) else "NEW DEVOPS JOB · EMAIL CV")
     d.text((x, y), label, font=f_small, fill=COLORS["accent"])
     score = str(m.get("score", "-"))
     sw = 190

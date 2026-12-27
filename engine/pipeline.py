@@ -15,7 +15,7 @@ from engine.cv_matcher import CVMatcher
 from engine.dashboard_export import build_dashboard_data
 from engine.email_verifier import EmailVerifier
 from engine.freelance import contact_methods, is_freelance
-from engine.job_filter import FREELANCE_OK
+from engine.job_filter import FREELANCE_OK, apply_link_decision
 from engine.job_filter import primary_decision
 from notifications.ntfy import NtfyNotifier
 from scraper.base import SourceError
@@ -188,6 +188,8 @@ class ScanPipeline:
             ok, reasons = primary_decision(job, self.search_config)
             job.match["primary"] = ok
             job.match["filter_reasons"] = reasons
+            job.match["apply_link"] = (not ok) and apply_link_decision(
+                job, self.settings.get("dashboard", {}).get("apply_link_min_score", 70))
             primary += ok
             self.db.put(job)
         return primary
@@ -206,8 +208,15 @@ class ScanPipeline:
             if n.get("sent_at") or n.get("attempts", 0) >= cfg.get("max_attempts", 3):
                 continue
             freelance_listed = d.get("engagement") == "freelance" and d.get("classification") in FREELANCE_OK
-            if not d.get("match", {}).get("primary") and not freelance_listed:
+            apply_link = d.get("match", {}).get("apply_link")
+            if not d.get("match", {}).get("primary") and not freelance_listed and not apply_link:
                 continue
+            if apply_link and not d.get("match", {}).get("primary"):
+                # board jobs: only fresh ones, so the first run doesn't flood the phone with old listings
+                posted = parse_iso(d.get("posted_at") or d.get("discovered_at"))
+                if posted and utcnow() - posted > timedelta(days=self.settings.get("notifications", {}).get(
+                        "apply_link_max_age_days", 31)):
+                    continue
             disc = parse_iso(d.get("discovered_at"))
             if disc and utcnow() - disc > timedelta(days=max_age):
                 continue
