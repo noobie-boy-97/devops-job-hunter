@@ -2748,8 +2748,33 @@
         "configured": true,
         "deferred": 0
       }
+    },
+    {
+      "started_at": "2026-12-27T05:37:21+00:00",
+      "finished_at": "2026-12-27T05:37:27+00:00",
+      "postings": 0,
+      "sources": {
+        "career_pages": {
+          "status": "not_due",
+          "last_run": "2026-12-27T05:34:02+00:00"
+        }
+      },
+      "jobs": {
+        "new": 0,
+        "updated": 0,
+        "unchanged": 0,
+        "classifications": {}
+      },
+      "primary_jobs": 44,
+      "notifications": {
+        "sent": 7,
+        "failed": 0,
+        "skipped": 0,
+        "configured": true,
+        "deferred": 0
+      }
     }
   ],
-  "last_run": "2026-12-27T05:26:34+00:00",
-  "last_successful_scan": "2026-12-27T05:26:34+00:00"
+  "last_run": "2026-12-27T05:37:21+00:00",
+  "last_successful_scan": "2026-12-27T05:37:21+00:00"
 }
