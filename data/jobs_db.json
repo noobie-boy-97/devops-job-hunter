@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T16:40:44+00:00",
+  "updated_at": "2026-12-27T21:03:43+00:00",
   "jobs": {
     "2981bb0c7ac8d692": {
       "id": "2981bb0c7ac8d692",
@@ -26,7 +26,7 @@
       "posted_at": "2026-12-16T16:37:54+00:00",
       "discovered_at": "2026-12-21T17:09:59+00:00",
       "updated_at": "2026-12-21T17:09:59+00:00",
-      "last_seen_at": "2026-12-27T16:40:16+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -8416,7 +8416,7 @@
       "posted_at": "2026-12-21T09:31:29+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-26T02:22:01+00:00",
-      "last_seen_at": "2026-12-27T16:40:16+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-platform-engineer-basel-173766)"
@@ -10277,7 +10277,7 @@
       "posted_at": "2026-12-19T03:31:24+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-27T16:40:16+00:00",
-      "last_seen_at": "2026-12-27T16:40:16+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/microsoft-cloud-infrastructure-architect-zurich-240408)"
@@ -10783,7 +10783,7 @@
       "posted_at": "2026-12-18T12:31:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-27T16:40:16+00:00",
-      "last_seen_at": "2026-12-27T16:40:16+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-25128)"
@@ -11894,7 +11894,7 @@
       "posted_at": "2026-12-18T12:31:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-27T16:40:16+00:00",
-      "last_seen_at": "2026-12-27T16:40:16+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/cloud-and-platform-engineer-zurich-261365)"
@@ -11987,7 +11987,7 @@
       "posted_at": "2026-12-18T12:31:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-27T16:40:16+00:00",
-      "last_seen_at": "2026-12-27T16:40:16+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-infrastructure-engineer-bern-122345)"
@@ -39796,7 +39796,7 @@
       "posted_at": "2026-12-02T15:19:41+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-24T17:28:49+00:00",
-      "last_seen_at": "2026-12-27T05:34:02+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'Share your resume' next to parth.kognolikar@quantumcorrp.com",
@@ -52165,7 +52165,7 @@
       "posted_at": "2026-12-22T18:31:32+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-27T02:35:39+00:00",
-      "last_seen_at": "2026-12-27T16:40:16+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-cloud-developer-bonn-371389)"
@@ -52259,7 +52259,7 @@
       "posted_at": "2026-12-22T18:31:32+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-27T02:35:39+00:00",
-      "last_seen_at": "2026-12-27T16:40:26+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-486301)"
@@ -52351,7 +52351,7 @@
       "posted_at": "2026-12-22T18:31:32+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-27T02:35:39+00:00",
-      "last_seen_at": "2026-12-27T16:40:16+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-218839)"
@@ -56265,7 +56265,7 @@
       "posted_at": "2026-12-23T11:00:41+00:00",
       "discovered_at": "2026-12-23T12:54:41+00:00",
       "updated_at": "2026-12-23T12:54:41+00:00",
-      "last_seen_at": "2026-12-27T16:40:17+00:00",
+      "last_seen_at": "2026-12-27T21:03:38+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/data-engineer-azure-databricks-data-lakehouse-zurich-448388)"
@@ -57042,8 +57042,8 @@
       "posting_id": "arbeitnow:senior-devsecops-engineer-nurnberg-mittelfranken-8560",
       "posted_at": "2026-12-23T12:31:53+00:00",
       "discovered_at": "2026-12-23T17:54:51+00:00",
-      "updated_at": "2026-12-23T17:54:51+00:00",
-      "last_seen_at": "2026-12-25T02:37:16+00:00",
+      "updated_at": "2026-12-27T21:03:37+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-devsecops-engineer-nurnberg-mittelfranken-8560)"
@@ -57111,7 +57111,8 @@
         "arbeitnow"
       ],
       "urls_seen": [
-        "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-devsecops-engineer-nurnberg-mittelfranken-8560"
+        "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-devsecops-engineer-nurnberg-mittelfranken-8560",
+        "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-devsecops-engineer-nurnberg-mittelfranken-356192"
       ],
       "notification": {},
       "evidence_type": "api_description",
@@ -57154,8 +57155,8 @@
       "posting_id": "arbeitnow:remote-senior-gca-infrastructure-engineer-bonn-385201",
       "posted_at": "2026-12-23T12:31:53+00:00",
       "discovered_at": "2026-12-23T17:54:51+00:00",
-      "updated_at": "2026-12-23T17:54:51+00:00",
-      "last_seen_at": "2026-12-25T02:37:16+00:00",
+      "updated_at": "2026-12-27T21:03:37+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-385201)"
@@ -57219,7 +57220,8 @@
         "arbeitnow"
       ],
       "urls_seen": [
-        "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-385201"
+        "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-385201",
+        "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-249790"
       ],
       "notification": {},
       "evidence_type": "api_description",
@@ -57260,8 +57262,8 @@
       "posting_id": "arbeitnow:remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-376347",
       "posted_at": "2026-12-23T12:31:53+00:00",
       "discovered_at": "2026-12-23T17:54:51+00:00",
-      "updated_at": "2026-12-23T17:54:51+00:00",
-      "last_seen_at": "2026-12-25T02:37:16+00:00",
+      "updated_at": "2026-12-27T21:03:37+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-376347)"
@@ -57323,7 +57325,8 @@
         "arbeitnow"
       ],
       "urls_seen": [
-        "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-376347"
+        "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-376347",
+        "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-62562"
       ],
       "notification": {},
       "evidence_type": "api_description",
@@ -57669,7 +57672,7 @@
       "posted_at": "2026-12-23T15:31:34+00:00",
       "discovered_at": "2026-12-23T17:54:51+00:00",
       "updated_at": "2026-12-23T17:54:51+00:00",
-      "last_seen_at": "2026-12-27T16:40:17+00:00",
+      "last_seen_at": "2026-12-27T21:03:38+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/oepfelbaum-it-management-ag/senior-devops-engineer-zurich-22801)"
@@ -63031,7 +63034,7 @@
       "posted_at": "2026-12-24T03:55:29+00:00",
       "discovered_at": "2026-12-24T05:02:51+00:00",
       "updated_at": "2026-12-24T05:02:51+00:00",
-      "last_seen_at": "2026-12-27T05:34:04+00:00",
+      "last_seen_at": "2026-12-27T21:03:38+00:00",
       "classification": "NEEDS_MANUAL_VERIFICATION",
       "classification_reasons": [
         "email application mentioned but no address present in the readable text"
@@ -64710,7 +64713,7 @@
       "posted_at": "2026-12-24T15:40:16+00:00",
       "discovered_at": "2026-12-24T17:28:49+00:00",
       "updated_at": "2026-12-24T17:28:49+00:00",
-      "last_seen_at": "2026-12-27T16:40:17+00:00",
+      "last_seen_at": "2026-12-27T21:03:38+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/eh-energy/facility-infrastructure-manager-nyon-303548)"
@@ -64788,7 +64791,7 @@
       "posted_at": "2026-12-24T12:40:18+00:00",
       "discovered_at": "2026-12-24T17:28:49+00:00",
       "updated_at": "2026-12-24T17:28:49+00:00",
-      "last_seen_at": "2026-12-27T16:40:17+00:00",
+      "last_seen_at": "2026-12-27T21:03:38+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/intonate/senior-software-engineer-platform-zurich-14619)"
@@ -64878,7 +64881,7 @@
       "posted_at": "2026-12-24T12:30:44+00:00",
       "discovered_at": "2026-12-24T17:28:49+00:00",
       "updated_at": "2026-12-24T17:28:49+00:00",
-      "last_seen_at": "2026-12-27T16:40:17+00:00",
+      "last_seen_at": "2026-12-27T21:03:38+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/senior-security-software-engineer-devsecops-zurich-29611)"
@@ -67105,7 +67108,7 @@
       "posted_at": "2026-12-24T18:40:12+00:00",
       "discovered_at": "2026-12-24T22:13:24+00:00",
       "updated_at": "2026-12-26T15:43:06+00:00",
-      "last_seen_at": "2026-12-27T05:34:03+00:00",
+      "last_seen_at": "2026-12-27T21:03:38+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/thought-machine/senior-software-engineer-infrastructure-london-106683)"
@@ -68120,7 +68123,7 @@
       "posted_at": "2026-12-25T03:07:29+00:00",
       "discovered_at": "2026-12-25T09:32:56+00:00",
       "updated_at": "2026-12-25T09:32:56+00:00",
-      "last_seen_at": "2026-12-27T16:40:17+00:00",
+      "last_seen_at": "2026-12-27T21:03:38+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/orasio/senior-devops-sre-engineer-paris-282495)"
@@ -68214,7 +68217,7 @@
       "posted_at": "2026-12-25T03:07:24+00:00",
       "discovered_at": "2026-12-25T09:32:56+00:00",
       "updated_at": "2026-12-25T09:32:56+00:00",
-      "last_seen_at": "2026-12-27T16:40:17+00:00",
+      "last_seen_at": "2026-12-27T21:03:38+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/optotune/rd-senior-systems-engineer-dietikon-zurich-302490)"
@@ -68949,8 +68952,8 @@
       "posting_id": "arbeitnow:senior-site-reliability-engineer-token-factory-inference-platform-london-18105",
       "posted_at": "2026-12-25T15:55:33+00:00",
       "discovered_at": "2026-12-25T16:53:49+00:00",
-      "updated_at": "2026-12-25T16:53:49+00:00",
-      "last_seen_at": "2026-12-27T02:35:41+00:00",
+      "updated_at": "2026-12-27T21:03:37+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-site-reliability-engineer-token-factory-inference-platform-london-18105)"
@@ -69008,7 +69011,8 @@
         "arbeitnow"
       ],
       "urls_seen": [
-        "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-site-reliability-engineer-token-factory-inference-platform-london-18105"
+        "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-site-reliability-engineer-token-factory-inference-platform-london-18105",
+        "https://www.arbeitnow.com/jobs/companies/nebius/senior-site-reliability-engineer-token-factory-inference-platform-berlin-440731"
       ],
       "notification": {},
       "evidence_type": "api_description",
@@ -69610,7 +69614,7 @@
       "posted_at": "2026-12-25T12:40:25+00:00",
       "discovered_at": "2026-12-25T16:53:50+00:00",
       "updated_at": "2026-12-25T16:53:50+00:00",
-      "last_seen_at": "2026-12-27T16:40:17+00:00",
+      "last_seen_at": "2026-12-27T21:03:38+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/drone-system-reliability-technician-and-pilot-orly-388817)"
@@ -69690,7 +69694,7 @@
       "posted_at": "2026-12-25T12:40:20+00:00",
       "discovered_at": "2026-12-25T16:53:50+00:00",
       "updated_at": "2026-12-25T16:53:50+00:00",
-      "last_seen_at": "2026-12-27T16:40:17+00:00",
+      "last_seen_at": "2026-12-27T21:03:38+00:00",
       "classification": "NEEDS_MANUAL_VERIFICATION",
       "classification_reasons": [
         "email application mentioned but no address present in the readable text"
@@ -69774,7 +69778,7 @@
       "posted_at": "2026-12-25T15:55:33+00:00",
       "discovered_at": "2026-12-25T16:53:50+00:00",
       "updated_at": "2026-12-25T16:53:50+00:00",
-      "last_seen_at": "2026-12-27T16:40:16+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/nebius/cloud-infrastructure-capacity-manager-agentic-search-amsterdam-306631)"
@@ -69862,7 +69866,7 @@
       "posted_at": "2026-12-25T15:31:24+00:00",
       "discovered_at": "2026-12-25T16:53:50+00:00",
       "updated_at": "2026-12-25T16:53:50+00:00",
-      "last_seen_at": "2026-12-27T16:40:16+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/athora-netherlands/interim-azure-data-platform-engineer-amsterdam-65779)"
@@ -69946,7 +69950,7 @@
       "posted_at": "2026-12-25T09:40:14+00:00",
       "discovered_at": "2026-12-25T16:53:50+00:00",
       "updated_at": "2026-12-27T05:34:03+00:00",
-      "last_seen_at": "2026-12-27T16:40:16+00:00",
+      "last_seen_at": "2026-12-27T21:03:38+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/member-of-technical-staff-platform-london-29700)"
@@ -70533,7 +70537,7 @@
       "posted_at": "2026-12-25T18:40:11+00:00",
       "discovered_at": "2026-12-25T21:57:48+00:00",
       "updated_at": "2026-12-25T21:57:48+00:00",
-      "last_seen_at": "2026-12-27T16:40:17+00:00",
+      "last_seen_at": "2026-12-27T21:03:38+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/se3/senior-systems-infrastructure-engineer-munich-11756)"
@@ -70890,7 +70894,7 @@
       "posted_at": "2026-12-26T00:55:25+00:00",
       "discovered_at": "2026-12-26T02:22:01+00:00",
       "updated_at": "2026-12-26T09:07:50+00:00",
-      "last_seen_at": "2026-12-27T16:40:18+00:00",
+      "last_seen_at": "2026-12-27T21:03:38+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/dataiku/remote-sr-data-platform-engineer-448429)"
@@ -71181,7 +71185,7 @@
       "posted_at": "2026-12-25T21:40:12+00:00",
       "discovered_at": "2026-12-26T02:22:01+00:00",
       "updated_at": "2026-12-26T02:22:01+00:00",
-      "last_seen_at": "2026-12-27T16:40:17+00:00",
+      "last_seen_at": "2026-12-27T21:03:38+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/pennylane-sas/devops-engineer-w-m-remote-134332)"
@@ -71825,7 +71829,7 @@
       "posted_at": "2026-12-26T03:40:15+00:00",
       "discovered_at": "2026-12-26T09:07:47+00:00",
       "updated_at": "2026-12-26T09:07:47+00:00",
-      "last_seen_at": "2026-12-27T16:40:16+00:00",
+      "last_seen_at": "2026-12-27T21:03:38+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/vaeridion/mechanical-systems-engineer-landing-gear-all-genders-munich-409957)"
@@ -71981,7 +71985,7 @@
       "posted_at": "2026-12-26T06:55:22+00:00",
       "discovered_at": "2026-12-26T09:07:48+00:00",
       "updated_at": "2026-12-26T09:07:48+00:00",
-      "last_seen_at": "2026-12-27T16:40:16+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/ewor/ai-infrastructure-co-founder-head-of-product-100-remote-nantes-210118)"
@@ -72066,7 +72070,7 @@
       "posted_at": "2026-12-26T06:52:07+00:00",
       "discovered_at": "2026-12-26T09:07:48+00:00",
       "updated_at": "2026-12-26T09:07:48+00:00",
-      "last_seen_at": "2026-12-27T16:40:16+00:00",
+      "last_seen_at": "2026-12-27T21:03:38+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/rh-partners/ingenieur-systemes-reseaux-et-cloud-h-f-bordeaux-211524)"
@@ -72152,7 +72156,7 @@
       "posted_at": "2026-12-26T03:55:20+00:00",
       "discovered_at": "2026-12-26T09:07:48+00:00",
       "updated_at": "2026-12-26T09:07:48+00:00",
-      "last_seen_at": "2026-12-27T16:40:17+00:00",
+      "last_seen_at": "2026-12-27T21:03:38+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/veeamsoftware/senior-sales-systems-engineer-paris-186756)"
@@ -72240,7 +72244,7 @@
       "posted_at": "2026-12-26T03:09:31+00:00",
       "discovered_at": "2026-12-26T09:07:48+00:00",
       "updated_at": "2026-12-26T09:07:48+00:00",
-      "last_seen_at": "2026-12-27T16:40:17+00:00",
+      "last_seen_at": "2026-12-27T21:03:38+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/loftorbital/senior-software-engineer-test-infrastructure-toulouse-occitanie-436873)"
@@ -72425,7 +72429,7 @@
       "posted_at": "2026-12-26T11:01:01+00:00",
       "discovered_at": "2026-12-26T15:43:06+00:00",
       "updated_at": "2026-12-26T15:43:06+00:00",
-      "last_seen_at": "2026-12-27T16:40:16+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/p3a/head-of-capital-formation-platform-community-berlin-171230)"
@@ -72503,7 +72507,7 @@
       "posted_at": "2026-12-26T12:55:18+00:00",
       "discovered_at": "2026-12-26T15:43:06+00:00",
       "updated_at": "2026-12-26T15:43:06+00:00",
-      "last_seen_at": "2026-12-27T05:34:03+00:00",
+      "last_seen_at": "2026-12-27T21:03:38+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/wundermanthompson/enterprise-architect-salesforce-marketing-cloud-london-154698)"
@@ -72595,7 +72599,7 @@
       "posted_at": "2026-12-26T12:40:14+00:00",
       "discovered_at": "2026-12-26T15:43:06+00:00",
       "updated_at": "2026-12-26T15:43:06+00:00",
-      "last_seen_at": "2026-12-27T05:34:03+00:00",
+      "last_seen_at": "2026-12-27T21:03:38+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/thought-machine/senior-site-reliability-engineer-london-424090)"
@@ -74372,7 +74376,7 @@
       "posted_at": "2026-12-26T18:40:14+00:00",
       "discovered_at": "2026-12-27T02:35:39+00:00",
       "updated_at": "2026-12-27T02:35:39+00:00",
-      "last_seen_at": "2026-12-27T16:40:16+00:00",
+      "last_seen_at": "2026-12-27T21:03:38+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/evervault/senior-staff-software-engineer-data-platform-london-13820)"
@@ -74531,7 +74535,7 @@
       "posted_at": "2026-12-01T08:32:17+00:00",
       "discovered_at": "2026-12-27T05:34:02+00:00",
       "updated_at": "2026-12-27T05:34:02+00:00",
-      "last_seen_at": "2026-12-27T05:34:02+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -80050,7 +80054,7 @@
       "posted_at": "2026-12-27T03:27:36+00:00",
       "discovered_at": "2026-12-27T05:34:03+00:00",
       "updated_at": "2026-12-27T05:34:03+00:00",
-      "last_seen_at": "2026-12-27T16:40:16+00:00",
+      "last_seen_at": "2026-12-27T21:03:38+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/jobgether/aws-cloud-security-engineer-uk-57025)"
@@ -99521,7 +99525,7 @@
       "posted_at": "2026-12-27T12:51:28+00:00",
       "discovered_at": "2026-12-27T16:40:16+00:00",
       "updated_at": "2026-12-27T16:40:16+00:00",
-      "last_seen_at": "2026-12-27T16:40:16+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-analytics-cloud-sap-business-data-cloud-sap-bdc-heidelberg-374909)"
@@ -99599,7 +99603,7 @@
       "posted_at": "2026-12-27T12:51:28+00:00",
       "discovered_at": "2026-12-27T16:40:16+00:00",
       "updated_at": "2026-12-27T16:40:16+00:00",
-      "last_seen_at": "2026-12-27T16:40:16+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-s-4hana-public-cloud-finance-heidelberg-406587)"
@@ -99677,7 +99681,7 @@
       "posted_at": "2026-12-27T12:51:28+00:00",
       "discovered_at": "2026-12-27T16:40:16+00:00",
       "updated_at": "2026-12-27T16:40:16+00:00",
-      "last_seen_at": "2026-12-27T16:40:16+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-solution-architect-sap-datasphere-sap-business-data-cloud-heidelberg-279767)"
@@ -99759,7 +99763,7 @@
       "posted_at": "2026-12-27T12:51:28+00:00",
       "discovered_at": "2026-12-27T16:40:16+00:00",
       "updated_at": "2026-12-27T16:40:16+00:00",
-      "last_seen_at": "2026-12-27T16:40:16+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-cloud-und-process-integration-heidelberg-464858)"
@@ -99844,7 +99848,7 @@
       "posted_at": "2026-12-27T12:51:28+00:00",
       "discovered_at": "2026-12-27T16:40:16+00:00",
       "updated_at": "2026-12-27T16:40:16+00:00",
-      "last_seen_at": "2026-12-27T16:40:16+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-architect-sap-business-technology-platform-sap-btp-heidelberg-96585)"
@@ -99927,7 +99931,7 @@
       "posted_at": "2026-12-27T12:51:28+00:00",
       "discovered_at": "2026-12-27T16:40:16+00:00",
       "updated_at": "2026-12-27T16:40:16+00:00",
-      "last_seen_at": "2026-12-27T16:40:16+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/digital-architect-cloud-heidelberg-372859)"
@@ -100008,7 +100012,7 @@
       "posted_at": "2026-12-27T12:51:28+00:00",
       "discovered_at": "2026-12-27T16:40:16+00:00",
       "updated_at": "2026-12-27T16:40:16+00:00",
-      "last_seen_at": "2026-12-27T16:40:16+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (SuccessFactors)"
@@ -100088,7 +100092,7 @@
       "posted_at": "2026-12-27T06:31:36+00:00",
       "discovered_at": "2026-12-27T16:40:16+00:00",
       "updated_at": "2026-12-27T16:40:16+00:00",
-      "last_seen_at": "2026-12-27T16:40:16+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-control-systems-engineer-vehicle-dynamics-abstraction-gilching-236324)"
@@ -100168,7 +100172,7 @@
       "posted_at": "2026-12-27T09:31:32+00:00",
       "discovered_at": "2026-12-27T16:40:16+00:00",
       "updated_at": "2026-12-27T16:40:16+00:00",
-      "last_seen_at": "2026-12-27T16:40:16+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/dss/principal-consultant-strategic-infrastructure-advisory-london-394829)"
@@ -100255,7 +100259,7 @@
       "posted_at": "2026-12-27T06:40:21+00:00",
       "discovered_at": "2026-12-27T16:40:16+00:00",
       "updated_at": "2026-12-27T16:40:16+00:00",
-      "last_seen_at": "2026-12-27T16:40:16+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/duna/remote-senior-staff-platform-engineer-450411)"
@@ -100693,6 +100697,487 @@
       ],
       "urls_seen": [
         "https://jobicy.com/jobs/172058-infrastructure-security-engineer-2"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "1f8aee98489753c9": {
+      "id": "1f8aee98489753c9",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Platform Account Executive, Enterprise",
+      "company": "Airwallex",
+      "location": "UK - London",
+      "work_mode": "onsite",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [],
+      "certifications": [],
+      "description": "Platform Account Executive, Enterprise\nAbout Airwallex\n\nAirwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize financial products of their own.\n\nWe started in Melbourne in 2015 to build the infrastructure global commerce runs on. We're the regulated backbone behind global payments: not by accident, but by design. A decade plus, 85+ licenses, and a financial infrastructure spanning North America, Europe, the Middle East, and Asia-Pacific.\n\nWe're co-headquartered in San Francisco and Singapore, with more than 2,700 people across 27 offices. We hire builders with founder-level energy, people who move fast with good judgment, dig in with real curiosity, and make calls from first principles rather than waiting to be told what to do. Read our operating principles to see it in full.\n\nHow you'll make impact\n\nYou’ll help businesses bring financial services directly into their own products, using Airwallex’s embedded finance infrastructure to support their customers across markets. You’ll own complex, consultative sales cycles from prospecting and discovery through commercial negotiation, contract signature and launch.\n\nBuild relationships with vertical SaaS companies, marketplaces, fintechs and other platforms.\n\nHelp customers embed accounts, payments, payouts, FX and cards into their products.\n\nUnderstand each customer’s business model, platform architecture and money flows, then shape a clear commercial proposition.\n\nNavigate technical integrations, onboarding, compliance requirements and multi-stakeholder buying processes.\n\nBuild pipeline across the UK/I enterprise market through account research, outbound prospecting, referrals, industry networks and targeted engagement.\n\nWork closely with SDRs, Solutions Engineering, Product, Legal, Risk, Operations and Account Management to develop business cases, run technical workshops and support a strong handover into implementation.\n\nContribute to the embedded finance sales playbook by sharing customer insight, competitive context and deal learnings.\n\nYou’ll work from our London office three days a week.\n\nWhat we're looking for\n\nEssentials\n\nFive years of sales experience, ideally in complex B2B, enterprise or technical sales.\n\nExperience owning consultative sales cycles involving multiple stakeholders and technical or API-enabled products.\n\nStrong discovery, commercial negotiation, presentation and deal-orchestration skills.\n\nThe ability to understand a customer’s business model, platform architecture and money flows, then translate complex requirements into a clear commercial proposition.\n\nA track record of building pipeline, progressing opportunities and closing deals through ambiguity and long sales cycles.\n\nThe confidence to engage stakeholders across Product, Engineering, Finance, Operations, Risk, Compliance and Customer Success.\n\nPreferred\n\nPayments experience in fintech, particularly with embedded finance, platforms, marketplaces, acquiring, payouts or issuing.\n\nExperience selling to platform customers such as vertical SaaS companies, fintechs or marketplaces.\n\nExperience selling APIs, financial infrastructure, banking-as-a-service, payment infrastructure or other technical products.\n\nAround five or more years of experience in enterprise or strategic sales.\n\nExperience navigating longer, technical sales cycles with multiple decision-makers and implementation dependencies.\n\nYou'll thrive here if\n\nYou have a track record of hitting your numbersYou're excited by a category that hasn't been won yet, and want to be early enough to shape it.\n\nYou're comfortable with ambiguity. Give you a problem, not a prescription, and you'll run with it.\n\nYou connect dots across functions and hold the big picture without losing grip on the details.\n\nYou value in-person collaboration and are happy being in the office three days a week.\n\nLearn more about your team\n\nOur Enterprise team helps large, often multinational organisations solve complex financial challenges. We’ve segmented the team by the problems they solve with our customers - moving money globally and managing treasury operations internally with our Spend solution, and embedding financial services across borders to expand their product offering for their customers with our Platform solution. This role will focus on the latter, helping customers understand what is possible with third-party embedded financial services, but will work closely with other roles who focus on first-party financial operations.\n\nIt’s a team for strategic sellers with a builder mindset, who combine strategic, value-driven thinking with deep product knowledge. We are comfortable with long deal cycles, multiple stakeholders, and ambiguity in processes. We are autonomous in our approach, taking ownership of our day to day approach and success, while working collaboratively within the team for best practices. We represent ourselves and the team with integrity and thoughtfulness, working cross-functionally in a respectful and cooperative manner. If you want to work on technically complex high-consequence deals that genuinely impact how customers go to market, this is the place to do it.\n\nApplicant Safety Policy: Fraud and Third-Party Recruiters\n\nTo protect you from recruitment scams, please be aware that Airwallex will not ask for bank details, sensitive ID numbers (i.e. passport), or any form of payment during the application or interview process. All official communication will come from an @airwallex.com email address. Please apply only through careers.airwallex.com or our official LinkedIn page.\n\nAirwallex does not accept unsolicited resumes from search firms/recruiters. Airwallex will not pay any fees to search firms/recruiters if a candidate is submitted by a search firm/recruiter unless an agreement has been entered into with respect to specific open position(s). Search firms/recruiters submitting resumes to Airwallex on an unsolicited basis shall be deemed to accept this condition, regardless of any other provision to the contrary.\n\nEqual opportunity\n\nAirwallex is proud to be an equal opportunity employer. We value diversity and anyone seeking employment at Airwallex is considered based on merit, qualifications, competence and talent. We don’t regard color, religion, race, national origin, sexual orientation, ancestry, citizenship, sex, marital or family status, disability, gender, or any other legally protected status when making our hiring decisions. If you have a disability or special need that requires accommodation, please let us know.\n\nFind more English Speaking Jobs in United Kingdom on Arbeitnow",
+      "original_url": "https://www.arbeitnow.co.uk/jobs/companies/airwallex/platform-account-executive-enterprise-london-311040",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/airwallex/platform-account-executive-enterprise-london-311040",
+      "posting_id": "arbeitnow:platform-account-executive-enterprise-london-311040",
+      "posted_at": "2026-12-27T18:40:15+00:00",
+      "discovered_at": "2026-12-27T21:03:37+00:00",
+      "updated_at": "2026-12-27T21:03:37+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
+      "classification": "NEEDS_MANUAL_VERIFICATION",
+      "classification_reasons": [
+        "email application mentioned but no address present in the readable text"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 32,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "experience requirement not stated; onsite outside India",
+        "gaps": "",
+        "breakdown": {
+          "title": 0.433,
+          "skills": 0.0,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.35,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Platform Engineer",
+        "filter_reasons": [
+          "classification NEEDS_MANUAL_VERIFICATION",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 32 < 60"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "dd1616b5b61f01a109006f41b06d671ca3a4159f",
+        "posting_id": "1f8aee98489753c9ad8da8d8c0a6e8451a245f0d",
+        "company_title": "27ba77982f1835772d3c9f29d53472f104537bf5",
+        "description": "c16e1620b5e741d34c45740a0ee2627305f5ebbb"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.co.uk/jobs/companies/airwallex/platform-account-executive-enterprise-london-311040"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "cc3005dd88b8c13a": {
+      "id": "cc3005dd88b8c13a",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Infrastructure / Platform Engineer (London)",
+      "company": "Neuphonic",
+      "location": "London",
+      "work_mode": "onsite",
+      "experience_text": "1-4 years",
+      "exp_min": 1.0,
+      "exp_max": 4.0,
+      "skills": [
+        "GCP",
+        "Kubernetes",
+        "Docker",
+        "Terraform",
+        "CI/CD",
+        "Observability",
+        "Python"
+      ],
+      "certifications": [],
+      "description": "Infrastructure / Platform Engineer (London)\nLocation: London, UK \n\nType: Full-time, in office\n\nAbout Neuphonic\n\nNeuphonic is building the next generation of voice AI, making natural, real-time speech accessible across devices, languages, and applications.\n\nOur technology enables ultra-low-latency text-to-speech, voice cloning, and multilingual speech generation. We're pushing the boundaries of what's possible with speech models, from high-performance cloud inference to running AI directly on everyday devices without expensive GPUs or an internet connection.\n\nWe're a small, ambitious team of researchers and engineers building technology used by developers and businesses around the world. Our open-source releases have reached millions of downloads, and we're growing quickly.\n\nWhy we're hiring\n\nAs our customer base grows, we need to scale our production infrastructure while maintaining the performance, reliability, and low latency that our products depend on.\n\nWe're looking for an Infrastructure / Platform Engineer to take ownership of our cloud infrastructure and inference systems. You'll work closely with our engineering and ML teams to build scalable, reliable, and cost-efficient systems.\n\nWhat you'll own\n\nCloud infrastructure: Build, manage, and scale our production infrastructure across GCP and GPU cloud providers using Kubernetes, Docker, and Terraform.\n\nInference optimisation: Continuously improve inference performance, latency, throughput, GPU utilisation, and infrastructure costs through profiling, experimentation, and iteration, rather than simply maintaining the status quo.\n\nPlatform evolution: Identify bottlenecks and inefficiencies in how we build, deploy, and serve models, and take ownership of implementing improvements.\n\nProduction reliability: Monitor critical systems, respond to incidents, and help ensure reliable service for our customers outside UK working hours.\n\nInfrastructure architecture: Make autonomous technical decisions that balance scalability, reliability, performance, and cost.\n\nCI/CD and automation: Improve deployment pipelines, infrastructure automation, monitoring, and observability.\n\nSecurity and enterprise readiness: Support secure infrastructure practices and enterprise deployment requirements.\n\nWhat we're looking for\n\n1-4 years of experience building and operating production cloud infrastructure at scale, ideally supporting applications with significant user traffic.\n\nHands-on experience with GCP, Kubernetes, Docker, Terraform, and Python.\n\nExperience with CI/CD, monitoring, observability, and production incident response.\n\nA strong understanding of infrastructure performance, scalability, and cost optimisation.\n\nExperience participating in on-call rotations or taking responsibility for production incidents.\n\nA proactive approach to engineering, with experience identifying bottlenecks, experimenting with improvements, and optimising production systems.\n\nComfortable working autonomously, making architectural decisions, and taking ownership of critical systems.\n\nNice to have\n\nExperience with AI/ML inference, GPU infrastructure, or vLLM.\n\nExperience hosting audio, speech, or real-time AI applications.\n\nExperience with C++.\n\nFamiliarity with SOC 2, ISO 27001, or other security compliance frameworks.\n\nExperience with private cloud or on-premise enterprise deployments.\n\nWho you'll work with\n\nYou'll work directly with our engineering and ML teams, helping shape the infrastructure behind Neuphonic's production models and services.\n\nWe're a small team, so you'll have real ownership and the freedom to make meaningful technical decisions. We value people who take initiative, solve problems independently, and enjoy building systems that work reliably in the real world.\n\nFind Jobs in United Kingdom on Arbeitnow",
+      "original_url": "https://www.arbeitnow.co.uk/jobs/companies/neuphonic/infrastructure-platform-engineer-london-273458",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/neuphonic/infrastructure-platform-engineer-london-273458",
+      "posting_id": "arbeitnow:infrastructure-platform-engineer-london-273458",
+      "posted_at": "2026-12-27T18:40:13+00:00",
+      "discovered_at": "2026-12-27T21:03:37+00:00",
+      "updated_at": "2026-12-27T21:03:37+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.co.uk/jobs/companies/neuphonic/infrastructure-platform-engineer-london-273458)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 81,
+        "category": "Strong Match",
+        "primary": false,
+        "matched_skills": [
+          "GCP",
+          "Kubernetes",
+          "Docker",
+          "Terraform",
+          "CI/CD",
+          "Observability",
+          "Python"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: GCP, Kubernetes, Terraform, Python; title close to 'Platform Engineer'; 3.4 yrs fits 1–4 yrs; onsite outside India; relevant experience: incident",
+        "gaps": "",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.825,
+          "cloud": 1.0,
+          "experience": 1.0,
+          "seniority": 0.8,
+          "location": 0.35,
+          "projects": 0.333,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Platform Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "3ddacfc0094fe8ecbc5e1a2a6f2ab341a2d77b26",
+        "posting_id": "cc3005dd88b8c13ae2655115466bf27930191e8a",
+        "company_title": "1f0e7bda914f868bdb38256d9eafa9375adada1d",
+        "description": "fd338ea0a9dccedf3173679dafb41aff1b418b4f"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.co.uk/jobs/companies/neuphonic/infrastructure-platform-engineer-london-273458"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "e0f46d4ac245aa38": {
+      "id": "e0f46d4ac245aa38",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Senior DevSecOps Engineer",
+      "company": "Ialtaholdings",
+      "location": "Cardiff",
+      "work_mode": "hybrid",
+      "experience_text": "5+ years",
+      "exp_min": 5.0,
+      "exp_max": null,
+      "skills": [
+        "DevSecOps",
+        "Helm",
+        "Observability",
+        "AWS",
+        "CI/CD",
+        "Infrastructure as Code",
+        "Disaster Recovery",
+        "SRE",
+        "Kubernetes",
+        "Docker",
+        "Terraform"
+      ],
+      "certifications": [],
+      "description": "Senior DevSecOps Engineer\nSenior DevSecOps Engineer\n\n(Full-time | Hybrid - 3 days in office, 2 days from home | Helm – Private Markets Operating System)\n\nWho We Are\n\nHelm is part of the iAltA ecosystem — a next-generation financial services platform purpose-built to power the future of private markets.\n\nHelm is the modern operating platform for private markets — collapsing the fragmented tools, manual workflows, and disconnected data that define the industry today. Combining the strengths of Delio, Verivend, and Betterfront in a unified platform, Helm streamlines capital raising, investor relations, and ongoing fund operations for asset managers and private market firms across the full investment lifecycle.\n\nAt Helm, every leader must have growth-company DNA: operating with speed, clarity, resilience, and accountability in a complex, high-change environment. We are an AI-enabled organization; we expect all team members to actively leverage AI tools to work smarter, move faster, and continuously improve outcomes. Things move fast, and we value action, intention, and teamwork above all else.\n\nWe Are Looking For\n\nWe are looking for an experienced Senior DevSecOps Engineer to strengthen our existing engineering and infrastructure team at Helm CoreOS. You will play a key role in maintaining and evolving a secure, scalable and highly available technology platform operating within the financial services industry. We are looking for someone with exceptionally high engineering standards, an automation-first mindset and a proactive approach to security, infrastructure, monitoring and operational excellence. You should be comfortable taking ownership, challenging existing processes and identifying opportunities to improve the security, reliability and efficiency of our technology estate.\n\nIn This Role, You Will:\n\nMaintain, secure and optimise our AWS cloud infrastructure.\n\nStrengthen existing DevSecOps practices across the engineering team.\n\nDrive automation across infrastructure, security and deployment processes.\n\nDevelop and maintain secure CI/CD pipelines.\n\nEnhance observability through centralised logging, monitoring, alerting and automated incident detection.\n\nProactively identify and remediate security vulnerabilities.\n\nImplement and maintain infrastructure as code.\n\nImprove platform availability, resilience, scalability and performance.\n\nSupport incident response, root cause analysis and preventative measures.\n\nSupport security and regulatory compliance initiatives, including SOC 2.\n\nEvaluate and implement modern security and infrastructure tooling.\n\nSupport disaster recovery and business continuity capabilities.\n\nChampion security by design throughout the software development lifecycle.\n\nTo Be Successful, You Will Have\n\n5+ years of experience in DevSecOps, DevOps, Cloud Engineering or Site Reliability Engineering.\n\nStrong hands-on experience with AWS.\n\nExperience with Kubernetes, Docker and containerised environments.\n\nStrong understanding of cloud security, networking and identity and access management.\n\nExperience with infrastructure as code, such as Terraform.\n\nExperience building and maintaining automated CI/CD pipelines.\n\nExperience with modern monitoring, logging and observability tooling.\n\nExperience with automated vulnerability scanning, cloud security and threat detection tooling.\n\nStrong scripting and automation capabilities.\n\nExperience operating production environments with high availability and security requirements.\n\nExcellent troubleshooting and analytical skills.\n\nExceptionally high technical and engineering standards.\n\nA proactive rather than reactive approach to infrastructure and security.\n\nA preference for automation over repetitive manual processes.\n\nStrong ownership and accountability.\n\nA genuine interest in emerging technologies and modern tooling.\n\nSomeone who can work independently while strengthening and supporting an established engineering team.\n\nThe ability to balance security, operational reliability and commercial requirements.\n\nExceptionally high technical and engineering standards.\n\nA proactive rather than reactive approach to infrastructure and security.\n\nA preference for automation over repetitive manual processes.\n\nStrong ownership and accountability.\n\nA genuine interest in emerging technologies and modern tooling.\n\nSomeone who can work independently while strengthening and supporting an established engineering team.\n\nThe ability to balance security, operational reliability and commercial requirements.\n\nBonus Experience\n\nExperience within fintech, financial services, legal, healthcare or similarly regulated industries.\n\nExperience supporting SOC 2, ISO 27001 or equivalent security frameworks.\n\nExperience with SIEM, CSPM and cloud-native security platforms.\n\nAWS professional or security certifications.\n\nExperience with multi-tenant SaaS platforms.\n\nExperience with cloud cost optimisation and capacity management.\n\nYou Will Embody Helm and iAltA’s Core Values\n\n Intentional, but Opportunistic – We Say Yes!\n\n Adaptability\n\n Loyalty\n\n Team First, Ego Last\n\n Always Learning\n\nWhy Join Helm CoreOS?\n\nWork on a complex, evolving technology platform within the private markets industry.\n\nJoin an established engineering team with ambitious growth plans.\n\nDirectly influence infrastructure, security and engineering practices.\n\nWork with modern cloud-native technologies and automated tooling.\n\nHybrid working from our Cardiff office.\n\nOpportunity to take meaningful ownership of technical decisions and continuous improvement.\n\nAdditional Information\n\nThis job description is not exhaustive; other duties may be assigned as needed. A background check may be conducted following a conditional offer of employment. iAltA is an equal opportunity employer. We are committed to creating a high-performing healthy culture and environment for all employees. \n\nFind Jobs in United Kingdom on Arbeitnow",
+      "original_url": "https://www.arbeitnow.co.uk/jobs/companies/ialtaholdings/senior-devsecops-engineer-cardiff-467330",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/ialtaholdings/senior-devsecops-engineer-cardiff-467330",
+      "posting_id": "arbeitnow:senior-devsecops-engineer-cardiff-467330",
+      "posted_at": "2026-12-27T15:55:35+00:00",
+      "discovered_at": "2026-12-27T21:03:37+00:00",
+      "updated_at": "2026-12-27T21:03:37+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.co.uk/jobs/companies/ialtaholdings/senior-devsecops-engineer-cardiff-467330)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 79,
+        "category": "Good Match",
+        "primary": false,
+        "matched_skills": [
+          "AWS",
+          "DevSecOps",
+          "Helm",
+          "Observability",
+          "CI/CD",
+          "Infrastructure as Code",
+          "Kubernetes",
+          "Docker",
+          "Terraform"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS, DevSecOps, Helm, Kubernetes, Terraform; title close to 'DevSecOps Engineer'; needs 5+ yrs (candidate 3.4); hybrid outside India; relevant experience: healthcare, incident",
+        "gaps": "needs 5+ yrs (candidate 3.4); senior level is above candidate's mid level",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.883,
+          "cloud": 1.0,
+          "experience": 0.52,
+          "seniority": 0.65,
+          "location": 0.35,
+          "projects": 0.667,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevSecOps Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "7b9a330c97ca5e47786a7ad4c0b01a389bd5a722",
+        "posting_id": "e0f46d4ac245aa38c588ef3c76703f98cffb15bb",
+        "company_title": "24d1441003a54c80bd151072bfee400b78a6cf60",
+        "description": "ddb991489ef02787de2e602264d4bbbf428156f0"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.co.uk/jobs/companies/ialtaholdings/senior-devsecops-engineer-cardiff-467330"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "29816cf26ebaca1d": {
+      "id": "29816cf26ebaca1d",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Engineering Manager, Site Reliability Engineering",
+      "company": "Baseten",
+      "location": "London",
+      "work_mode": "hybrid",
+      "experience_text": "4+ years",
+      "exp_min": 4.0,
+      "exp_max": null,
+      "skills": [
+        "SRE",
+        "Datadog",
+        "Observability",
+        "Kubernetes",
+        "EKS",
+        "GKE",
+        "Prometheus",
+        "Loki",
+        "ELK",
+        "Grafana",
+        "Infrastructure as Code",
+        "Terraform",
+        "Helm",
+        "GitOps",
+        "Flux",
+        "ArgoCD"
+      ],
+      "certifications": [],
+      "description": "Engineering Manager, Site Reliability Engineering\nABOUT BASETEN\n\nBaseten brings inference, training, and execution together on one platform. Thousands of companies rely on Baseten to build and scale AI in production with the performance, reliability, and control they need to own their intelligence. With 99.99% uptime and safety built in – from controls designed to protect data and secure workloads to setting boundaries for agents – Baseten powers the fastest growing companies in the world including Canva, Cognition, Coinbase, Datadog, and HubSpot. Founded in 2019 and based in San Francisco, Baseten is valued at $30 billion and has raised more than $5 billion from leading investors.\n\nTHE ROLE\n\nAs the Engineering Manager for Site Reliability Engineering in London, you will build and lead Baseten’s first SRE team outside North America. You’ll hire and directly manage a team of site reliability engineers who define and codify the gold standards of day 2 operations for our ML inference platform. That covers the systems, automations, observability tooling, and incident processes that keep our multi-cloud infrastructure reliable at scale.\n\nYou are a people-first leader with a deep SRE background. You set a high bar for reliability and operational excellence, engage credibly in technical discussions and code reviews, and know how to build a culture of ownership and accountability. You’ll spend most of your time close to the work: unblocking your team, shaping technical direction, and developing your engineers. You’ll work closely with our SRE team in the North America to extend coverage across time zones and keep reliability practices consistent wherever our engineers are. This role is based in our new London office, onsite 3 days a week.\n\nRESPONSIBILITIES\n\nRecruit, hire, and grow Baseten’s first SRE team in London, with ongoing coaching, feedback, and career development through regular 1:1s.\n\nSet clear performance expectations, hold a high bar, and foster a culture of ownership, accountability, and continuous improvement.\n\nOwn the reliability of Baseten’s multi-cloud Kubernetes infrastructure during your team’s hours, including incident response, post-mortems, and remediation tracking.\n\nPartner with SRE leadership in the US to design follow-the-sun on-call rotations, escalation paths, and handoff processes.\n\nServe as the escalation point for major incidents, drive resolution with urgency, and make sure the team learns from every incident.\n\nDrive technical decisions through design reviews, code reviews, and architectural discussions. Turn the reliability roadmap into clear team priorities and milestones, and hold the team accountable for delivering them.\n\nLead the team in defining and instrumenting SLOs and SLIs, and in building observability infrastructure (metrics, logging, dashboards, and alerting) as code.\n\nTurn recurring failure patterns and tribal knowledge into runbooks, automated mitigations, and self-healing systems.\n\nPartner with engineering, forward deployed, capacity, and product teams to raise the operational floor across the company, and represent your team’s progress, capacity, and tradeoffs clearly to leadership.\n\nEnsure the fleet is healthy and operational across all clusters. Interact with vendors and internal teams to remediate node failures and reliability concerns.\n\nExercise and encourage good judgment on tooling and architectural tradeoffs, with a bias against unnecessary complexity.\n\nREQUIREMENTS\n\n4+ years of experience directly managing engineers in an SRE, cloud infrastructure, or platform engineering context.\n\nExtensive hands-on experience with Kubernetes, with the ability to engage credibly in architectural discussions and code reviews (multi-cloud experience across EKS, GKE, or similar is a strong plus).\n\nStrong background building and maintaining scalable production infrastructure.\n\nStrong foundation in observability tooling: metrics (VictoriaMetrics, Prometheus), logging (Loki, ELK), dashboards (Grafana), and alerting pipelines.\n\nExperience with infrastructure-as-code (Terraform, Helm) and GitOps workflows (Flux CD, ArgoCD).\n\nExperience leading incident response, running post-mortems, and building on-call rotations and runbooks.\n\nTrack record of recruiting and growing engineering talent.\n\nStrong written and verbal communication skills, with the ability to collaborate across time zones and influence without direct authority.\n\nOpenness to learning about ML infrastructure. Prior machine learning experience is not required.\n\nAbility to work onsite in our London office 3 days a week.\n\nNICE TO HAVE\n\nExperience building a new team or establishing an engineering presence in a new region.\n\nObservability-as-code experience.\n\nBackground in multi-cloud and hybrid environments.\n\nFamiliarity with incident management platforms (incident.io or similar).\n\nBackground in GPU infrastructure, or in diagnosing runtime issues around latency, memory behaviour, GPU utilisation, and concurrency.\n\nBENEFITS\n\nHealthcare coverage for you and your dependents, including no-cost options and mental health support\n\nFully paid parental leave and family planning benefits\n\nLife and disability insurance\n\nRetirement savings plan\n\nPaid time off to rest and recharge\n\nTeam offsites twice a year\n\nLunch and snacks in the office\n\nCompetitive salary and meaningful equity\n\nBenefits are tailored to your location. Your recruiter can share the details for where you’ll be based.\n\nApply now to embark on a rewarding journey in shaping the future of AI! If you are a motivated individual with a passion for machine learning and a desire to be part of a collaborative and forward-thinking team, we would love to hear from you.\n\nAt Baseten, we are committed to fostering a diverse and inclusive workplace. We welcome applications from everyone and do not discriminate on the basis of age, disability, gender reassignment, marriage or civil partnership, pregnancy or maternity, race, religion or belief, sex, or sexual orientation. If you need any adjustments during the application or interview process, please let us know.\n\nCompensation: £185K – £276K • Offers Equity\n\n • £185K – £276K • Offers Equity\n\nFind more English Speaking Jobs in United Kingdom on Arbeitnow",
+      "original_url": "https://www.arbeitnow.co.uk/jobs/companies/baseten/engineering-manager-site-reliability-engineering-london-309103",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/baseten/engineering-manager-site-reliability-engineering-london-309103",
+      "posting_id": "arbeitnow:engineering-manager-site-reliability-engineering-london-309103",
+      "posted_at": "2026-12-27T15:40:14+00:00",
+      "discovered_at": "2026-12-27T21:03:37+00:00",
+      "updated_at": "2026-12-27T21:03:37+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.co.uk/jobs/companies/baseten/engineering-manager-site-reliability-engineering-london-309103)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 67,
+        "category": "Moderate Match",
+        "primary": false,
+        "matched_skills": [
+          "Observability",
+          "Kubernetes",
+          "Loki",
+          "Grafana",
+          "Infrastructure as Code",
+          "Terraform",
+          "Helm",
+          "GitOps"
+        ],
+        "missing_skills": [
+          "Datadog",
+          "EKS",
+          "GKE",
+          "Prometheus",
+          "ELK",
+          "Flux",
+          "ArgoCD"
+        ],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: Kubernetes, Loki, Grafana, Terraform, Helm, GitOps; title close to 'Site Reliability Engineer'; needs 4+ yrs (candidate 3.4); hybrid outside India; relevant experience: gitops, healthcare, incident, runbook",
+        "gaps": "Missing: Datadog, EKS, GKE, Prometheus, ELK, Flux, ArgoCD; needs 4+ yrs (candidate 3.4); manager level is above candidate's mid level",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.675,
+          "cloud": 0.5,
+          "experience": 0.82,
+          "seniority": 0.0,
+          "location": 0.35,
+          "projects": 1.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Site Reliability Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "2f2b1490dd625d80deb88ccf4e26f9e777658b01",
+        "posting_id": "29816cf26ebaca1d80fb2d260d5fdf30ddb26291",
+        "company_title": "8f373c674239dd28dadf2fe664c31e54c8cf4f02",
+        "description": "c202dd3221759bd7261231aff7dafe8aab29141f"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.co.uk/jobs/companies/baseten/engineering-manager-site-reliability-engineering-london-309103"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "8051fba5b0dfd86b": {
+      "id": "8051fba5b0dfd86b",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Software Engineer Intern, Infrastructure",
+      "company": "Talos Trading",
+      "location": "London",
+      "work_mode": "hybrid",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "CI/CD",
+        "Infrastructure as Code",
+        "Observability",
+        "Python",
+        "Java",
+        "Linux",
+        "Bash",
+        "AWS",
+        "GCP"
+      ],
+      "certifications": [],
+      "description": "Software Engineer Intern, Infrastructure\nTalos: Institutional Fabric for the Digital Asset Market\n\nFounded in 2018, Talos provides institutional-grade trading technology for the global digital asset market, powering many of the major players in the crypto ecosystem. Our mission is clear: to advance the mass adoption of digital assets by seamlessly connecting institutions to the digital asset ecosystem. We are committed to building the most innovative and trusted platform in the world, supporting the entire trading lifecycle.\n\nAt Talos, you’ll find an environment that champions kindness and respect, values diverse perspectives, and upholds inclusivity at every turn. We believe every member of our team brings invaluable insights and abilities that drive Talos forward. In our pursuit of excellence, we foster a culture of trust, integrity, collaboration, and mutual growth.\n\nWe are a tight-knit yet globally distributed team of highly experienced engineers and business leaders, with hubs in New York, London, Singapore, and Cyprus. Whether in-office or remote, you’ll be part of a hybrid-friendly environment where your unique talents and insights will play a crucial role in building something extraordinary\n\nSoftware Engineer Intern, Infrastructure\n\nTalos is seeking an Software Engineering Intern to join our Infrastructure team for the Summer 2027. As an Software Engineering Intern on the Infrastucture team at Talos, you will work alongside engineering teams to build, scale and maintain the system that powers Talo’s trading and settlement platform. The team is made up of engineers that know building great systems takes time, and we spend the time to ensure the safety, security and performance of our platform. We value strong communication skills and the ability to get things done in a collaborative environment.\n\nThis internship will run for 12 weeks.\n\nWant to learn more about Talos’s engineering culture? Check out Sonic, our first open-source project which allows Talos to achieve microsecond network stack latency in Go: https://github.com/talostrading/sonic\n\nResponsibilities\n\nCollaborate with the team to design, maintain and scale infrastructure systems\n\nContribute to automation initiatives, including CI/CD pipelines, infrastructure-as-code, and deployment tooling\n\nSupport the performance of production systems through monitoring, logging and observability improvements\n\nCross-functionally communicate with teams to understand and implement infrastructure requirements\n\nBe part of an open and transparent culture\n\nIdeal Experience\n\nClass of 2028 pursuing a Bachelor’s degree in Computer Science or related field\n\nExperience with one or more programming languages (e.g., Python, Go, Java, or similar)\n\nFamiliarity with Linux systems, shell scripting and/or networking fundamentals\n\nExposure to cloud platforms and online hosting (e.g. AWS, GCP)\n\nInterest in distributed systems and platform engineering\n\nDemonstrated development experience (applicable coursework, projects, internships, etc.)\n\nExperience in either crypto or finance, or a strong desire to learn\n\nExcellent written and verbal communication skills\n\nLocal to London HQ\n\nCheck out these videos and links to learn more about Talos and our culture!\n\nSpotlight Article: Talos Snapshot by DRW\n\nPodcast: 2023 episode with co-founders Anton & Ethan\n\nWebsite: Explore Talos: Products, Investors, Team & More\n\nCase Studies: Real world examples of client solutions\n\nAwards: Talos Wins Hedgeweek Global Digital Assets Award 2024\n\nCulture: Award-winning, Forbes-listed, low-attrition team\n\nAndreessen Horowitz re: Talos: \"The company best suited to drive institutional adoption is one that understands traditional capital markets deeply and is forward-thinking enough to fully grasp the promise of crypto. Talos is that company.\"\n\nBenefits\n\nYou will also enjoy a comprehensive array of competitive benefits, regardless of your location, within our warm, welcoming, and ambitious company culture. Some of our benefits include:\n\nRetirement plan contributions\n\nUnlimited Vacation + a PTO bonus: Employees that take 15 days of vacation, with 5 days being consecutive, receive a $2000 USD bonus.\n\nBonus and stock ownership\n\nMedical, dental, and vision insurance\n\nPaid parental leave for 20 weeks, after 1 year of service\n\nGlobal offsites and team outings\n\nA one-time stipend towards at-home office set-up for all employees\n\nA wellness credit of $50 accrued monthly, to go towards things like gym memberships, ski-passes, and work out classes.\n\nA lunch credit of $25 USD towards lunches for days in-office\n\nDonation matching up to $100 USD annually\n\nOther in-office perks: Catered lunches on Tuesdays, snacks, and drinks\n\nCheck out other open positions listed on our website\n\nTalos is proud to be an Equal Opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, transgender status, sexual stereotypes, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics. Talos is committed to providing reasonable accommodations for candidates with disabilities in our recruiting process. If you need any assistance or accommodations due to a disability, please let us know at \nTo protect the interests of all parties, Talos Trading, LLC and its affiliates (“Talos”) strongly discourage submission of unsolicited resumes from any source other than directly from a candidate.\n\nTalos will NOT pay fees, commissions or compensation of any kind (“Fees”) for any placement or hire resulting from the receipt of an unsolicited resume. Talos will consider any candidate for whom an Agency has submitted an unsolicited resume to have been referred by the Agency free of any charges or fees and Talos reserves the right to contact, interview, and hire the candidate directly.\n\nAgencies, search firms, recruitment firms and similar organizations (“Agencies”) must obtain advance written approval from Talos’s internal recruiting team to submit resumes, AND must sign a valid fully executed placement agreement with Talos in order to be eligible to receive any Fees from Talos. Talos will not pay a Fee to any Agency that does not have such agreement in place. By submitting a resume without a signed agreement, you acknowledge and accept these terms.\n\n© Talos Trading, \nBy submitting your application and pursuing job candidacy, you consent to the processing of your personal information in connection with our Applicant & Employee Privacy Notice. \n\nFind Jobs in United Kingdom on Arbeitnow",
+      "original_url": "https://www.arbeitnow.co.uk/jobs/companies/talos-trading/software-engineer-intern-infrastructure-london-213061",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/talos-trading/software-engineer-intern-infrastructure-london-213061",
+      "posting_id": "arbeitnow:software-engineer-intern-infrastructure-london-213061",
+      "posted_at": "2026-12-27T15:40:12+00:00",
+      "discovered_at": "2026-12-27T21:03:37+00:00",
+      "updated_at": "2026-12-27T21:03:37+00:00",
+      "last_seen_at": "2026-12-27T21:03:37+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.co.uk/jobs/companies/talos-trading/software-engineer-intern-infrastructure-london-213061)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 58,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "AWS",
+          "GCP",
+          "CI/CD",
+          "Infrastructure as Code",
+          "Observability",
+          "Python",
+          "Linux",
+          "Bash"
+        ],
+        "missing_skills": [
+          "Java"
+        ],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS, GCP, Python, Bash; experience requirement not stated; hybrid outside India",
+        "gaps": "Missing: Java; intern level",
+        "breakdown": {
+          "title": 0.5,
+          "skills": 0.637,
+          "cloud": 1.0,
+          "experience": 0.5,
+          "seniority": 0.6,
+          "location": 0.35,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Infrastructure Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 58 < 60",
+          "excluded job type: internship"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "c43047b2dbbcd9e3d80eb39af0be2c6450caf224",
+        "posting_id": "8051fba5b0dfd86b2df59129b8bae80b78ce4f85",
+        "company_title": "63c2f076ac015649e63dc65bce8fbae7aa42e8dc",
+        "description": "f3a2913587038212eb3af4e89337493d41b2b17d"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.co.uk/jobs/companies/talos-trading/software-engineer-intern-infrastructure-london-213061"
       ],
       "notification": {},
       "evidence_type": "api_description",

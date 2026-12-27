@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T16:40:45+00:00",
-  "last_successful_scan": "2026-12-27T16:39:12+00:00",
-  "last_run": "2026-12-27T16:39:12+00:00",
+  "generated_at": "2026-12-27T21:03:43+00:00",
+  "last_successful_scan": "2026-12-27T21:03:25+00:00",
+  "last_run": "2026-12-27T21:03:25+00:00",
   "stats": {
-    "total_discovered": 1074,
+    "total_discovered": 1079,
     "confirmed_email_jobs": 99,
     "listed_jobs": 43,
     "review_jobs": 47,
@@ -16,23 +16,23 @@
     "average_match_score": 67.8,
     "by_classification": {
       "NO_EMAIL_FOUND": 177,
-      "EXTERNAL_ATS_ONLY": 732,
+      "EXTERNAL_ATS_ONLY": 736,
       "EMAIL_CONTACT_FOUND_NOT_APPLICATION_CONFIRMED": 17,
       "EMAIL_APPLICATION_CONFIRMED": 99,
       "EXPIRED_OR_CLOSED": 26,
       "LINKEDIN_DIRECT_APPLICATION": 11,
-      "NEEDS_MANUAL_VERIFICATION": 12
+      "NEEDS_MANUAL_VERIFICATION": 13
     },
     "by_source": [
       {
         "name": "Arbeitnow",
         "key": "arbeitnow",
-        "last_run": "2026-12-27T16:39:31+00:00",
-        "last_success": "2026-12-27T16:39:31+00:00",
+        "last_run": "2026-12-27T21:03:34+00:00",
+        "last_success": "2026-12-27T21:03:34+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
-        "discovered": 190,
+        "discovered": 195,
         "listed": 0
       },
       {
@@ -60,8 +60,8 @@
       {
         "name": "Hacker News",
         "key": "hn_whoishiring",
-        "last_run": "2026-12-27T16:39:24+00:00",
-        "last_success": "2026-12-27T16:39:24+00:00",
+        "last_run": "2026-12-27T21:03:32+00:00",
+        "last_success": "2026-12-27T21:03:32+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
@@ -93,8 +93,8 @@
       {
         "name": "LinkedIn posts",
         "key": "linkedin_posts",
-        "last_run": "2026-12-27T16:39:12+00:00",
-        "last_success": "2026-12-27T16:39:12+00:00",
+        "last_run": "2026-12-27T21:03:25+00:00",
+        "last_success": "2026-12-27T21:03:25+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": "2 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
