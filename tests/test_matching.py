@@ -120,3 +120,15 @@ def test_large_experience_gap_is_rejected(sample_profile, settings):
     r = m.score(job_from("Hiring Azure DevOps Engineer, 15+ years, remote India. AKS, Terraform, Azure DevOps, Helm, "
                          "GitHub Actions, Prometheus. Share resume at a@b.test"))
     assert r["score"] <= 59 and any("yrs" in c for c in r["caps_applied"])
+
+
+def test_us_staffing_posts_are_location_capped(sample_profile, settings):
+    from engine.cv_matcher import CVMatcher
+    from scraper.job_parser import parse_posting
+    from storage.models import RawPosting
+    m = CVMatcher(sample_profile, settings)
+    j = parse_posting(RawPosting(source="linkedin_posts", source_type="linkedin_post", url="https://x.test/us",
+                                 text="Hiring USA DevOps Engineer. Azure, AKS, Terraform, Kubernetes. "
+                                      "Send your resume and visa status to a@b.test"))
+    r = m.score(j)
+    assert r["score"] <= settings["matching"]["caps"].get("max_score_location_incompatible", 59)

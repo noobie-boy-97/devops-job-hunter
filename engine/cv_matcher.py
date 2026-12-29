@@ -45,6 +45,9 @@ RESTRICTED_REMOTE = re.compile(
 ROLE_FAMILY = re.compile(
     r"\b(devops|dev ops|devsecops|sre|site reliability|reliability|cloud|platform|infrastructure|infra|kubernetes|k8s|"
     r"build|release|systems? engineer|linux|azure|aws|gcp|terraform|automation|ci/cd|operations engineer|mlops)\b", re.I)
+# US staffing posts: they ask for visa status / W2 / C2C / OPT and hire inside the US only
+US_MARKET = re.compile(r"\b(?:visa status|w2|w-2|c2c|corp[- ]to[- ]corp|opt\b|cpt\b|h1b|h-1b|gc[- ]ead|usc\b|"
+                       r"must be local to|locals? only|usa\b|united states)", re.I)
 VISA_RE = re.compile(r"\b(?:visa sponsorship|relocation (?:support|assistance|package)|we sponsor|sponsor(?:ship)? available)\b", re.I)
 
 
@@ -175,6 +178,9 @@ class CVMatcher:
             c.lower() in low for c in ("bengaluru", "bangalore", "pune", "hyderabad", "chennai", "gurugram", "gurgaon",
                                        "noida", "delhi", "mumbai", "jaipur", "ahmedabad", "kolkata", "indore"))
         restricted = RESTRICTED_REMOTE.search(loc)
+        us = US_MARKET.search(f"{job.title} {loc}")
+        if us and not in_home:
+            return 0.1, f"US-market post ({us.group(0).strip()})"
         if job.work_mode == "remote":
             if restricted and not in_home:
                 return 0.15, f"remote but restricted ({restricted.group(0).strip()})"
