@@ -106,3 +106,16 @@ def test_test_draft_goes_to_own_mailbox_and_is_not_recorded(tmp_path, monkeypatc
     raw = fakes[0].appended[0][2].decode()
     assert "To: me@example.test" in raw and "[TEST DRAFT]" in raw and "hr@acme.test" not in raw.split("\n\n")[0]
     assert not (tmp_path / "drafts.json").exists()
+
+
+def test_no_second_draft_to_same_address(tmp_path):
+    db = JobDatabase(str(tmp_path))
+    a = job()
+    b = job(url="https://www.linkedin.com/posts/c-activity-7405000000000000003-x")
+    b.title = "Senior Azure DevOps Engineer"
+    db.upsert(a)
+    db.upsert(b)
+    picked = create_drafts.select_jobs(db, {}, None, True)
+    assert len(picked) == 1
+    picked = create_drafts.select_jobs(db, {"jobs": {picked[0][0].id: "x"}}, None, True)
+    assert picked == []

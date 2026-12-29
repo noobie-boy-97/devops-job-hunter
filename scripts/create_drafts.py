@@ -48,6 +48,8 @@ def candidate_from_cv(cv_path: str | None) -> dict:
 
 def select_jobs(db: JobDatabase, st: dict, since, include_all: bool) -> list:
     drafted = st.setdefault("jobs", {})
+    # never two drafts to the same address (one recruiter often reposts the same role)
+    seen = {(db.jobs[i].get("recruiter_email") or "").lower() for i in drafted if i in db.jobs} - {""}
     out = []
     for jid in db.jobs:
         job = db.get(jid)
@@ -56,6 +58,9 @@ def select_jobs(db: JobDatabase, st: dict, since, include_all: bool) -> list:
             continue
         # every listed job not drafted before: older posts can become a match later (more text indexed),
         # so "discovered since the last run" would miss them; drafts.json already prevents repeats
+        if to.lower() in seen:
+            continue
+        seen.add(to.lower())
         out.append((job, to))
     out.sort(key=lambda x: -x[0].match.get("score", 0))
     return out
