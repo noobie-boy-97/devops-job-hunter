@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T18:03:58+00:00",
+  "updated_at": "2026-12-29T23:40:04+00:00",
   "jobs": {
     "2981bb0c7ac8d692": {
       "id": "2981bb0c7ac8d692",
@@ -26,7 +26,7 @@
       "posted_at": "2026-12-16T16:37:54+00:00",
       "discovered_at": "2026-12-21T17:09:59+00:00",
       "updated_at": "2026-12-21T17:09:59+00:00",
-      "last_seen_at": "2026-12-29T18:03:26+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -8416,7 +8416,7 @@
       "posted_at": "2026-12-21T09:31:29+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-26T02:22:01+00:00",
-      "last_seen_at": "2026-12-29T18:03:27+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-platform-engineer-basel-173766)"
@@ -10277,7 +10277,7 @@
       "posted_at": "2026-12-19T03:31:24+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-27T16:40:16+00:00",
-      "last_seen_at": "2026-12-29T18:03:27+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/microsoft-cloud-infrastructure-architect-zurich-240408)"
@@ -10783,7 +10783,7 @@
       "posted_at": "2026-12-18T12:31:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-27T16:40:16+00:00",
-      "last_seen_at": "2026-12-29T18:03:27+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-25128)"
@@ -11894,7 +11894,7 @@
       "posted_at": "2026-12-18T12:31:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-27T16:40:16+00:00",
-      "last_seen_at": "2026-12-29T18:03:27+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/cloud-and-platform-engineer-zurich-261365)"
@@ -11987,7 +11987,7 @@
       "posted_at": "2026-12-18T12:31:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-27T16:40:16+00:00",
-      "last_seen_at": "2026-12-29T18:03:27+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-infrastructure-engineer-bern-122345)"
@@ -58477,7 +58477,7 @@
       "posted_at": "2026-12-23T17:20:09+00:00",
       "discovered_at": "2026-12-23T22:58:00+00:00",
       "updated_at": "2026-12-29T02:25:53+00:00",
-      "last_seen_at": "2026-12-29T18:03:27+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/exotec/senior-hardware-devops-engineer-linux-bare-metal-lille-126286)"
@@ -60492,7 +60492,7 @@
       "posted_at": "2026-12-03T05:04:34+00:00",
       "discovered_at": "2026-12-24T05:02:51+00:00",
       "updated_at": "2026-12-27T05:34:02+00:00",
-      "last_seen_at": "2026-12-27T05:34:02+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'Send your CV' next to hiring@secureminds.pro",
@@ -60588,7 +60588,7 @@
       "posted_at": "2026-12-17T06:33:57+00:00",
       "discovered_at": "2026-12-24T05:02:51+00:00",
       "updated_at": "2026-12-24T05:02:51+00:00",
-      "last_seen_at": "2026-12-27T05:34:02+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'Send your updated CV' next to samruddhi.akkewar@alphacom.in",
@@ -63254,7 +63254,7 @@
       "posted_at": "2026-12-24T03:55:29+00:00",
       "discovered_at": "2026-12-24T05:02:51+00:00",
       "updated_at": "2026-12-24T05:02:51+00:00",
-      "last_seen_at": "2026-12-29T18:03:28+00:00",
+      "last_seen_at": "2026-12-29T23:39:56+00:00",
       "classification": "NEEDS_MANUAL_VERIFICATION",
       "classification_reasons": [
         "email application mentioned but no address present in the readable text"
@@ -64191,7 +64191,7 @@
       "posted_at": "2026-12-17T12:21:07+00:00",
       "discovered_at": "2026-12-24T10:38:26+00:00",
       "updated_at": "2026-12-24T10:38:26+00:00",
-      "last_seen_at": "2026-12-29T02:25:52+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -64274,7 +64274,7 @@
       "posted_at": "2026-12-24T06:40:16+00:00",
       "discovered_at": "2026-12-24T10:38:26+00:00",
       "updated_at": "2026-12-29T18:03:26+00:00",
-      "last_seen_at": "2026-12-29T18:03:26+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/supercell/senior-automation-engineer-device-farms-london-418721)"
@@ -64944,7 +64944,7 @@
       "posted_at": "2026-12-24T15:40:16+00:00",
       "discovered_at": "2026-12-24T17:28:49+00:00",
       "updated_at": "2026-12-24T17:28:49+00:00",
-      "last_seen_at": "2026-12-29T18:03:28+00:00",
+      "last_seen_at": "2026-12-29T23:39:56+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/eh-energy/facility-infrastructure-manager-nyon-303548)"
@@ -65022,7 +65022,7 @@
       "posted_at": "2026-12-24T12:40:18+00:00",
       "discovered_at": "2026-12-24T17:28:49+00:00",
       "updated_at": "2026-12-24T17:28:49+00:00",
-      "last_seen_at": "2026-12-29T18:03:28+00:00",
+      "last_seen_at": "2026-12-29T23:39:56+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/intonate/senior-software-engineer-platform-zurich-14619)"
@@ -65112,7 +65112,7 @@
       "posted_at": "2026-12-24T12:30:44+00:00",
       "discovered_at": "2026-12-24T17:28:49+00:00",
       "updated_at": "2026-12-24T17:28:49+00:00",
-      "last_seen_at": "2026-12-29T18:03:28+00:00",
+      "last_seen_at": "2026-12-29T23:39:56+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/senior-security-software-engineer-devsecops-zurich-29611)"
@@ -68453,7 +68453,7 @@
       "posted_at": "2026-12-25T03:07:24+00:00",
       "discovered_at": "2026-12-25T09:32:56+00:00",
       "updated_at": "2026-12-25T09:32:56+00:00",
-      "last_seen_at": "2026-12-29T18:03:27+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/optotune/rd-senior-systems-engineer-dietikon-zurich-302490)"
@@ -68633,7 +68633,7 @@
       "posted_at": "2026-12-25T05:15:19+00:00",
       "discovered_at": "2026-12-25T09:32:58+00:00",
       "updated_at": "2026-12-29T02:25:52+00:00",
-      "last_seen_at": "2026-12-29T18:03:27+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://jobicy.com/jobs/171406-research-engineer-data-infrastructure-2)"
@@ -70014,7 +70014,7 @@
       "posted_at": "2026-12-25T15:55:33+00:00",
       "discovered_at": "2026-12-25T16:53:50+00:00",
       "updated_at": "2026-12-25T16:53:50+00:00",
-      "last_seen_at": "2026-12-29T18:03:27+00:00",
+      "last_seen_at": "2026-12-29T23:39:56+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/nebius/cloud-infrastructure-capacity-manager-agentic-search-amsterdam-306631)"
@@ -70102,7 +70102,7 @@
       "posted_at": "2026-12-25T15:31:24+00:00",
       "discovered_at": "2026-12-25T16:53:50+00:00",
       "updated_at": "2026-12-25T16:53:50+00:00",
-      "last_seen_at": "2026-12-29T18:03:27+00:00",
+      "last_seen_at": "2026-12-29T23:39:56+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/athora-netherlands/interim-azure-data-platform-engineer-amsterdam-65779)"
@@ -70186,7 +70186,7 @@
       "posted_at": "2026-12-25T09:40:14+00:00",
       "discovered_at": "2026-12-25T16:53:50+00:00",
       "updated_at": "2026-12-29T02:25:52+00:00",
-      "last_seen_at": "2026-12-29T18:03:27+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/member-of-technical-staff-platform-london-29700)"
@@ -72229,7 +72229,7 @@
       "posted_at": "2026-12-26T06:55:22+00:00",
       "discovered_at": "2026-12-26T09:07:48+00:00",
       "updated_at": "2026-12-26T09:07:48+00:00",
-      "last_seen_at": "2026-12-29T18:03:28+00:00",
+      "last_seen_at": "2026-12-29T23:39:56+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/ewor/ai-infrastructure-co-founder-head-of-product-100-remote-nantes-210118)"
@@ -72314,7 +72314,7 @@
       "posted_at": "2026-12-26T06:52:07+00:00",
       "discovered_at": "2026-12-26T09:07:48+00:00",
       "updated_at": "2026-12-26T09:07:48+00:00",
-      "last_seen_at": "2026-12-29T18:03:28+00:00",
+      "last_seen_at": "2026-12-29T23:39:56+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/rh-partners/ingenieur-systemes-reseaux-et-cloud-h-f-bordeaux-211524)"
@@ -72399,8 +72399,8 @@
       "posting_id": "arbeitnow:senior-sales-systems-engineer-paris-186756",
       "posted_at": "2026-12-26T03:55:20+00:00",
       "discovered_at": "2026-12-26T09:07:48+00:00",
-      "updated_at": "2026-12-26T09:07:48+00:00",
-      "last_seen_at": "2026-12-29T18:03:28+00:00",
+      "updated_at": "2026-12-29T23:39:55+00:00",
+      "last_seen_at": "2026-12-29T23:39:56+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/veeamsoftware/senior-sales-systems-engineer-paris-186756)"
@@ -72451,7 +72451,8 @@
         "arbeitnow"
       ],
       "urls_seen": [
-        "https://www.arbeitnow.fr/jobs/companies/veeamsoftware/senior-sales-systems-engineer-paris-186756"
+        "https://www.arbeitnow.fr/jobs/companies/veeamsoftware/senior-sales-systems-engineer-paris-186756",
+        "https://www.arbeitnow.fr/jobs/companies/veeamsoftware/lead-sales-systems-engineer-paris-10087"
       ],
       "notification": {},
       "evidence_type": "api_description",
@@ -74705,7 +74706,7 @@
       "posted_at": "2026-12-13T09:59:20+00:00",
       "discovered_at": "2026-12-27T05:34:02+00:00",
       "updated_at": "2026-12-27T05:34:02+00:00",
-      "last_seen_at": "2026-12-27T05:34:02+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -75454,7 +75455,7 @@
       "posted_at": "2026-12-14T05:04:19+00:00",
       "discovered_at": "2026-12-27T05:34:02+00:00",
       "updated_at": "2026-12-27T05:34:02+00:00",
-      "last_seen_at": "2026-12-27T05:34:02+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'Send your updated resume' next to hemalatha@cygnuspro.com",
@@ -76475,7 +76476,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "title": "Senior DevOps Engineer",
-      "company": "Unknown company",
+      "company": "vadenconsultancy.com (from email domain)",
       "location": "India",
       "work_mode": "unknown",
       "experience_text": "8–12 Years",
@@ -76495,16 +76496,26 @@
       "posting_id": "linkedin:7537469216841596929",
       "posted_at": "2026-12-12T10:51:40+00:00",
       "discovered_at": "2026-12-27T05:34:02+00:00",
-      "updated_at": "2026-12-27T05:34:02+00:00",
-      "last_seen_at": "2026-12-29T02:25:52+00:00",
-      "classification": "NO_EMAIL_FOUND",
+      "updated_at": "2026-12-29T23:39:54+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
-        "no email address in the posting"
+        "explicit instruction 'Share your updated resume' next to chirag.p@vadenconsultancy.com",
+        "verified from search-engine indexed text of the public post"
       ],
-      "recruiter_email": null,
-      "all_emails": [],
-      "application_instructions": null,
-      "evidence": {},
+      "recruiter_email": "chirag.p@vadenconsultancy.com",
+      "all_emails": [
+        "chirag.p@vadenconsultancy.com"
+      ],
+      "application_instructions": "Share your updated resume at: Chirag.P@vadenconsultancy.com",
+      "evidence": {
+        "excerpt": "Share your updated resume at: Chirag.P@vadenconsultancy.com",
+        "source_url": "https://www.linkedin.com/posts/bharathkumar-reddy-n_hiring-devops-devops-activity-7537469216841596929-s4zE",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "Share your updated resume",
+        "email": "chirag.p@vadenconsultancy.com",
+        "obfuscated": false
+      },
       "match": {
         "score": 59,
         "category": "Reject",
@@ -76535,9 +76546,6 @@
         ],
         "closest_target_role": "DevOps Engineer",
         "filter_reasons": [
-          "classification NO_EMAIL_FOUND",
-          "no verified recruiter email",
-          "no saved evidence sentence",
           "match score 59 < 60"
         ],
         "apply_link": false
@@ -76545,6 +76553,8 @@
       "fingerprints": {
         "url": "f87cef4837c6fd5420299a4e8f3ea45eb7469cbc",
         "posting_id": "a0f3180a15e71d8b692cedea21fff009b801d85d",
+        "company_title_email": "ebf63881b125918ac2ac428cafe07ceb89d70dbc",
+        "company_title": "08b3ffbee6667ab3dce0ad3133786b58ed68e049",
         "description": "57da60ccd692d05840bc3dfefbbe4a71fff7d858"
       },
       "sources_seen": [
@@ -100599,7 +100609,7 @@
       "posted_at": "2026-12-27T06:40:21+00:00",
       "discovered_at": "2026-12-27T16:40:16+00:00",
       "updated_at": "2026-12-27T16:40:16+00:00",
-      "last_seen_at": "2026-12-29T18:03:27+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/duna/remote-senior-staff-platform-engineer-450411)"
@@ -101560,7 +101570,7 @@
       "posted_at": "2026-12-27T21:40:16+00:00",
       "discovered_at": "2026-12-28T01:07:54+00:00",
       "updated_at": "2026-12-28T01:07:54+00:00",
-      "last_seen_at": "2026-12-29T18:03:27+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/npv/remote-middle-senior-staff-site-reliability-engineer-k8s-46387)"
@@ -101659,7 +101669,7 @@
       "posted_at": "2026-12-27T21:55:37+00:00",
       "discovered_at": "2026-12-28T01:07:54+00:00",
       "updated_at": "2026-12-28T01:07:54+00:00",
-      "last_seen_at": "2026-12-29T18:03:27+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/gardacp/infrastructure-engineer-geneva-geneva-251511)"
@@ -102178,7 +102188,7 @@
       "posted_at": "2026-12-28T00:40:11+00:00",
       "discovered_at": "2026-12-28T08:09:06+00:00",
       "updated_at": "2026-12-28T08:09:06+00:00",
-      "last_seen_at": "2026-12-29T18:03:27+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/everfield/it-cloud-manager-krumbach-165364)"
@@ -105313,7 +105323,7 @@
       "posted_at": "2026-12-28T15:40:11+00:00",
       "discovered_at": "2026-12-28T19:02:10+00:00",
       "updated_at": "2026-12-28T19:02:10+00:00",
-      "last_seen_at": "2026-12-29T18:03:27+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/upvest/head-of-engineering-platform-berlin-118687)"
@@ -105488,7 +105498,7 @@
       "posted_at": "2026-12-28T14:00:43+00:00",
       "discovered_at": "2026-12-28T19:02:11+00:00",
       "updated_at": "2026-12-28T19:02:11+00:00",
-      "last_seen_at": "2026-12-29T18:03:27+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/synovolt-ag/automation-engineer-sps-programmierer-thun-177316)"
@@ -106245,7 +106255,7 @@
       "title": "DevOps Engineer",
       "company": "Unknown company",
       "location": "Location: Pan India 💼 Experience: 6-9 Years (Notice Period:",
-      "work_mode": "unknown",
+      "work_mode": "hybrid",
       "experience_text": "10+ Years",
       "exp_min": 10.0,
       "exp_max": null,
@@ -106261,8 +106271,8 @@
       "posting_id": "linkedin:7538185329221160961",
       "posted_at": "2026-12-14T10:17:15+00:00",
       "discovered_at": "2026-12-29T02:25:52+00:00",
-      "updated_at": "2026-12-29T02:25:52+00:00",
-      "last_seen_at": "2026-12-29T02:25:52+00:00",
+      "updated_at": "2026-12-29T23:39:54+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -106281,7 +106291,7 @@
         "missing_skills": [],
         "matched_certifications": [],
         "missing_certifications": [],
-        "explanation": "Skills: AWS; title close to 'DevOps Engineer'; needs 10+ yrs (candidate 3.4); in India",
+        "explanation": "Skills: AWS; title close to 'DevOps Engineer'; needs 10+ yrs (candidate 3.4); hybrid in India",
         "gaps": "needs 10+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
         "breakdown": {
           "title": 1.0,
@@ -107632,7 +107642,7 @@
       "posted_at": "2026-12-28T18:08:57+00:00",
       "discovered_at": "2026-12-29T02:25:52+00:00",
       "updated_at": "2026-12-29T02:25:52+00:00",
-      "last_seen_at": "2026-12-29T18:03:27+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/laminar-projects/innovative-project-planner-data-centres-buildings-high-tech-infrastructure-north-and-south-uk-hybrid-london-219105)"
@@ -107710,7 +107720,7 @@
       "posted_at": "2026-12-28T18:08:57+00:00",
       "discovered_at": "2026-12-29T02:25:53+00:00",
       "updated_at": "2026-12-29T02:25:53+00:00",
-      "last_seen_at": "2026-12-29T18:03:27+00:00",
+      "last_seen_at": "2026-12-29T23:39:56+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/laminar-projects/innovative-project-controls-manager-data-centres-buildings-high-tech-infrastructure-uk-hybrid-london-19261)"
@@ -110288,7 +110298,7 @@
       "posted_at": "2026-12-29T08:30:55+00:00",
       "discovered_at": "2026-12-29T10:04:30+00:00",
       "updated_at": "2026-12-29T10:04:30+00:00",
-      "last_seen_at": "2026-12-29T18:03:26+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/hydromapper-gmbh/solution-architect-tech-lead-3d-saas-und-aws-hamburg-142080)"
@@ -110385,7 +110395,7 @@
       "posted_at": "2026-12-29T06:20:19+00:00",
       "discovered_at": "2026-12-29T10:04:30+00:00",
       "updated_at": "2026-12-29T10:04:30+00:00",
-      "last_seen_at": "2026-12-29T18:03:26+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/cara-care/remote-senior-data-engineer-data-platform-analytics-based-in-germany-222907)"
@@ -110480,7 +110490,7 @@
       "posted_at": "2026-12-29T03:40:19+00:00",
       "discovered_at": "2026-12-29T10:04:30+00:00",
       "updated_at": "2026-12-29T10:04:30+00:00",
-      "last_seen_at": "2026-12-29T18:03:27+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/manychat/senior-cloud-security-engineer-amsterdam-netherlands-414752)"
@@ -111147,7 +111157,7 @@
       "posted_at": "2026-12-16T11:34:46+00:00",
       "discovered_at": "2026-12-29T11:52:32+00:00",
       "updated_at": "2026-12-29T11:52:32+00:00",
-      "last_seen_at": "2026-12-29T11:52:32+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'Share your CV' next to career@gotechnosys.com",
@@ -112329,8 +112339,8 @@
       "posting_id": "linkedin:7540463566869405696",
       "posted_at": "2026-12-20T17:10:09+00:00",
       "discovered_at": "2026-12-29T11:52:32+00:00",
-      "updated_at": "2026-12-29T11:52:32+00:00",
-      "last_seen_at": "2026-12-29T11:52:32+00:00",
+      "updated_at": "2026-12-29T23:39:54+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -112380,7 +112390,8 @@
         "description": "5b472e44945b3bd6e5abb401b7eff5a3f467833f"
       },
       "sources_seen": [
-        "linkedin_freelance"
+        "linkedin_freelance",
+        "linkedin_posts"
       ],
       "urls_seen": [
         "https://www.linkedin.com/posts/aditi-aggarwal-b94864253_%F0%9D%97%94%F0%9D%97%BB-%F0%9D%97%B5%F0%9D%97%BC%F0%9D%98%82%F0%9D%97%BF%F0%9D%97%B9%F0%9D%98%86-%F0%9D%97%B3%F0%9D%97%BF%F0%9D%97%B2%F0%9D%97%B2%F0%9D%97%B9%F0%9D%97%AE%F0%9D%97%BB%F0%9D%97%B0%F0%9D%97%B2%F0%9D%97%BF-%F0%9D%98%84-activity-7540463566869405696-RYjL"
@@ -112506,7 +112517,7 @@
       "posted_at": "2026-12-29T10:20:08+00:00",
       "discovered_at": "2026-12-29T11:52:32+00:00",
       "updated_at": "2026-12-29T11:52:32+00:00",
-      "last_seen_at": "2026-12-29T18:03:26+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/netzbest-gmbh/senior-systemadministrator-microsoft-cloud-citrix-deutschlandweit-449)"
@@ -112596,7 +112607,7 @@
       "posted_at": "2026-12-29T09:31:28+00:00",
       "discovered_at": "2026-12-29T11:52:32+00:00",
       "updated_at": "2026-12-29T11:52:32+00:00",
-      "last_seen_at": "2026-12-29T18:03:26+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/rewire/cloud-engineer-heidelberg-174485)"
@@ -112687,7 +112698,7 @@
       "posted_at": "2026-12-29T09:55:22+00:00",
       "discovered_at": "2026-12-29T11:52:32+00:00",
       "updated_at": "2026-12-29T11:52:32+00:00",
-      "last_seen_at": "2026-12-29T18:03:27+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/deliveroo/software-engineer-backend-bi-platform-london-261745)"
@@ -114678,7 +114689,7 @@
       "posted_at": "2026-12-29T15:55:33+00:00",
       "discovered_at": "2026-12-29T18:03:26+00:00",
       "updated_at": "2026-12-29T18:03:26+00:00",
-      "last_seen_at": "2026-12-29T18:03:26+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/andurilindustries/senior-systems-engineer-sydney-australia-458903)"
@@ -114758,7 +114769,7 @@
       "posted_at": "2026-12-29T15:55:33+00:00",
       "discovered_at": "2026-12-29T18:03:26+00:00",
       "updated_at": "2026-12-29T18:03:26+00:00",
-      "last_seen_at": "2026-12-29T18:03:26+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/andurilindustries/senior-quality-systems-engineer-united-kingdom-london-124501)"
@@ -114840,7 +114851,7 @@
       "posted_at": "2026-12-29T12:40:14+00:00",
       "discovered_at": "2026-12-29T18:03:26+00:00",
       "updated_at": "2026-12-29T18:03:26+00:00",
-      "last_seen_at": "2026-12-29T18:03:26+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/tem/deputy-platform-architect-united-kingdom-216229)"
@@ -114923,7 +114934,7 @@
       "posted_at": "2026-12-29T12:40:14+00:00",
       "discovered_at": "2026-12-29T18:03:27+00:00",
       "updated_at": "2026-12-29T18:03:27+00:00",
-      "last_seen_at": "2026-12-29T18:03:27+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/staff-platform-engineer-london-145055)"
@@ -115001,7 +115012,7 @@
       "posted_at": "2026-12-29T15:51:49+00:00",
       "discovered_at": "2026-12-29T18:03:27+00:00",
       "updated_at": "2026-12-29T18:03:27+00:00",
-      "last_seen_at": "2026-12-29T18:03:27+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/siden-sian-noreade/responsable-du-pole-it-support-infrastructure-et-materiel-h-f-wasquehal-1965)"
@@ -115083,7 +115094,7 @@
       "posted_at": "2026-12-29T15:51:48+00:00",
       "discovered_at": "2026-12-29T18:03:27+00:00",
       "updated_at": "2026-12-29T18:03:27+00:00",
-      "last_seen_at": "2026-12-29T18:03:27+00:00",
+      "last_seen_at": "2026-12-29T23:39:55+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/hemeria/stage-devops-et-processus-ci-cd-f-h-16000-angouleme-259164)"
@@ -115648,6 +115659,1570 @@
       ],
       "urls_seen": [
         "https://jobicy.com/jobs/169283-staff-platform-security-engineer-100-remote-within-spain"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "c8c7c9885a2eb8c9": {
+      "id": "c8c7c9885a2eb8c9",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "GCP Cloud DevOps Engineer",
+      "company": "excelra.com (from email domain)",
+      "location": "Bangalore, Delhi",
+      "work_mode": "hybrid",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "GCP"
+      ],
+      "certifications": [],
+      "description": "GCP Cloud DevOps Engineer Contract Opportunity\n| Bangalore | Delhi (Hybrid) ⏱️ Immediate joiners to 30 days. Send your CV to shyamala.gunde@excelra.com",
+      "original_url": "https://www.linkedin.com/posts/atul-singh-409353b3_urgent-opening-job-title-activity-7536870202311991297-8Ugy",
+      "linkedin_url": "https://www.linkedin.com/posts/atul-singh-409353b3_urgent-opening-job-title-activity-7536870202311991297-8Ugy",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7536870202311991297",
+      "posted_at": "2026-12-10T19:11:24+00:00",
+      "discovered_at": "2026-12-29T23:39:54+00:00",
+      "updated_at": "2026-12-29T23:39:54+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "classification_reasons": [
+        "explicit instruction 'Send your CV' next to shyamala.gunde@excelra.com",
+        "verified from search-engine indexed text of the public post"
+      ],
+      "recruiter_email": "shyamala.gunde@excelra.com",
+      "all_emails": [
+        "shyamala.gunde@excelra.com"
+      ],
+      "application_instructions": "Send your CV to shyamala.gunde@excelra.com",
+      "evidence": {
+        "excerpt": "Send your CV to shyamala.gunde@excelra.com",
+        "source_url": "https://www.linkedin.com/posts/atul-singh-409353b3_urgent-opening-job-title-activity-7536870202311991297-8Ugy",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "Send your CV",
+        "email": "shyamala.gunde@excelra.com",
+        "obfuscated": false
+      },
+      "match": {
+        "score": 69,
+        "category": "Moderate Match",
+        "primary": true,
+        "matched_skills": [
+          "GCP"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: GCP; title close to 'DevOps Engineer'; experience requirement not stated; hybrid in India",
+        "gaps": "full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.5,
+          "cloud": 1.0,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.85,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "f34bd3e4c0c375bc3a935fe8fb0c774551627bbe",
+        "posting_id": "c8c7c9885a2eb8c95470b9406e27aba69487585e",
+        "company_title_email": "a57951547ae9a74aa974fbd9ab89a0fedc375f36",
+        "company_title": "879df0754f2e429cb5778116cab8cc6ff829382b",
+        "description": "a7aedca7f430214e4f2ddacbd1e51fcba268e2b8"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/atul-singh-409353b3_urgent-opening-job-title-activity-7536870202311991297-8Ugy"
+      ],
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2026-12-29T23:40:03+00:00"
+      },
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "3bcec53cf0e21493": {
+      "id": "3bcec53cf0e21493",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "DevOps",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [],
+      "certifications": [],
+      "description": "Technical Lead Data DevOps Expert Wanted\nWe are looking for an experienced Technical Lead / Senior Technical Professional with strong expertise in Data Management, DevOps, Production Support, and ...",
+      "original_url": "https://www.linkedin.com/posts/premali-shintre-0121991a_hiring-technicallead-devops-activity-7539609663395397632-z33k",
+      "linkedin_url": "https://www.linkedin.com/posts/premali-shintre-0121991a_hiring-technicallead-devops-activity-7539609663395397632-z33k",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7539609663395397632",
+      "posted_at": "2026-12-18T08:37:02+00:00",
+      "discovered_at": "2026-12-29T23:39:54+00:00",
+      "updated_at": "2026-12-29T23:39:54+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 59,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "title close to 'DevOps Engineer'; experience requirement not stated; location not stated",
+        "gaps": "full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.5,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.5,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [
+          "classification NO_EMAIL_FOUND",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 59 < 60"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "3bb600136c98514ed5f4293a76f57c7dd784b2c0",
+        "posting_id": "3bcec53cf0e2149326e98f473688a9ee73f45b60",
+        "description": "c58275081cd50a440fa631797a104feab42f533a"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/premali-shintre-0121991a_hiring-technicallead-devops-activity-7539609663395397632-z33k"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "a13ccab896b22a5c": {
+      "id": "a13ccab896b22a5c",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Senior DevOps Engineer",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": "7–12 Years",
+      "exp_min": 7.0,
+      "exp_max": 12.0,
+      "skills": [],
+      "certifications": [],
+      "description": "Senior DevOps Engineer Cloud Migration Consultant ...\nWe're Hiring: Senior DevOps Engineer / Cloud Migration Consultant (Contract) Experience: 7–12 Years (Preferred) Role: Senior DevOps Engineer / Cloud ...",
+      "original_url": "https://www.linkedin.com/posts/disha-bisht-27b227191_hiring-devops-cloudmigration-activity-7538950944877592576-MkaD",
+      "linkedin_url": "https://www.linkedin.com/posts/disha-bisht-27b227191_hiring-devops-cloudmigration-activity-7538950944877592576-MkaD",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7538950944877592576",
+      "posted_at": "2026-12-16T12:59:32+00:00",
+      "discovered_at": "2026-12-29T23:39:54+00:00",
+      "updated_at": "2026-12-29T23:39:54+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 53,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "title close to 'DevOps Engineer'; needs 7+ yrs (candidate 3.4); location not stated",
+        "gaps": "needs 7+ yrs (candidate 3.4); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.5,
+          "cloud": 0.5,
+          "experience": 0.0,
+          "seniority": 0.65,
+          "location": 0.5,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [
+          "classification NO_EMAIL_FOUND",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 53 < 60"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "5da60422099612c2b3aba1a4b029e856e3a023ce",
+        "posting_id": "a13ccab896b22a5c4d3c25da28ec5b72f468d1b0",
+        "description": "fde41eee1ade99194d775ea18cd221ce30d42efc"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/disha-bisht-27b227191_hiring-devops-cloudmigration-activity-7538950944877592576-MkaD"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "4f1bdb650d7057ce": {
+      "id": "4f1bdb650d7057ce",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "DevOps Engineer",
+      "company": "Unknown company",
+      "location": "Bangalore",
+      "work_mode": "unknown",
+      "experience_text": "8+ Years",
+      "exp_min": 8.0,
+      "exp_max": null,
+      "skills": [
+        "Kubernetes",
+        "Docker",
+        "Terraform",
+        "Helm",
+        "AWS",
+        "Azure",
+        "GCP"
+      ],
+      "certifications": [],
+      "description": "DevOps Engineer Wanted in Bangalore\n𝗪𝗲'𝗿𝗲 𝗛𝗶𝗿𝗶𝗻𝗴 | 𝗟𝗲𝗮𝗱 𝗗𝗲𝘃𝗢𝗽𝘀 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿 𝗟𝗼𝗰𝗮𝘁𝗶𝗼𝗻: Bangalore 𝗘𝘅𝗽𝗲𝗿𝗶𝗲𝗻𝗰𝗲: 8+ Years 𝗠𝘂𝘀𝘁-𝗛𝗮𝘃𝗲 𝗦𝗸𝗶𝗹𝗹𝘀: • Kubernetes, Docker, Terraform, and Helm. • AWS / Azure / GCP. ...",
+      "original_url": "https://www.linkedin.com/posts/madhavi-nalla-58a0a01a7_%F0%9D%97%9B%F0%9D%97%B2%F0%9D%97%B9%F0%9D%97%B9%F0%9D%97%BC-%F0%9D%97%96%F0%9D%97%BC%F0%9D%97%BB%F0%9D%97%BB%F0%9D%97%B2%F0%9D%97%B0%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%BC%F0%9D%97%BB%F0%9D%98%80-%F0%9D%97%AA%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B2-activity-7538505513462988802-6Hyc",
+      "linkedin_url": "https://www.linkedin.com/posts/madhavi-nalla-58a0a01a7_%F0%9D%97%9B%F0%9D%97%B2%F0%9D%97%B9%F0%9D%97%B9%F0%9D%97%BC-%F0%9D%97%96%F0%9D%97%BC%F0%9D%97%BB%F0%9D%97%BB%F0%9D%97%B2%F0%9D%97%B0%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%BC%F0%9D%97%BB%F0%9D%98%80-%F0%9D%97%AA%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B2-activity-7538505513462988802-6Hyc",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7538505513462988802",
+      "posted_at": "2026-12-15T07:29:33+00:00",
+      "discovered_at": "2026-12-29T23:39:54+00:00",
+      "updated_at": "2026-12-29T23:39:54+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 59,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "AWS",
+          "Azure",
+          "GCP",
+          "Kubernetes",
+          "Docker",
+          "Terraform",
+          "Helm"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS, Azure, GCP, Kubernetes, Terraform, Helm; title close to 'DevOps Engineer'; needs 8+ yrs (candidate 3.4); in India",
+        "gaps": "needs 8+ yrs (candidate 3.4)",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.825,
+          "cloud": 1.0,
+          "experience": 0.0,
+          "seniority": 0.8,
+          "location": 0.85,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [
+          "capped at 59: needs 8+ yrs, candidate has 3.4"
+        ],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [
+          "classification NO_EMAIL_FOUND",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 59 < 60"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "38fda8840254f7625efd6104d2652b23f97a56a4",
+        "posting_id": "4f1bdb650d7057cea4c12e1ebc2c94e0578c37e2",
+        "description": "2ebebae9f4fd8b22abdd653b3e9bd36fdb9ea684"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/madhavi-nalla-58a0a01a7_%F0%9D%97%9B%F0%9D%97%B2%F0%9D%97%B9%F0%9D%97%B9%F0%9D%97%BC-%F0%9D%97%96%F0%9D%97%BC%F0%9D%97%BB%F0%9D%97%BB%F0%9D%97%B2%F0%9D%97%B0%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%BC%F0%9D%97%BB%F0%9D%98%80-%F0%9D%97%AA%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B2-activity-7538505513462988802-6Hyc"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "a2207fdc6099fd31": {
+      "id": "a2207fdc6099fd31",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Senior DevSecOps Engineer",
+      "company": "Unknown company",
+      "location": "Bengaluru",
+      "work_mode": "hybrid",
+      "experience_text": "8+ Years",
+      "exp_min": 8.0,
+      "exp_max": null,
+      "skills": [
+        "DevSecOps",
+        "Azure",
+        "Azure DevOps"
+      ],
+      "certifications": [],
+      "description": "Senior DevSecOps Engineer Wanted in Bengaluru\nHiring: Senior DevSecOps Engineer Location: Bengaluru (Hybrid) Experience: 8+ Years Key Skills Required: Azure Cloud Services Azure DevOps GitHub & GitHub ...",
+      "original_url": "https://www.linkedin.com/posts/akhila-velupally-773808218_hiring-devsecops-azurecloud-activity-7538869480676990977-kNbm",
+      "linkedin_url": "https://www.linkedin.com/posts/akhila-velupally-773808218_hiring-devsecops-azurecloud-activity-7538869480676990977-kNbm",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7538869480676990977",
+      "posted_at": "2026-12-16T07:35:49+00:00",
+      "discovered_at": "2026-12-29T23:39:54+00:00",
+      "updated_at": "2026-12-29T23:39:54+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 59,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "Azure",
+          "DevSecOps",
+          "Azure DevOps"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: Azure, DevSecOps, Azure DevOps; title close to 'DevSecOps Engineer'; needs 8+ yrs (candidate 3.4); hybrid in India",
+        "gaps": "needs 8+ yrs (candidate 3.4); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.767,
+          "cloud": 1.0,
+          "experience": 0.0,
+          "seniority": 0.65,
+          "location": 0.85,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [
+          "capped at 59: needs 8+ yrs, candidate has 3.4"
+        ],
+        "closest_target_role": "DevSecOps Engineer",
+        "filter_reasons": [
+          "classification NO_EMAIL_FOUND",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 59 < 60"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "5a62a9308bea57408ac42a2f2bc2fcc1b1521ff1",
+        "posting_id": "a2207fdc6099fd31b89926fbe631d4acde8d6c12",
+        "description": "c958c4561532d97cca8e319ba41b11dcfc2a64f4"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/akhila-velupally-773808218_hiring-devsecops-azurecloud-activity-7538869480676990977-kNbm"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "4c6b41023d0d786c": {
+      "id": "4c6b41023d0d786c",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Lead DevOps Engineer",
+      "company": "costaffglobal.com (from email domain)",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": "8+ Years",
+      "exp_min": 8.0,
+      "exp_max": null,
+      "skills": [],
+      "certifications": [],
+      "description": "Lead DevOps Engineer Job Opening - 8+ Years Experience\n📩Interested candidates can share their updated resumes via LinkedIn to kavitha@costaffglobal.com … please share your updated resume via DM",
+      "original_url": "https://www.linkedin.com/posts/hemalatha-putturu-8b6b44251_hiring-leaddevops-devopsjobs-activity-7538823649139650560-9sD4",
+      "linkedin_url": "https://www.linkedin.com/posts/hemalatha-putturu-8b6b44251_hiring-leaddevops-devopsjobs-activity-7538823649139650560-9sD4",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7538823649139650560",
+      "posted_at": "2026-12-16T04:33:42+00:00",
+      "discovered_at": "2026-12-29T23:39:54+00:00",
+      "updated_at": "2026-12-29T23:39:54+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "classification_reasons": [
+        "explicit instruction 'share their updated resumes' next to kavitha@costaffglobal.com",
+        "verified from search-engine indexed text of the public post"
+      ],
+      "recruiter_email": "kavitha@costaffglobal.com",
+      "all_emails": [
+        "kavitha@costaffglobal.com"
+      ],
+      "application_instructions": "📩Interested candidates can share their updated resumes via LinkedIn to kavitha@costaffglobal.com … please share your updated resume via DM",
+      "evidence": {
+        "excerpt": "📩Interested candidates can share their updated resumes via LinkedIn to kavitha@costaffglobal.com … please share your updated resume via DM",
+        "source_url": "https://www.linkedin.com/posts/hemalatha-putturu-8b6b44251_hiring-leaddevops-devopsjobs-activity-7538823649139650560-9sD4",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "share their updated resumes",
+        "email": "kavitha@costaffglobal.com",
+        "obfuscated": false
+      },
+      "match": {
+        "score": 51,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "title close to 'DevOps Engineer'; needs 8+ yrs (candidate 3.4); location not stated",
+        "gaps": "needs 8+ yrs (candidate 3.4); lead level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.5,
+          "cloud": 0.5,
+          "experience": 0.0,
+          "seniority": 0.3,
+          "location": 0.5,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [
+          "match score 51 < 60"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "8c66453e3f54fd63a506a694178f127ef950c665",
+        "posting_id": "4c6b41023d0d786cf1b5e410c49993b8d5864555",
+        "company_title_email": "47eaf19548395ec46747119670876250f2b29e83",
+        "company_title": "f05f8c0a29d698a81e65c517952d64c9af89b6f5",
+        "description": "c3ad521be1d5ed3f5ca1303644f5e5f6620cdcf9"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/hemalatha-putturu-8b6b44251_hiring-leaddevops-devopsjobs-activity-7538823649139650560-9sD4"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "398eea490ef89252": {
+      "id": "398eea490ef89252",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Lead DevOps Engineer",
+      "company": "enterrecruitment.com (from email domain)",
+      "location": "Bangalore",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [],
+      "certifications": [],
+      "description": "Enter Hiring Lead DevOps Engineer Bangalore\nInterested candidates can share their updated resumes at pavithra.s@enterrecruitment.com or Apply Here: https://lnkd.in/gSY52KaA",
+      "original_url": "https://www.linkedin.com/posts/swetha-duggisetty-841a5799_devops-devopsengineer-cloudengineer-activity-7538895594887581697-AzfZ",
+      "linkedin_url": "https://www.linkedin.com/posts/swetha-duggisetty-841a5799_devops-devopsengineer-cloudengineer-activity-7538895594887581697-AzfZ",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7538895594887581697",
+      "posted_at": "2026-12-16T09:19:35+00:00",
+      "discovered_at": "2026-12-29T23:39:54+00:00",
+      "updated_at": "2026-12-29T23:39:54+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "classification_reasons": [
+        "explicit instruction 'share their updated resumes' next to pavithra.s@enterrecruitment.com",
+        "verified from search-engine indexed text of the public post"
+      ],
+      "recruiter_email": "pavithra.s@enterrecruitment.com",
+      "all_emails": [
+        "pavithra.s@enterrecruitment.com"
+      ],
+      "application_instructions": "Interested candidates can share their updated resumes at pavithra.s@enterrecruitment.com or Apply Here: https://lnkd.in/gSY52KaA",
+      "evidence": {
+        "excerpt": "Interested candidates can share their updated resumes at pavithra.s@enterrecruitment.com or Apply Here: https://lnkd.in/gSY52KaA",
+        "source_url": "https://www.linkedin.com/posts/swetha-duggisetty-841a5799_devops-devopsengineer-cloudengineer-activity-7538895594887581697-AzfZ",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "share their updated resumes",
+        "email": "pavithra.s@enterrecruitment.com",
+        "obfuscated": false
+      },
+      "match": {
+        "score": 61,
+        "category": "Moderate Match",
+        "primary": true,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "title close to 'DevOps Engineer'; experience requirement not stated; in India",
+        "gaps": "lead level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.5,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.3,
+          "location": 0.85,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "542047fc55c62b568dc79b5da31a76fc79a27656",
+        "posting_id": "398eea490ef89252d444c00ee5cb3eae7f659890",
+        "company_title_email": "5ad4fac733efc64e606a62b5d52e02277061dbc4",
+        "company_title": "e410331d09bae272544036b9f7a8de7f82e7d32c",
+        "description": "3a46dcb1412f3f3842fe54eb9e047f2bab374e55"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/swetha-duggisetty-841a5799_devops-devopsengineer-cloudengineer-activity-7538895594887581697-AzfZ"
+      ],
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2026-12-29T23:40:04+00:00"
+      },
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "60b01d589093ccca": {
+      "id": "60b01d589093ccca",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Senior DevOps Engineer",
+      "company": "saanvitechin.com (from email domain)",
+      "location": "Bangalore",
+      "work_mode": "unknown",
+      "experience_text": "7+ Years",
+      "exp_min": 7.0,
+      "exp_max": null,
+      "skills": [
+        "AWS",
+        "Kubernetes"
+      ],
+      "certifications": [],
+      "description": "Senior DevOps Engineer Job in Bangalore AWS Kubernetes\nTotal Experience: 8–12 Years 🛠️ Relevant DevOps Experience: 7+ Years 💰 Budget: Up to ₹18 LPA. Kindly share your resume to: shrikanth@saanvitechin.com. ...",
+      "original_url": "https://www.linkedin.com/posts/swathi-reddy-029a3a7a_hiring-seniordevopsengineer-devopsjobs-activity-7539199726517334016-ClMs",
+      "linkedin_url": "https://www.linkedin.com/posts/swathi-reddy-029a3a7a_hiring-seniordevopsengineer-devopsjobs-activity-7539199726517334016-ClMs",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7539199726517334016",
+      "posted_at": "2026-12-17T05:28:06+00:00",
+      "discovered_at": "2026-12-29T23:39:54+00:00",
+      "updated_at": "2026-12-29T23:39:54+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "classification_reasons": [
+        "explicit instruction 'share your resume' next to shrikanth@saanvitechin.com",
+        "verified from search-engine indexed text of the public post"
+      ],
+      "recruiter_email": "shrikanth@saanvitechin.com",
+      "all_emails": [
+        "shrikanth@saanvitechin.com"
+      ],
+      "application_instructions": "Kindly share your resume to: shrikanth@saanvitechin.com. ...",
+      "evidence": {
+        "excerpt": "Kindly share your resume to: shrikanth@saanvitechin.com. ...",
+        "source_url": "https://www.linkedin.com/posts/swathi-reddy-029a3a7a_hiring-seniordevopsengineer-devopsjobs-activity-7539199726517334016-ClMs",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "share your resume",
+        "email": "shrikanth@saanvitechin.com",
+        "obfuscated": false
+      },
+      "match": {
+        "score": 59,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "AWS",
+          "Kubernetes"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS, Kubernetes; title close to 'DevOps Engineer'; needs 7+ yrs (candidate 3.4); in India",
+        "gaps": "needs 7+ yrs (candidate 3.4); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.708,
+          "cloud": 1.0,
+          "experience": 0.0,
+          "seniority": 0.65,
+          "location": 0.85,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [
+          "capped at 59: needs 7+ yrs, candidate has 3.4"
+        ],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [
+          "match score 59 < 60"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "206c416b12eef773e3a644bc1dadd63812fb6551",
+        "posting_id": "60b01d589093cccac3077d09e70ed20550c5a50e",
+        "company_title_email": "41163b5d2f7eabfd385e54524d5bba27ca7b6108",
+        "company_title": "d3407ba2dea2328ed9d82e6d49101a281744d16c",
+        "description": "8e9f4d8683ae39c784aa9869690aa9b5ce70eab9"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/swathi-reddy-029a3a7a_hiring-seniordevopsengineer-devopsjobs-activity-7539199726517334016-ClMs"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "2546055efcd93d08": {
+      "id": "2546055efcd93d08",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "DevOps",
+      "company": "Unknown company",
+      "location": "Bangalore",
+      "work_mode": "unknown",
+      "experience_text": "5–8 Years",
+      "exp_min": 5.0,
+      "exp_max": 8.0,
+      "skills": [
+        "AWS",
+        "Azure",
+        "Azure DevOps",
+        "Docker",
+        "Kubernetes"
+      ],
+      "certifications": [],
+      "description": "AWS, Azure DevOps, Docker, Kubernetes\nBangalore Experience: 5–8 Years. Interested candidates can share their updated resume. Experience: 6-9 Years (Notice Period: Immediate to 15 Days)",
+      "original_url": "https://www.linkedin.com/posts/shobana-chandrasekar-8887512a7_bangalore-devopsoperationsengineers-aws-activity-7539551206046588928-2OYa",
+      "linkedin_url": "https://www.linkedin.com/posts/shobana-chandrasekar-8887512a7_bangalore-devopsoperationsengineers-aws-activity-7539551206046588928-2OYa",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7539551206046588928",
+      "posted_at": "2026-12-18T04:44:45+00:00",
+      "discovered_at": "2026-12-29T23:39:54+00:00",
+      "updated_at": "2026-12-29T23:39:54+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 77,
+        "category": "Good Match",
+        "primary": false,
+        "matched_skills": [
+          "AWS",
+          "Azure",
+          "Azure DevOps",
+          "Docker",
+          "Kubernetes"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS, Azure, Azure DevOps, Kubernetes; title close to 'DevOps Engineer'; needs 5+ yrs (candidate 3.4); in India",
+        "gaps": "needs 5+ yrs (candidate 3.4)",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.767,
+          "cloud": 1.0,
+          "experience": 0.52,
+          "seniority": 0.8,
+          "location": 0.85,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [
+          "classification NO_EMAIL_FOUND",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "7b8fa761fe768d88bf7ebf8dee8b7c4144205304",
+        "posting_id": "2546055efcd93d083a1087e6666456d8f2ca79ec",
+        "description": "f9042935b64a157ca577047b7eda3b6e2e1dbeb4"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/shobana-chandrasekar-8887512a7_bangalore-devopsoperationsengineers-aws-activity-7539551206046588928-2OYa"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "7d899cedac0b6dd6": {
+      "id": "7d899cedac0b6dd6",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Lead DevOps Engineer",
+      "company": "Unknown company",
+      "location": "Bengaluru",
+      "work_mode": "hybrid",
+      "experience_text": "8–10 Years",
+      "exp_min": 8.0,
+      "exp_max": 10.0,
+      "skills": [],
+      "certifications": [],
+      "description": "Lead DevOps Engineer Wanted in Bengaluru\nWE'RE HIRING | LEAD DEVOPS ENGINEER Location: ITPL, Bengaluru Work Mode: Hybrid ⏳ Experience: 8–10 Years Interview: Customer Round – Face-to-Face ...",
+      "original_url": "https://www.linkedin.com/posts/laya-guptha-jan10012000_hiring-leaddevopsengineer-devopsjobs-activity-7539193789874204672-rKi7",
+      "linkedin_url": "https://www.linkedin.com/posts/laya-guptha-jan10012000_hiring-leaddevopsengineer-devopsjobs-activity-7539193789874204672-rKi7",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7539193789874204672",
+      "posted_at": "2026-12-17T05:04:30+00:00",
+      "discovered_at": "2026-12-29T23:39:54+00:00",
+      "updated_at": "2026-12-29T23:39:54+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 55,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "title close to 'DevOps Engineer'; needs 8+ yrs (candidate 3.4); hybrid in India",
+        "gaps": "needs 8+ yrs (candidate 3.4); lead level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.5,
+          "cloud": 0.5,
+          "experience": 0.0,
+          "seniority": 0.3,
+          "location": 0.85,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [
+          "classification NO_EMAIL_FOUND",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 55 < 60"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "d0367e61403ffbd72e6265ce000828945a406e59",
+        "posting_id": "7d899cedac0b6dd6678c74f205941bfda88af8d8",
+        "description": "19c2d062b5d6ccb6b5dd3dc273a605f008b09b9e"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/laya-guptha-jan10012000_hiring-leaddevopsengineer-devopsjobs-activity-7539193789874204672-rKi7"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "0a572a5e6070377a": {
+      "id": "0a572a5e6070377a",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "DevOps Engineer",
+      "company": "LogicMonitor",
+      "location": "Pune",
+      "work_mode": "unknown",
+      "experience_text": "3–5 Years",
+      "exp_min": 3.0,
+      "exp_max": 5.0,
+      "skills": [],
+      "certifications": [],
+      "description": "LogicMonitor Hiring DevOps Engineer in Pune\nWe're Hiring | DevOps Engineer at LogicMonitor! Location: Pune Experience: 3–5 Years We're looking for a passionate DevOps Engineer to join our team ...",
+      "original_url": "https://www.linkedin.com/posts/swetha-duggisetty-841a5799_devops-devopsengineer-cloudengineer-activity-7538536554655428608-aD86",
+      "linkedin_url": "https://www.linkedin.com/posts/swetha-duggisetty-841a5799_devops-devopsengineer-cloudengineer-activity-7538536554655428608-aD86",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7538536554655428608",
+      "posted_at": "2026-12-15T09:32:53+00:00",
+      "discovered_at": "2026-12-29T23:39:54+00:00",
+      "updated_at": "2026-12-29T23:39:54+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 70,
+        "category": "Good Match",
+        "primary": false,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "title close to 'DevOps Engineer'; 3.4 yrs fits 3–5 yrs; in India",
+        "gaps": "full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.5,
+          "cloud": 0.5,
+          "experience": 1.0,
+          "seniority": 0.8,
+          "location": 0.85,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [
+          "classification NO_EMAIL_FOUND",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "a5d27cdb2041f8848b2bc3f01e60f28342dde79c",
+        "posting_id": "0a572a5e6070377a13c718957a0ef10d45eebf35",
+        "company_title": "f837555b432dc1218a4ac7761f735f6ca91dd4ec",
+        "description": "270d254a23d10cd4461d984bffcec2527daf605d"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/swetha-duggisetty-841a5799_devops-devopsengineer-cloudengineer-activity-7538536554655428608-aD86"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "3b0158a64fde9924": {
+      "id": "3b0158a64fde9924",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Senior AWS DevOps Engineer",
+      "company": "refercircle.in (from email domain)",
+      "location": "Pune",
+      "work_mode": "hybrid",
+      "experience_text": "10+ Years",
+      "exp_min": 10.0,
+      "exp_max": null,
+      "skills": [
+        "AWS"
+      ],
+      "certifications": [],
+      "description": "Senior AWS DevOps Engineer Job in Pune\nWE ARE HIRING | Senior AWS DevOps / Platform Engineer ☁️ Location: Pune (Hybrid) Experience: 10+ Years. Share your updated CV at career@refercircle.in or DM me.",
+      "original_url": "https://www.linkedin.com/posts/gauri-naik-453656213_we-are-hiring-senior-aws-devops-platform-activity-7539268901516230657-qii5",
+      "linkedin_url": "https://www.linkedin.com/posts/gauri-naik-453656213_we-are-hiring-senior-aws-devops-platform-activity-7539268901516230657-qii5",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7539268901516230657",
+      "posted_at": "2026-12-17T10:02:58+00:00",
+      "discovered_at": "2026-12-29T23:39:54+00:00",
+      "updated_at": "2026-12-29T23:39:54+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "classification_reasons": [
+        "explicit instruction 'Share your updated CV' next to career@refercircle.in",
+        "verified from search-engine indexed text of the public post"
+      ],
+      "recruiter_email": "career@refercircle.in",
+      "all_emails": [
+        "career@refercircle.in"
+      ],
+      "application_instructions": "Share your updated CV at career@refercircle.in or DM me.",
+      "evidence": {
+        "excerpt": "Share your updated CV at career@refercircle.in or DM me.",
+        "source_url": "https://www.linkedin.com/posts/gauri-naik-453656213_we-are-hiring-senior-aws-devops-platform-activity-7539268901516230657-qii5",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "Share your updated CV",
+        "email": "career@refercircle.in",
+        "obfuscated": false
+      },
+      "match": {
+        "score": 59,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "AWS"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 10+ yrs (candidate 3.4); hybrid in India",
+        "gaps": "needs 10+ yrs (candidate 3.4); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.5,
+          "cloud": 1.0,
+          "experience": 0.0,
+          "seniority": 0.65,
+          "location": 0.85,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [
+          "capped at 59: needs 10+ yrs, candidate has 3.4"
+        ],
+        "closest_target_role": "AWS DevOps Engineer",
+        "filter_reasons": [
+          "match score 59 < 60"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "80170c303c3441ac9a1b9673bde1a9b3f1940f52",
+        "posting_id": "3b0158a64fde9924d2e35a285c224733f3a0f9e2",
+        "company_title_email": "dbcc5c3cdd7eae7a94668c467a0d90c5c474a89d",
+        "company_title": "e13022611d633a17f09ed2e5587036b75416f678",
+        "description": "c04b3a3ffb284899fe0734ab0c1653bd23289419"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/gauri-naik-453656213_we-are-hiring-senior-aws-devops-platform-activity-7539268901516230657-qii5"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "79e3b3d227ca9d90": {
+      "id": "79e3b3d227ca9d90",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "DevOps Engineer",
+      "company": "tekpages.in (from email domain)",
+      "location": "Pune, Mumbai, Delhi",
+      "work_mode": "unknown",
+      "experience_text": "3-5 yrs",
+      "exp_min": 3.0,
+      "exp_max": 5.0,
+      "skills": [],
+      "certifications": [],
+      "description": "Devops Engineer Wanted in Pune - 3-5 yrs Exp\nWE ARE HIRING | DevOps Engineer Locations: Pune | Mumbai | Delhi NCR ... send there resume to below mail id Nagapriya.p@tekpages.in · Like Comment.",
+      "original_url": "https://www.linkedin.com/posts/pln-lucky_devops-azure-aws-activity-7538833886085222400-O71T",
+      "linkedin_url": "https://www.linkedin.com/posts/pln-lucky_devops-azure-aws-activity-7538833886085222400-O71T",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7538833886085222400",
+      "posted_at": "2026-12-16T05:14:23+00:00",
+      "discovered_at": "2026-12-29T23:39:54+00:00",
+      "updated_at": "2026-12-29T23:39:54+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "classification_reasons": [
+        "explicit instruction 'send there resume' next to nagapriya.p@tekpages.in",
+        "verified from search-engine indexed text of the public post"
+      ],
+      "recruiter_email": "nagapriya.p@tekpages.in",
+      "all_emails": [
+        "nagapriya.p@tekpages.in"
+      ],
+      "application_instructions": "Delhi NCR ... send there resume to below mail id Nagapriya.p@tekpages.in · Like Comment.",
+      "evidence": {
+        "excerpt": "Delhi NCR ... send there resume to below mail id Nagapriya.p@tekpages.in · Like Comment.",
+        "source_url": "https://www.linkedin.com/posts/pln-lucky_devops-azure-aws-activity-7538833886085222400-O71T",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "send there resume",
+        "email": "nagapriya.p@tekpages.in",
+        "obfuscated": false
+      },
+      "match": {
+        "score": 70,
+        "category": "Good Match",
+        "primary": true,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "title close to 'DevOps Engineer'; 3.4 yrs fits 3–5 yrs; in India",
+        "gaps": "full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.5,
+          "cloud": 0.5,
+          "experience": 1.0,
+          "seniority": 0.8,
+          "location": 0.85,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "ea21eb99bca8f1f636d8620892ca09e2c013e8b5",
+        "posting_id": "79e3b3d227ca9d90cc3aabd2353fdcce74950d76",
+        "company_title_email": "212a4b7e07450762c392e79f30d30ee63fbe1cca",
+        "company_title": "6219a054144c176a091e18be8a0d6340e21cc2d4",
+        "description": "b102176c615cc3abc577457e3952d129275d6cd2"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/pln-lucky_devops-azure-aws-activity-7538833886085222400-O71T"
+      ],
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2026-12-29T23:40:03+00:00"
+      },
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "c2d233f6a73ebaac": {
+      "id": "c2d233f6a73ebaac",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "DevOps",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [],
+      "certifications": [],
+      "description": "Durgadevi M posted this\nEmail your updated CV, current CTC, expected CTC and notice period to: durgadevi.epochfolio@gmail.com You can also comment below or send a DM. #Hiring #DevOps ...",
+      "original_url": "https://www.linkedin.com/posts/durgadevi-manikandan_hiring-devops-azuredevops-activity-7534246765890539521-DKtV",
+      "linkedin_url": "https://www.linkedin.com/posts/durgadevi-manikandan_hiring-devops-azuredevops-activity-7534246765890539521-DKtV",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7534246765890539521",
+      "posted_at": "2026-12-03T13:26:48+00:00",
+      "discovered_at": "2026-12-29T23:39:54+00:00",
+      "updated_at": "2026-12-29T23:39:54+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "classification_reasons": [
+        "explicit instruction 'Email your updated CV' next to durgadevi.epochfolio@gmail.com",
+        "verified from search-engine indexed text of the public post"
+      ],
+      "recruiter_email": "durgadevi.epochfolio@gmail.com",
+      "all_emails": [
+        "durgadevi.epochfolio@gmail.com"
+      ],
+      "application_instructions": "Email your updated CV, current CTC, expected CTC and notice period to: durgadevi.epochfolio@gmail.com You can also comment below or send a DM. #Hiring #DevOps ...",
+      "evidence": {
+        "excerpt": "Email your updated CV, current CTC, expected CTC and notice period to: durgadevi.epochfolio@gmail.com You can also comment below or send a DM. #Hiring #DevOps ...",
+        "source_url": "https://www.linkedin.com/posts/durgadevi-manikandan_hiring-devops-azuredevops-activity-7534246765890539521-DKtV",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "Email your updated CV",
+        "email": "durgadevi.epochfolio@gmail.com",
+        "obfuscated": false
+      },
+      "match": {
+        "score": 59,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "title close to 'DevOps Engineer'; experience requirement not stated; location not stated",
+        "gaps": "full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.5,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.5,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [
+          "match score 59 < 60"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "282773d7b77791a31468542995bd63b9c59b796c",
+        "posting_id": "c2d233f6a73ebaac4dd3a9d1cbaf3c5dd14f01de",
+        "company_title_email": "700fbd96cf32a20d5f1c2597f91a97f0bd49871f",
+        "description": "ea74c0e3ef8b77e7b327d8f509bec8596ce007fd"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/durgadevi-manikandan_hiring-devops-azuredevops-activity-7534246765890539521-DKtV"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "6d2a97284db1ee94": {
+      "id": "6d2a97284db1ee94",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Azure DevOps Engineer",
+      "company": "ergobite.com (from email domain)",
+      "location": "Pune",
+      "work_mode": "unknown",
+      "experience_text": "6+ Years",
+      "exp_min": 6.0,
+      "exp_max": null,
+      "skills": [
+        "Azure",
+        "Azure DevOps"
+      ],
+      "certifications": [],
+      "description": "Azure DevOps Engineer Job Pune Kharadi\nWE ARE HIRING | Azure DevOps Engineer … 6+ Years Location: Pune – Kharadi. Share your CV at shivani.b@ergobite.com. Share your updated resume via DM or email. ...",
+      "original_url": "https://www.linkedin.com/posts/swetha-duggisetty-841a5799_devops-devopsengineer-cloudengineer-activity-7539391737010683904-QJUE",
+      "linkedin_url": "https://www.linkedin.com/posts/swetha-duggisetty-841a5799_devops-devopsengineer-cloudengineer-activity-7539391737010683904-QJUE",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7539391737010683904",
+      "posted_at": "2026-12-17T18:11:05+00:00",
+      "discovered_at": "2026-12-29T23:39:54+00:00",
+      "updated_at": "2026-12-29T23:39:54+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "classification_reasons": [
+        "explicit instruction 'Share your CV' next to shivani.b@ergobite.com",
+        "verified from search-engine indexed text of the public post"
+      ],
+      "recruiter_email": "shivani.b@ergobite.com",
+      "all_emails": [
+        "shivani.b@ergobite.com"
+      ],
+      "application_instructions": "Share your CV at shivani.b@ergobite.com.",
+      "evidence": {
+        "excerpt": "Share your CV at shivani.b@ergobite.com.",
+        "source_url": "https://www.linkedin.com/posts/swetha-duggisetty-841a5799_devops-devopsengineer-cloudengineer-activity-7539391737010683904-QJUE",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "Share your CV",
+        "email": "shivani.b@ergobite.com",
+        "obfuscated": false
+      },
+      "match": {
+        "score": 73,
+        "category": "Good Match",
+        "primary": true,
+        "matched_skills": [
+          "Azure",
+          "Azure DevOps"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; needs 6+ yrs (candidate 3.4); in India",
+        "gaps": "needs 6+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.708,
+          "cloud": 1.0,
+          "experience": 0.22,
+          "seniority": 0.8,
+          "location": 0.85,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Azure DevOps Engineer",
+        "filter_reasons": [],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "1d2488dfcca413b1ce43887c71bb2d2441f1a2f3",
+        "posting_id": "6d2a97284db1ee94f30c7c09673cb53d0c7f2f4b",
+        "company_title_email": "109c37522367f94aede03d8ad609d479cc919321",
+        "company_title": "97d51dfa1038850d6ca4b6de13e1643973d3a39b",
+        "description": "869c95325d82718c92a112505218f12393afd32c"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/swetha-duggisetty-841a5799_devops-devopsengineer-cloudengineer-activity-7539391737010683904-QJUE"
+      ],
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2026-12-29T23:40:03+00:00"
+      },
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "6ddb1fe81474a02d": {
+      "id": "6ddb1fe81474a02d",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "DevOps Engineer",
+      "company": "talentnestindia.com (from email domain)",
+      "location": "Pune, India",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [],
+      "certifications": [],
+      "description": "Accenture Hiring DevOps Engineer in Pune, India\nAccenture is Hiring | DevOps Engineer Location: Pune, India. Interested candidates can send their updated resume to careers@talentnestindia.com … 19th & 20th",
+      "original_url": "https://www.linkedin.com/posts/careers-page-official_accenture-accenturejobs-devopsjobs-activity-7538679385231605760-x-yq",
+      "linkedin_url": "https://www.linkedin.com/posts/careers-page-official_accenture-accenturejobs-devopsjobs-activity-7538679385231605760-x-yq",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7538679385231605760",
+      "posted_at": "2026-12-15T19:00:27+00:00",
+      "discovered_at": "2026-12-29T23:39:54+00:00",
+      "updated_at": "2026-12-29T23:39:54+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "classification_reasons": [
+        "explicit instruction 'send their updated resume' next to careers@talentnestindia.com",
+        "verified from search-engine indexed text of the public post"
+      ],
+      "recruiter_email": "careers@talentnestindia.com",
+      "all_emails": [
+        "careers@talentnestindia.com"
+      ],
+      "application_instructions": "Interested candidates can send their updated resume to careers@talentnestindia.com … 19th & 20th",
+      "evidence": {
+        "excerpt": "Interested candidates can send their updated resume to careers@talentnestindia.com … 19th & 20th",
+        "source_url": "https://www.linkedin.com/posts/careers-page-official_accenture-accenturejobs-devopsjobs-activity-7538679385231605760-x-yq",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "send their updated resume",
+        "email": "careers@talentnestindia.com",
+        "obfuscated": false
+      },
+      "match": {
+        "score": 64,
+        "category": "Moderate Match",
+        "primary": true,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "title close to 'DevOps Engineer'; experience requirement not stated; in India",
+        "gaps": "full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.5,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.85,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "d80b272f950227e6cc0af73fb650d72c64e4985b",
+        "posting_id": "6ddb1fe81474a02d4ba0b48b8040e2d692fa9441",
+        "company_title_email": "d2bae3ed74e69bccb88ead555a17b24a90926590",
+        "company_title": "deb9cc0e662e38a33b3d21fad5b8218433b1805d",
+        "description": "3c9b806791cfbb432dfd7f55d0b5cfdd46115a08"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/careers-page-official_accenture-accenturejobs-devopsjobs-activity-7538679385231605760-x-yq"
+      ],
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2026-12-29T23:40:04+00:00"
+      },
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "cef796b399cd4f93": {
+      "id": "cef796b399cd4f93",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Data Platform & BI Lead (f/m/d)",
+      "company": "isaraerospace",
+      "location": "Parsdorf, Bavaria",
+      "work_mode": "onsite",
+      "experience_text": "5+ years",
+      "exp_min": 5.0,
+      "exp_max": null,
+      "skills": [
+        "Python",
+        "CI/CD",
+        "Kafka"
+      ],
+      "certifications": [],
+      "description": "Data Platform & BI Lead (f/m/d)\nMission Brief\n\nIsar Aerospace builds and launches rockets, owning the full value chain from design and production to testing and launch. We are scaling fast: we expect to more than double our team by the end of 2027, while ramping launch cadence and bringing new product categories online. \n\nThe AI & Data Transformation department exists to make Isar an AI- and data-first company. We own the digital backbone that lets engineering, production, test and launch move at the speed the mission demands: enterprise systems, the digital thread, data, AI and IT operations across all our sites. \n\nYour role in our Space Mission...\n\nYou will own and scale Isar's data foundation: the platform, models and metrics that every decision and every AI use case runs on. We already run a first version of our data platform (PostgreSQL, with ingestion and transformation based on dlt and dbt) and an AI-first BI stack (Metabase and Power BI). Your job is to take it over quickly, extend it where leadership needs it most, and build the long-term stack that scales with a fast-growing company and a ramping launch cadence. \n\nThis is a player-coach role with two tracks running in parallel: delivering fast on today's stack while designing and building its successor. You stay hands-on: you set the technical direction and build the models and pipelines yourself where it matters most. \n\nBuilding your team \n\nYou will build out the data team: you have the mandate and budget to hire in 2027 and shape the team around the stack you build. You will work closely with Applied AI, which builds on your data, and with the teams that own our core systems.\n\nWhat you will do...\n\nTake over our existing data platform and AI-first BI stack and extend it fast, prioritizing the system integrations leadership needs most. \n\nIn parallel, evaluate the long-term data and BI architecture on scalability, business requirements and total cost of ownership, then evolve or replace the existing platform and lead the implementation and migration with internal engineers or external partners. \n\nConnect our core sources to the platform. \n\nBring machine and production data onto the platform through a shared industrial data layer (e.g. time series, OPC UA/MQTT), with clear data contracts instead of direct connections to machines. \n\nDefine the data models and a semantic layer with certified KPI definitions, shared by Metabase, Power BI and AI-generated dashboards, so that every team means the same thing by cadence, yield or cost. \n\nOwn the company's top metrics end to end: align with the leadership team and key stakeholders on what they mean and how they are calculated, certify them, and drive the models and views behind them. \n\nMake self-service and AI-driven analytics the default for departments. \n\nSet up data governance foundations: data ownership, quality checks, documentation, data catalog and lineage, access control and classification of sensitive and export-controlled data together with Security. \n\nMake data AI-ready and partner with Applied AI so that agents and models run on trusted, governed data. \n\nDraw a clear line with the integration team: operational system-to-system flows sit there, analytical data flows sit with you. \n\nMake pragmatic build-versus-buy decisions for data tooling, balancing speed, cost and maintainability. \n\nHire, lead and grow a small, high-caliber data team, and steer external engineering partners where the work needs more hands sooner.\n\nWhat you´ll need to thrive...\n\n5+ years in data engineering or analytics engineering, including experience leading people or a data function, ideally in a startup, scale-up or another high-pace environment. \n\nStrong, hands-on AI and agentic engineering skills: you build with AI coding agents every day, and you know how to make data usable for LLMs and agents. \n\nYou have built a modern data platform and BI stack from scratch and scaled it, not just maintained one. \n\nStrong SQL and Python, dimensional modeling, and hands-on experience with our core tooling: PostgreSQL, dlt and dbt, orchestration such as Dagster or Airflow, and CI/CD and testing for data pipelines. \n\nPlatform experience: a cloud data warehouse or lakehouse such as Snowflake or Microsoft Fabric, including evaluating options and migrating. \n\nBusiness Intelligence and semantic layer experience with tools such as Metabase and Power BI, building on a shared semantic layer. \n\nExperience turning messy operational data into metrics that leadership trusts and uses, and owning those definitions end to end. \n\nA pragmatic, product-minded approach: you ship the 80% solution quickly and iterate. \n\nComfortable working directly with engineers, operators and executives, and holding your ground on definitions and standards. \n\nFluent English. German is a plus. \n\nNice to have...\n\nExperience with time-series databases (e.g. TimescaleDB, InfluxDB), OPC UA/MQTT and Kafka, and with engineering, manufacturing or test data such as sensor data at scale. \n\nBackground in aerospace, defense, automotive or another hardware-heavy industry. \n\nExperience extracting from ERP, PLM or MES systems such as SAP or Siemens Teamcenter. \n\nExperience supporting ML or LLM-based applications with production data pipelines. \n\nData governance in a regulated or export-controlled environment. \n\nBenefits \n\nEmployee Participation Program: Share in our success through our virtual company share program\n\n30 days of vacation: Enjoy the days off to relax and recharge \n\nCompany pension plan: Secure your future with our company pension plan, featuring a 20% employer contribution after the probation period\n\nSubsidised lunch: Stay energised with delicious, subsidised lunches every day\n\nPublic transport ticket: Commute with ease using a fully financed Deutschlandticket\n\nRental clothing with laundry service: Enjoy hassle-free workwear with our convenient rental clothing and laundry service \n\nSport Clubs membership: Stay fit with our sponsored sports club memberships (EGYM Wellpass)\n\nIndividual learning allowance: Grow your skills with an individual learning budget granted after the probation period\n\nChildcare allowance: Receive a childcare allowance for your non-school-age children\n\nAnd Much More! Discover additional perks and benefits when you join our team. \n\nWho we are\n\nWe are Isar Aerospace and we are at the forefront of New Space building a modern space business to enable faster, better and cheaper access to space.\n\nOur mission is to help democratise space and use it for good in order to improve life on Earth now and for the future generations.\n\nWe are a fast-growing company aiming to provide sustainable and environmentally friendly launch solutions for small and medium-sized satellites and constellations into Low Earth Orbit. The company is privately funded by world-leading technology investors with strong commitment and support and our team is made of driven and talented people with a real passion for space innovation.\n\nWe're making rockets in a way that hasn't been done before disrupting a traditional industry. If you are up for the challenge, want to work on cutting-edge projects and be part of a team changing the world for better, come, join us and launch your career!\n\nWant to find out more about us?\n\nVisit www.isaraerospace.com\n\nData Protection\nWe process your personal data for the purpose of managing the recruitment process and assessing your application. For detailed information on how your data is processed, including your rights, please refer to our Privacy Policy.\n\nDisclaimer\nIsar Aerospace SE is an equal-opportunity employer committed to fairness and inclusivity. We do not prioritize any specific religion, gender, nationality, or background. Due to security clearance requirements, affiliations with countries listed under § 13 para. 1 no. 17 SÜG may affect the application process. All qualified applicants are encouraged to apply.\n\nFind Jobs in Germany on Arbeitnow",
+      "original_url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/data-platform-bi-lead-parsdorf-bavaria-489896",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/data-platform-bi-lead-parsdorf-bavaria-489896",
+      "posting_id": "arbeitnow:data-platform-bi-lead-parsdorf-bavaria-489896",
+      "posted_at": "2026-12-29T21:55:30+00:00",
+      "discovered_at": "2026-12-29T23:39:54+00:00",
+      "updated_at": "2026-12-29T23:39:54+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.com/jobs/companies/isaraerospace/data-platform-bi-lead-parsdorf-bavaria-489896)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 53,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "Python",
+          "CI/CD"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: Python; needs 5+ yrs (candidate 3.4); onsite outside India; relevant experience: data platform",
+        "gaps": "needs 5+ yrs (candidate 3.4); lead level is above candidate's mid level",
+        "breakdown": {
+          "title": 0.45,
+          "skills": 0.708,
+          "cloud": 0.5,
+          "experience": 0.52,
+          "seniority": 0.3,
+          "location": 0.35,
+          "projects": 0.333,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Platform Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 53 < 60"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "e2db5de76728b686a9390c4adc56bf35e9ba8b1d",
+        "posting_id": "cef796b399cd4f934d84a94dc5fc205be5466a1b",
+        "company_title": "70370fb3e0933122db6ea48506a227060028727b",
+        "description": "2cd5b762c506acb0738a22921d2bf49a088a3fac"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.com/jobs/companies/isaraerospace/data-platform-bi-lead-parsdorf-bavaria-489896"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "3362374f51fd16d4": {
+      "id": "3362374f51fd16d4",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Data Platform Engineer (Mid-Level)",
+      "company": "sumup",
+      "location": "Berlin",
+      "work_mode": "onsite",
+      "experience_text": "4 years of experience",
+      "exp_min": 4.0,
+      "exp_max": 6.0,
+      "skills": [
+        "Terraform",
+        "Kubernetes",
+        "GCP",
+        "Python",
+        "Helm",
+        "Docker",
+        "Observability",
+        "Git",
+        "CI/CD",
+        "Kafka",
+        "SRE"
+      ],
+      "certifications": [],
+      "description": "Data Platform Engineer (Mid-Level)\nOnsite Role - Office First\n\nTeam description\n\nAs part of the Platform tribe, we're building a self-service, AI-ready Data Platform that powers SumUp's next big bets: data, AI, and real-time analytics. Our team designs and runs the infrastructure that lets data engineers, analysts, and ML teams across the business ship reliable pipelines and products without reinventing the wheel each time. This role sits at the centre of that work, giving you a genuine chance to shape how thousands of SumUppers build with data every day.\n\nWhat you'll do\n\nBuild and evolve the data platform's infrastructure (Terraform, Kubernetes, GCP), so every environment is reproducible, version-controlled, and auditable\n\nTake end-to-end ownership of the reliability, performance, and scalability of the Data and AI platforms\n\nDevelop self-service features, including for ETL and orchestration, so teams can move faster without bespoke integrations\n\nAutomate operations to keep the platform highly available and cost-efficient as demand grows\n\nEvaluate emerging technologies and shape adoption strategies that improve platform capabilities and business outcomes\n\nPartner with product, infrastructure, data engineering, analytics, and AI/ML teams to make the standard path easier and safer than one-off integrations\n\nYou'll be great for this role if…\n\nMore than 4 years of experience building internal platforms consumed by other teams, in a Data, Platform, or Software Engineering role\n\nStrong software engineering background in Python or Go, along with solid SQL skills\n\nHands-on knowledge of infrastructure and containerisation, such as Terraform, Helm, Docker, and Kubernetes\n\nComfort working with observability, monitoring, alerting, and platform reliability engineering practices\n\nExperience in the modern data stack (dbt, Snowflake, Trino, Airflow, etc.) \n\nTrack record of setting up SDLC practices for analytics teams, including Git workflows, CI/CD, testing, and documentation standards\n\nIt's OK if you don't meet 100% of these criteria. If you're missing a few, it just means you'll have room to learn and grow with us.\n\nNice to have:\n\nReal-time streaming experience (e.g., Kafka, Flink, StarRocks, Pinot, Druid, ClickHouse)\n\nExperience working with systems at petabyte scale\n\nExperience implementing AI-enabled systems, such as agentic SRE or AI automation\n\nWhy you should join SumUp\n\n🌎 Opportunity to work with SumUppers globally on large-scale fintech products used by millions of businesses worldwide, from our Berlin office. This involves an office-first setup\n\n🌈 Commitment to Diversity and Inclusion: be part of a workplace that values and promotes diversity, fostering an inclusive environment where everyone's perspectives are respected and embraced \n\n🚀 Enrolment onto our Virtual Stock Option programme: you will own a stake in SumUp's future success \n\n📚 A dedicated annual L&D budget of €2000 for your individual development, which can be used to attend conferences and/or advance your career through further education \n\n💶 A corporate pension scheme where we match up to 20% of your contributions \n\n🏖 Generous time off: enjoy 28 days of paid leave plus public holidays and special leave days. Numerous other benefits such as Urban Sports Club subsidy, Kita placement assistance, subsidised office lunches \n\n🌴 Break4me: 1-month sabbatical after 3 years of service 🔗 Referral Bonus: earn additional rewards by referring talented individuals to join the SumUp team\n\nAbout SumUp\n\nBe empowered to do more that matters.\n\nAt SumUp, we're on a mission to empower small businesses across the globe by providing simple and affordable tools that allow them to thrive. Today, over 4 million businesses in 38 markets rely on SumUp as their financial partner to manage payments, finance, and customer relationships.\n\nOur commitment to small businesses is reflected in our diverse team of over 3,000 SumUppers from over 90 nationalities, united by global collaboration and an innovative mindset. Our core values shape who we are and what we stand for, shaping our work culture and driving our success. We foster inclusivity and a continuous learning culture, providing a safe space for personal and professional growth. Our differences make us unique and strong as we strive to create an environment where everyone belongs and feels supported, no matter how they identify.\n\nSumUp is proud to be an Equal Employment Opportunity employer, actively seeking and embracing diversity in our workforce. We don't make hiring or employment decisions based on race, colour, religion or religious belief, ethnic or national origin, nationality, sex, gender, gender identity, sexual orientation, disability, age or any other basis protected by applicable laws or prohibited by company policy. Our commitment extends beyond recruitment to creating a safe and respectful workplace where harassment of any form is strictly prohibited. Discover more about our culture and opportunities on our careers website, and follow our journey on LinkedIn, Instagram, and TikTok\n\nJob Application Tip\n\nWe recognise that candidates feel they need to meet 100% of the job criteria in order to apply for a job. Please note that this is only a guide. If you don’t tick every box, it’s ok too because it means you have room to learn and develop your career at SumUp.\n\nFind Jobs in Germany on Arbeitnow",
+      "original_url": "https://www.arbeitnow.com/jobs/companies/sumup/data-platform-engineer-mid-level-berlin-329247",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/sumup/data-platform-engineer-mid-level-berlin-329247",
+      "posting_id": "arbeitnow:data-platform-engineer-mid-level-berlin-329247",
+      "posted_at": "2026-12-29T18:55:28+00:00",
+      "discovered_at": "2026-12-29T23:39:54+00:00",
+      "updated_at": "2026-12-29T23:39:54+00:00",
+      "last_seen_at": "2026-12-29T23:39:54+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.com/jobs/companies/sumup/data-platform-engineer-mid-level-berlin-329247)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 82,
+        "category": "Strong Match",
+        "primary": false,
+        "matched_skills": [
+          "GCP",
+          "Terraform",
+          "Kubernetes",
+          "Python",
+          "Helm",
+          "Docker",
+          "Observability",
+          "Git",
+          "CI/CD"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: GCP, Terraform, Kubernetes, Python, Helm; title close to 'Platform Engineer'; needs 4+ yrs (candidate 3.4); onsite outside India; relevant experience: ai platform, data platform",
+        "gaps": "needs 4+ yrs (candidate 3.4)",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.883,
+          "cloud": 1.0,
+          "experience": 0.82,
+          "seniority": 0.8,
+          "location": 0.35,
+          "projects": 0.667,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Platform Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "51f11d013bd70f50e4d87acda1f22d838ffb7211",
+        "posting_id": "3362374f51fd16d4eefeded10d870d4c86f533cb",
+        "company_title": "7ce404d597a118adb914578b4758772a45887d3f",
+        "description": "2c25cd114b89de77f66c677822ed3aa76b73a46c"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.com/jobs/companies/sumup/data-platform-engineer-mid-level-berlin-329247"
       ],
       "notification": {},
       "evidence_type": "api_description",
