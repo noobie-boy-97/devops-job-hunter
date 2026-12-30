@@ -1,72 +1,72 @@
 {
   "sources": {
     "linkedin_posts": {
-      "last_run": "2026-12-30T03:45:10+00:00",
-      "query_cursor": 135,
-      "last_note": "30 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
-      "last_success": "2026-12-30T03:45:10+00:00",
+      "last_run": "2026-12-30T11:20:23+00:00",
+      "query_cursor": 138,
+      "last_note": "16 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
+      "last_success": "2026-12-30T11:20:23+00:00",
       "last_status": "ok",
       "last_error": null,
-      "last_count": 30
+      "last_count": 16
     },
     "hn_whoishiring": {
-      "last_run": "2026-12-30T03:45:17+00:00",
+      "last_run": "2026-12-30T11:20:29+00:00",
       "last_item_ts": "2026-12-16T16:37:54+00:00",
-      "last_success": "2026-12-30T03:45:17+00:00",
+      "last_success": "2026-12-30T11:20:29+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_count": 1
     },
     "remotive": {
-      "last_run": "2026-12-30T03:45:21+00:00",
-      "last_success": "2026-12-30T03:45:21+00:00",
+      "last_run": "2026-12-30T11:20:34+00:00",
+      "last_success": "2026-12-30T11:20:34+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_count": 0
     },
     "arbeitnow": {
-      "last_run": "2026-12-30T03:45:27+00:00",
-      "last_success": "2026-12-30T03:45:27+00:00",
+      "last_run": "2026-12-30T11:20:40+00:00",
+      "last_success": "2026-12-30T11:20:40+00:00",
       "last_status": "ok",
       "last_error": null,
-      "last_count": 43
+      "last_count": 38
     },
     "remoteok": {
-      "last_run": "2026-12-30T03:45:31+00:00",
-      "last_success": "2026-12-30T03:45:31+00:00",
+      "last_run": "2026-12-30T11:20:43+00:00",
+      "last_success": "2026-12-30T11:20:43+00:00",
       "last_status": "ok",
       "last_error": null,
-      "last_count": 10
+      "last_count": 9
     },
     "jobicy": {
-      "last_run": "2026-12-30T03:45:31+00:00",
-      "last_success": "2026-12-30T03:45:31+00:00",
+      "last_run": "2026-12-30T11:20:44+00:00",
+      "last_success": "2026-12-30T11:20:44+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_count": 29
     },
     "himalayas": {
-      "last_run": "2026-12-30T03:45:34+00:00",
-      "last_success": "2026-12-30T03:45:34+00:00",
+      "last_run": "2026-12-30T11:20:48+00:00",
+      "last_success": "2026-12-30T11:20:48+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_count": 236
     },
     "career_pages": {
-      "last_run": "2026-12-30T03:45:51+00:00",
-      "last_success": "2026-12-30T03:45:51+00:00",
+      "last_run": "2026-12-30T11:21:04+00:00",
+      "last_success": "2026-12-30T11:21:04+00:00",
       "last_status": "ok",
       "last_error": null,
-      "last_count": 288
+      "last_count": 286
     },
     "linkedin_freelance": {
-      "last_run": "2026-12-30T03:45:14+00:00",
-      "query_cursor": 2,
-      "last_note": "13 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
-      "last_success": "2026-12-30T03:45:14+00:00",
+      "last_run": "2026-12-30T11:20:27+00:00",
+      "query_cursor": 4,
+      "last_note": "9 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
+      "last_success": "2026-12-30T11:20:27+00:00",
       "last_status": "ok",
       "last_error": null,
-      "last_count": 13
+      "last_count": 9
     }
   },
   "runs": [
@@ -3733,8 +3733,81 @@
         "configured": true,
         "deferred": 0
       }
+    },
+    {
+      "started_at": "2026-12-30T11:20:23+00:00",
+      "finished_at": "2026-12-30T11:22:01+00:00",
+      "postings": 624,
+      "sources": {
+        "linkedin_posts": {
+          "status": "ok",
+          "postings": 16,
+          "seconds": 4.6
+        },
+        "linkedin_freelance": {
+          "status": "ok",
+          "postings": 9,
+          "seconds": 2.2
+        },
+        "hn_whoishiring": {
+          "status": "ok",
+          "postings": 1,
+          "seconds": 4.7
+        },
+        "remotive": {
+          "status": "ok",
+          "postings": 0,
+          "seconds": 6.0
+        },
+        "arbeitnow": {
+          "status": "ok",
+          "postings": 38,
+          "seconds": 3.2
+        },
+        "remoteok": {
+          "status": "ok",
+          "postings": 9,
+          "seconds": 1.0
+        },
+        "jobicy": {
+          "status": "ok",
+          "postings": 29,
+          "seconds": 3.3
+        },
+        "himalayas": {
+          "status": "ok",
+          "postings": 236,
+          "seconds": 16.7
+        },
+        "career_pages": {
+          "status": "ok",
+          "postings": 286,
+          "seconds": 20.0
+        }
+      },
+      "jobs": {
+        "new": 19,
+        "updated": 4,
+        "unchanged": 601,
+        "classifications": {
+          "NO_EMAIL_FOUND": 20,
+          "EMAIL_APPLICATION_CONFIRMED": 3,
+          "LINKEDIN_DIRECT_APPLICATION": 2,
+          "NEEDS_MANUAL_VERIFICATION": 5,
+          "EXTERNAL_ATS_ONLY": 587,
+          "EXPIRED_OR_CLOSED": 7
+        }
+      },
+      "primary_jobs": 61,
+      "notifications": {
+        "sent": 4,
+        "failed": 0,
+        "skipped": 0,
+        "configured": true,
+        "deferred": 0
+      }
     }
   ],
-  "last_run": "2026-12-30T03:45:10+00:00",
-  "last_successful_scan": "2026-12-30T03:45:10+00:00"
+  "last_run": "2026-12-30T11:20:23+00:00",
+  "last_successful_scan": "2026-12-30T11:20:23+00:00"
 }
