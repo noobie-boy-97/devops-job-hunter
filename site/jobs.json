@@ -1,45 +1,45 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T00:07:06+00:00",
-  "last_successful_scan": "2026-12-31T00:06:43+00:00",
-  "last_run": "2026-12-31T00:06:43+00:00",
+  "generated_at": "2026-12-31T06:25:02+00:00",
+  "last_successful_scan": "2026-12-31T06:23:38+00:00",
+  "last_run": "2026-12-31T06:23:38+00:00",
   "stats": {
-    "total_discovered": 1356,
-    "confirmed_email_jobs": 160,
-    "listed_jobs": 74,
-    "review_jobs": 77,
-    "freelance_projects": 54,
+    "total_discovered": 1391,
+    "confirmed_email_jobs": 167,
+    "listed_jobs": 78,
+    "review_jobs": 81,
+    "freelance_projects": 58,
     "apply_link_jobs": 26,
-    "new_today": 3,
-    "new_7_days": 50,
-    "strong_matches": 0,
-    "average_match_score": 67.6,
+    "new_today": 6,
+    "new_7_days": 54,
+    "strong_matches": 1,
+    "average_match_score": 68.0,
     "by_classification": {
-      "NO_EMAIL_FOUND": 294,
-      "EXTERNAL_ATS_ONLY": 823,
+      "NO_EMAIL_FOUND": 310,
+      "EXTERNAL_ATS_ONLY": 833,
       "EMAIL_CONTACT_FOUND_NOT_APPLICATION_CONFIRMED": 19,
-      "EMAIL_APPLICATION_CONFIRMED": 160,
+      "EMAIL_APPLICATION_CONFIRMED": 167,
       "EXPIRED_OR_CLOSED": 28,
-      "LINKEDIN_DIRECT_APPLICATION": 14,
-      "NEEDS_MANUAL_VERIFICATION": 18
+      "LINKEDIN_DIRECT_APPLICATION": 15,
+      "NEEDS_MANUAL_VERIFICATION": 19
     },
     "by_source": [
       {
         "name": "Arbeitnow",
         "key": "arbeitnow",
-        "last_run": "2026-12-31T00:06:53+00:00",
-        "last_success": "2026-12-31T00:06:53+00:00",
+        "last_run": "2026-12-31T06:23:53+00:00",
+        "last_success": "2026-12-31T06:23:53+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
-        "discovered": 237,
+        "discovered": 243,
         "listed": 0
       },
       {
         "name": "Career pages",
         "key": "career_pages",
-        "last_run": "2026-12-30T18:44:13+00:00",
-        "last_success": "2026-12-30T18:44:13+00:00",
+        "last_run": "2026-12-31T06:24:17+00:00",
+        "last_success": "2026-12-31T06:24:17+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
@@ -49,8 +49,8 @@
       {
         "name": "Himalayas",
         "key": "himalayas",
-        "last_run": "2026-12-30T18:43:56+00:00",
-        "last_success": "2026-12-30T18:43:56+00:00",
+        "last_run": "2026-12-31T06:24:00+00:00",
+        "last_success": "2026-12-31T06:24:00+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
@@ -60,8 +60,8 @@
       {
         "name": "Hacker News",
         "key": "hn_whoishiring",
-        "last_run": "2026-12-31T00:06:47+00:00",
-        "last_success": "2026-12-31T00:06:47+00:00",
+        "last_run": "2026-12-31T06:23:45+00:00",
+        "last_success": "2026-12-31T06:23:45+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
@@ -71,41 +71,41 @@
       {
         "name": "Jobicy",
         "key": "jobicy",
-        "last_run": "2026-12-30T18:43:53+00:00",
-        "last_success": "2026-12-30T18:43:53+00:00",
+        "last_run": "2026-12-31T06:23:56+00:00",
+        "last_success": "2026-12-31T06:23:56+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
-        "discovered": 121,
+        "discovered": 126,
         "listed": 0
       },
       {
         "name": "LinkedIn freelance posts",
         "key": "linkedin_freelance",
-        "last_run": "2026-12-30T18:43:36+00:00",
-        "last_success": "2026-12-30T18:43:36+00:00",
+        "last_run": "2026-12-31T06:23:42+00:00",
+        "last_success": "2026-12-31T06:23:42+00:00",
         "last_status": "ok",
         "last_error": null,
-        "last_note": "6 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
-        "discovered": 45,
+        "last_note": "13 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
+        "discovered": 49,
         "listed": 0
       },
       {
         "name": "LinkedIn posts",
         "key": "linkedin_posts",
-        "last_run": "2026-12-31T00:06:43+00:00",
-        "last_success": "2026-12-31T00:06:43+00:00",
+        "last_run": "2026-12-31T06:23:38+00:00",
+        "last_success": "2026-12-31T06:23:38+00:00",
         "last_status": "ok",
         "last_error": null,
-        "last_note": "20 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
-        "discovered": 397,
-        "listed": 74
+        "last_note": "30 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
+        "discovered": 417,
+        "listed": 78
       },
       {
         "name": "Remote OK",
         "key": "remoteok",
-        "last_run": "2026-12-30T18:43:52+00:00",
-        "last_success": "2026-12-30T18:43:52+00:00",
+        "last_run": "2026-12-31T06:23:56+00:00",
+        "last_success": "2026-12-31T06:23:56+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
@@ -115,8 +115,8 @@
       {
         "name": "Remotive",
         "key": "remotive",
-        "last_run": "2026-12-30T18:43:43+00:00",
-        "last_success": "2026-12-30T18:43:43+00:00",
+        "last_run": "2026-12-31T06:23:47+00:00",
+        "last_success": "2026-12-31T06:23:47+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
@@ -126,6 +126,55 @@
     ]
   },
   "jobs": [
+    {
+      "id": "89132d5a30a98609",
+      "title": "Platform Engineer",
+      "company": "kwikza.com (from email domain)",
+      "location": "Mumbai, Pune",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "recruiter_email": "career@kwikza.com",
+      "application_instructions": "Interested candidates can share their updated CV at: 📧 career@kwikza.com.",
+      "original_url": "https://www.linkedin.com/posts/shajahan007_hiring-platformengineer-remotejobsindia-activity-7538861746887835648-Cd9-",
+      "linkedin_url": "https://www.linkedin.com/posts/shajahan007_hiring-platformengineer-remotejobsindia-activity-7538861746887835648-Cd9-",
+      "career_url": null,
+      "posted_at": "2026-12-16T07:05:05+00:00",
+      "discovered_at": "2026-12-31T06:24:36+00:00",
+      "updated_at": "2026-12-31T06:24:36+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "AWS",
+        "Kubernetes",
+        "Terraform",
+        "Python"
+      ],
+      "match_score": 80,
+      "match_category": "Strong Match",
+      "matched_skills": [
+        "AWS",
+        "Kubernetes",
+        "Terraform",
+        "Python"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: AWS, Kubernetes, Terraform, Python; title close to 'Platform Engineer'; experience requirement not stated; in India",
+      "match_gaps": "",
+      "evidence_excerpt": "Interested candidates can share their updated CV at: 📧 career@kwikza.com.",
+      "evidence_url": "https://www.linkedin.com/posts/shajahan007_hiring-platformengineer-remotejobsindia-activity-7538861746887835648-Cd9-",
+      "description_excerpt": "Platform Engineer AWS Kubernetes Terraform Python\nInterested candidates can share their updated CV at: 📧 career@kwikza.com. Like available to work from Mumbai or Pune. share their resume with hr@ ...",
+      "contact": null,
+      "verification_status": "Email application confirmed"
+    },
     {
       "id": "cccc210525f619f7",
       "title": "Hands-on DevOps Engineer",
@@ -492,6 +541,55 @@
       "verification_status": "Email application confirmed"
     },
     {
+      "id": "e32ff3664747dbbc",
+      "title": "Senior Cloud Engineer",
+      "company": "cogentcube.com (from email domain)",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "recruiter_email": "careers@cogentcube.com",
+      "application_instructions": "Send your resumes to email : careers@cogentcube.com What You'll Do: * Design, implement, ...",
+      "original_url": "https://www.linkedin.com/posts/baskar-s-794956125_microsoftazure-azurecloud-azurejobs-activity-7537246768821067776-QJaa",
+      "linkedin_url": "https://www.linkedin.com/posts/baskar-s-794956125_microsoftazure-azurecloud-azurejobs-activity-7537246768821067776-QJaa",
+      "career_url": null,
+      "posted_at": "2026-12-11T20:07:44+00:00",
+      "discovered_at": "2026-12-31T06:24:36+00:00",
+      "updated_at": "2026-12-31T06:24:36+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "Azure",
+        "Kubernetes",
+        "AKS",
+        "Terraform"
+      ],
+      "match_score": 75,
+      "match_category": "Good Match",
+      "matched_skills": [
+        "Azure",
+        "Kubernetes",
+        "AKS",
+        "Terraform"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: Azure, Kubernetes, AKS, Terraform; title close to 'Cloud Engineer'; experience requirement not stated; location not stated",
+      "match_gaps": "senior level is above candidate's mid level",
+      "evidence_excerpt": "Send your resumes to email : careers@cogentcube.com What You'll Do: * Design, implement, ...",
+      "evidence_url": "https://www.linkedin.com/posts/baskar-s-794956125_microsoftazure-azurecloud-azurejobs-activity-7537246768821067776-QJaa",
+      "description_excerpt": "Senior Cloud Engineer Microsoft Azure Northbrook IL\nStrong hands-on experience with Azure, Kubernetes (AKS) and Terraform. Send your resumes to email : careers@cogentcube.com What You'll Do: * Design, implement, ...",
+      "contact": null,
+      "verification_status": "Email application confirmed"
+    },
+    {
       "id": "7dd58e0df7193916",
       "title": "DevOps Engineer",
       "company": "Swetha Duggisetty ...",
@@ -629,6 +727,55 @@
       "evidence_excerpt": "Share your CV at shivani.b@ergobite.com.",
       "evidence_url": "https://www.linkedin.com/posts/swetha-duggisetty-841a5799_devops-devopsengineer-cloudengineer-activity-7539391737010683904-QJUE",
       "description_excerpt": "Azure DevOps Engineer Job Pune Kharadi\nWE ARE HIRING | Azure DevOps Engineer … 6+ Years Location: Pune – Kharadi. Share your CV at shivani.b@ergobite.com. Share your updated resume via DM or email. ...",
+      "contact": null,
+      "verification_status": "Email application confirmed"
+    },
+    {
+      "id": "c90d118156581c61",
+      "title": "Azure Cloud Infrastructure Engineer",
+      "company": "hrblock.com (from email domain)",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "recruiter_email": "akash.johntm@hrblock.com",
+      "application_instructions": "Experience with Kubernetes (AKS), Docker, DevOps tools … send your resume to akash.johntm@hrblock.com",
+      "original_url": "https://www.linkedin.com/posts/akashjohn_hiring-azure-cloudjobs-activity-7538134426577420288-KFsr",
+      "linkedin_url": "https://www.linkedin.com/posts/akashjohn_hiring-azure-cloudjobs-activity-7538134426577420288-KFsr",
+      "career_url": null,
+      "posted_at": "2026-12-14T06:54:59+00:00",
+      "discovered_at": "2026-12-31T06:24:36+00:00",
+      "updated_at": "2026-12-31T06:24:36+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "Azure",
+        "Kubernetes",
+        "AKS",
+        "Docker"
+      ],
+      "match_score": 73,
+      "match_category": "Good Match",
+      "matched_skills": [
+        "Azure",
+        "Kubernetes",
+        "AKS",
+        "Docker"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: Azure, Kubernetes, AKS; title close to 'Cloud Infrastructure Engineer'; experience requirement not stated; location not stated",
+      "match_gaps": "",
+      "evidence_excerpt": "Experience with Kubernetes (AKS), Docker, DevOps tools … send your resume to akash.johntm@hrblock.com",
+      "evidence_url": "https://www.linkedin.com/posts/akashjohn_hiring-azure-cloudjobs-activity-7538134426577420288-KFsr",
+      "description_excerpt": "Azure Cloud Infrastructure Engineer Job Opening\nWe're Hiring: Azure Cloud Infrastructure Engineer! Experience with Kubernetes (AKS), Docker, DevOps tools … send your resume to akash.johntm@hrblock.com",
       "contact": null,
       "verification_status": "Email application confirmed"
     },
@@ -1165,7 +1312,7 @@
       "career_url": null,
       "posted_at": "2026-12-04T12:30:49+00:00",
       "discovered_at": "2026-12-24T05:02:51+00:00",
-      "updated_at": "2026-12-24T05:02:51+00:00",
+      "updated_at": "2026-12-31T06:24:36+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
@@ -1317,6 +1464,49 @@
       "evidence_excerpt": "Share your resume at: imran.khan@verazinc.com",
       "evidence_url": "https://www.linkedin.com/posts/kashish-singhal-57b444223_hiring-cloudengineer-gcp-activity-7530712671617392640-wX8c",
       "description_excerpt": "Kashish Singhal's Post\nWe are looking for an experienced Cloud Engineer for a 6-month remote contract opportunity. Duration: 6 Months 🕒 Must be available to work EST hours 🎥",
+      "contact": null,
+      "verification_status": "Email application confirmed"
+    },
+    {
+      "id": "4f2cd5d03c3f3591",
+      "title": "Senior Cloud Engineer",
+      "company": "esolglobal.com (from email domain)",
+      "location": "Location: Navi Mumbai 💼 Experience: 5+ Years 🕒 Working Hours",
+      "work_mode": "unknown",
+      "experience_text": "5+ Years",
+      "exp_min": 5.0,
+      "exp_max": null,
+      "recruiter_email": "shreya.a@esolglobal.com",
+      "application_instructions": "Interested candidates can share their updated CV at shreya.a@esolglobal.com or ...",
+      "original_url": "https://www.linkedin.com/posts/muskan-tanwar-b6a78623a_hiring-awscloud-seniorcloudengineer-activity-7539266764292063232-1UHR",
+      "linkedin_url": "https://www.linkedin.com/posts/muskan-tanwar-b6a78623a_hiring-awscloud-seniorcloudengineer-activity-7539266764292063232-1UHR",
+      "career_url": null,
+      "posted_at": "2026-12-17T09:54:29+00:00",
+      "discovered_at": "2026-12-28T14:10:26+00:00",
+      "updated_at": "2026-12-31T06:24:36+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "AWS"
+      ],
+      "match_score": 69,
+      "match_category": "Moderate Match",
+      "matched_skills": [
+        "AWS"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: AWS; title close to 'Cloud Engineer'; needs 5+ yrs (candidate 3.4); in India",
+      "match_gaps": "needs 5+ yrs (candidate 3.4); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": "Interested candidates can share their updated CV at shreya.a@esolglobal.com or ...",
+      "evidence_url": "https://www.linkedin.com/posts/muskan-tanwar-b6a78623a_hiring-awscloud-seniorcloudengineer-activity-7539266764292063232-1UHR",
+      "description_excerpt": "AWS Cloud Engineer Sr. - Navi Mumbai\nPosition: Senior Cloud Engineer 📍 Location: Navi Mumbai 💼 Experience: 5+ Years 🕒 Working Hours: Must be comfortable with US Pacific Time overlap Mandatory ...",
       "contact": null,
       "verification_status": "Email application confirmed"
     },
@@ -5448,6 +5638,64 @@
       ]
     },
     {
+      "id": "4ee1a4bfd7eb3f2a",
+      "title": "Sebastiaan Rondhuis Freelance Azure Cloud Engineer",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "hybrid",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "recruiter_email": null,
+      "application_instructions": null,
+      "original_url": "https://www.linkedin.com/posts/sebastiaan-rondhuis-15786310b_%F0%9D%97%99%F0%9D%97%BF%F0%9D%97%B2%F0%9D%97%B2%F0%9D%97%B9%F0%9D%97%AE%F0%9D%97%BB%F0%9D%97%B0%F0%9D%97%B2-%F0%9D%97%94%F0%9D%98%87%F0%9D%98%82%F0%9D%97%BF%F0%9D%97%B2-%F0%9D%97%96%F0%9D%97%B9%F0%9D%97%BC%F0%9D%98%82%F0%9D%97%B1-activity-7537075718728388608-29-a",
+      "linkedin_url": "https://www.linkedin.com/posts/sebastiaan-rondhuis-15786310b_%F0%9D%97%99%F0%9D%97%BF%F0%9D%97%B2%F0%9D%97%B2%F0%9D%97%B9%F0%9D%97%AE%F0%9D%97%BB%F0%9D%97%B0%F0%9D%97%B2-%F0%9D%97%94%F0%9D%98%87%F0%9D%98%82%F0%9D%97%BF%F0%9D%97%B2-%F0%9D%97%96%F0%9D%97%B9%F0%9D%97%BC%F0%9D%98%82%F0%9D%97%B1-activity-7537075718728388608-29-a",
+      "career_url": null,
+      "posted_at": "2026-12-11T08:48:03+00:00",
+      "discovered_at": "2026-12-31T06:24:36+00:00",
+      "updated_at": "2026-12-31T06:24:36+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "source": "linkedin_freelance",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "freelance",
+      "source_label": "LinkedIn freelance posts",
+      "sources_seen": [
+        "LinkedIn freelance posts"
+      ],
+      "skills": [
+        "Azure",
+        "Kubernetes",
+        "Terraform",
+        "Bash"
+      ],
+      "match_score": 75,
+      "match_category": "Good Match",
+      "matched_skills": [
+        "Azure",
+        "Kubernetes",
+        "Terraform",
+        "Bash"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: Azure, Kubernetes, Terraform, Bash; title close to 'Cloud Engineer'; experience requirement not stated; location not stated",
+      "match_gaps": "",
+      "evidence_excerpt": null,
+      "evidence_url": null,
+      "description_excerpt": "𝗨𝘁𝗿𝗲𝗰𝗵𝘁 [€𝟵𝟱-𝟭𝟬𝟬 𝗽𝗲𝗿 𝗵𝗼𝘂𝗿] | Sebastiaan Rondhuis\nFreelance Azure Cloud Engineer | Azure, Kubernetes & Terraform | Utrecht. You will cut down repetitive ops work with Terraform and Bash. Hybrid. Looking ...",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false,
+        "post_url": "https://www.linkedin.com/posts/sebastiaan-rondhuis-15786310b_%F0%9D%97%99%F0%9D%97%BF%F0%9D%97%B2%F0%9D%97%B2%F0%9D%97%B9%F0%9D%97%AE%F0%9D%97%BB%F0%9D%97%B0%F0%9D%97%B2-%F0%9D%97%94%F0%9D%98%87%F0%9D%98%82%F0%9D%97%BF%F0%9D%97%B2-%F0%9D%97%96%F0%9D%97%B9%F0%9D%97%BC%F0%9D%98%82%F0%9D%97%B1-activity-7537075718728388608-29-a"
+      },
+      "verification_status": "NO_EMAIL_FOUND",
+      "freelance_flags": [
+        "No contact shown in the indexed post text: open the post to see how to reach the poster"
+      ]
+    },
+    {
       "id": "61aca6f53180783b",
       "title": "S Post Freelance Azure Cloud Engineer",
       "company": "Unknown company",
@@ -5665,6 +5913,64 @@
         "whatsapp": [],
         "dm": false,
         "post_url": "https://www.linkedin.com/posts/mcgrathsoftwaresearch_azure-freelance-dutchtech-activity-7531635898007035904-ni1t"
+      },
+      "verification_status": "NO_EMAIL_FOUND",
+      "freelance_flags": [
+        "No contact shown in the indexed post text: open the post to see how to reach the poster"
+      ]
+    },
+    {
+      "id": "0b603ce2ae02264e",
+      "title": "Cloud IAM Engineer",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "recruiter_email": null,
+      "application_instructions": null,
+      "original_url": "https://www.linkedin.com/posts/brentwattenbergh_temporary-opportunity-cloud-iam-engineer-activity-7540763184924782593-C7EO",
+      "linkedin_url": "https://www.linkedin.com/posts/brentwattenbergh_temporary-opportunity-cloud-iam-engineer-activity-7540763184924782593-C7EO",
+      "career_url": null,
+      "posted_at": "2026-12-21T13:00:43+00:00",
+      "discovered_at": "2026-12-31T06:24:36+00:00",
+      "updated_at": "2026-12-31T06:24:36+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "source": "linkedin_freelance",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "freelance",
+      "source_label": "LinkedIn freelance posts",
+      "sources_seen": [
+        "LinkedIn freelance posts"
+      ],
+      "skills": [
+        "IAM",
+        "Terraform",
+        "Kubernetes",
+        "GCP"
+      ],
+      "match_score": 72,
+      "match_category": "Good Match",
+      "matched_skills": [
+        "GCP",
+        "IAM",
+        "Terraform",
+        "Kubernetes"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: GCP, IAM, Terraform, Kubernetes; title close to 'Cloud Engineer'; experience requirement not stated; location not stated",
+      "match_gaps": "",
+      "evidence_excerpt": null,
+      "evidence_url": null,
+      "description_excerpt": "Brent Wattenbergh's Post - Cloud IAM Engineer\nPlatform Engineer – Cloud | Terraform | Kubernetes. Freelance Senior GCP Cloud Architect. Terraform-based automation, and modernization initiatives … strong ...",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false,
+        "post_url": "https://www.linkedin.com/posts/brentwattenbergh_temporary-opportunity-cloud-iam-engineer-activity-7540763184924782593-C7EO"
       },
       "verification_status": "NO_EMAIL_FOUND",
       "freelance_flags": [
@@ -6173,6 +6479,58 @@
         "whatsapp": [],
         "dm": false,
         "post_url": "https://www.linkedin.com/posts/saddam-ansari-zts_hiring-freelance-devops-activity-7543264627388993536-H8CS"
+      },
+      "verification_status": "NO_EMAIL_FOUND",
+      "freelance_flags": [
+        "No contact shown in the indexed post text: open the post to see how to reach the poster"
+      ]
+    },
+    {
+      "id": "d7563a551c055c78",
+      "title": "AWS DevOps Engineer",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "recruiter_email": null,
+      "application_instructions": null,
+      "original_url": "https://www.linkedin.com/posts/arvind-katara-16194931b_folks-ninjatech-opportunities-activity-7542109473901793280-IpZB",
+      "linkedin_url": "https://www.linkedin.com/posts/arvind-katara-16194931b_folks-ninjatech-opportunities-activity-7542109473901793280-IpZB",
+      "career_url": null,
+      "posted_at": "2026-12-25T06:10:24+00:00",
+      "discovered_at": "2026-12-31T06:24:36+00:00",
+      "updated_at": "2026-12-31T06:24:36+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "source": "linkedin_freelance",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "freelance",
+      "source_label": "LinkedIn freelance posts",
+      "sources_seen": [
+        "LinkedIn freelance posts"
+      ],
+      "skills": [
+        "AWS"
+      ],
+      "match_score": 66,
+      "match_category": "Moderate Match",
+      "matched_skills": [
+        "AWS"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; experience requirement not stated; location not stated",
+      "match_gaps": "full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": null,
+      "evidence_url": null,
+      "description_excerpt": "NinjaTech Hiring AWS DevOps Engineer Freelancer ...\nHIRING | AWS DEVOPS ENGINEER Ready to build, automate and manage cloud infrastructure? We're looking for an AWS DevOps Engineer to join our team! Experience: ...",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false,
+        "post_url": "https://www.linkedin.com/posts/arvind-katara-16194931b_folks-ninjatech-opportunities-activity-7542109473901793280-IpZB"
       },
       "verification_status": "NO_EMAIL_FOUND",
       "freelance_flags": [
@@ -7471,6 +7829,63 @@
         "whatsapp": [],
         "dm": false,
         "post_url": "https://www.linkedin.com/posts/followprakash_work-hiring-awsjobs-activity-7539404356484448256-iOZz"
+      },
+      "verification_status": "NO_EMAIL_FOUND",
+      "freelance_flags": [
+        "No contact shown in the indexed post text: open the post to see how to reach the poster",
+        "Low CV match (match score 55 < 60)"
+      ]
+    },
+    {
+      "id": "6cd7dfde4b9d4904",
+      "title": "Unknown role",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "recruiter_email": null,
+      "application_instructions": null,
+      "original_url": "https://www.linkedin.com/posts/quinten-vallina-89856a1a4_time-for-a-new-freelance-assignment-focused-activity-7539375031844511744-U3Be",
+      "linkedin_url": "https://www.linkedin.com/posts/quinten-vallina-89856a1a4_time-for-a-new-freelance-assignment-focused-activity-7539375031844511744-U3Be",
+      "career_url": null,
+      "posted_at": "2026-12-17T17:04:42+00:00",
+      "discovered_at": "2026-12-31T06:24:36+00:00",
+      "updated_at": "2026-12-31T06:24:36+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "source": "linkedin_freelance",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "freelance",
+      "source_label": "LinkedIn freelance posts",
+      "sources_seen": [
+        "LinkedIn freelance posts"
+      ],
+      "skills": [
+        "Azure",
+        "AKS",
+        "Terraform"
+      ],
+      "match_score": 55,
+      "match_category": "Reject",
+      "matched_skills": [
+        "Azure",
+        "AKS",
+        "Terraform"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: Azure, AKS, Terraform; experience requirement not stated; location not stated",
+      "match_gaps": "full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": null,
+      "evidence_url": null,
+      "description_excerpt": "Quinten Vallina's Post - Stefano Potocco\nTime for a new freelance assignment focused on Azure, AKS and Terraform? Rate: €100 Availability: asap for 40 hours per week. You'll work with Azure, Terraform ...",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false,
+        "post_url": "https://www.linkedin.com/posts/quinten-vallina-89856a1a4_time-for-a-new-freelance-assignment-focused-activity-7539375031844511744-U3Be"
       },
       "verification_status": "NO_EMAIL_FOUND",
       "freelance_flags": [
@@ -9767,6 +10182,50 @@
       "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 8+ yrs, candidate has 3.4"
     },
     {
+      "id": "92aee771ecfba7c7",
+      "title": "DevOps Engineer",
+      "company": "refercircle.in (from email domain)",
+      "location": "Location: Pan India 💼 Experience: 6-9 Years (Notice Period:",
+      "work_mode": "hybrid",
+      "experience_text": "10+ Years",
+      "exp_min": 10.0,
+      "exp_max": null,
+      "recruiter_email": "career@refercircle.in",
+      "application_instructions": "Kubernetes, Amazon EKS, Docker, Interested candidates can share their updated CV at career@refercircle.in.",
+      "original_url": "https://www.linkedin.com/posts/swetha-duggisetty-841a5799_devops-devopsengineer-cloudengineer-activity-7538185329221160961-OmmC",
+      "linkedin_url": "https://www.linkedin.com/posts/swetha-duggisetty-841a5799_devops-devopsengineer-cloudengineer-activity-7538185329221160961-OmmC",
+      "career_url": null,
+      "posted_at": "2026-12-14T10:17:15+00:00",
+      "discovered_at": "2026-12-29T02:25:52+00:00",
+      "updated_at": "2026-12-31T06:24:36+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "AWS"
+      ],
+      "match_score": 59,
+      "match_category": "Reject",
+      "matched_skills": [
+        "AWS"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: AWS; title close to 'DevOps Engineer'; needs 10+ yrs (candidate 3.4); hybrid in India",
+      "match_gaps": "needs 10+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": "Kubernetes, Amazon EKS, Docker, Interested candidates can share their updated CV at career@refercircle.in.",
+      "evidence_url": "https://www.linkedin.com/posts/swetha-duggisetty-841a5799_devops-devopsengineer-cloudengineer-activity-7538185329221160961-OmmC",
+      "description_excerpt": "AWS DevOps Engineer Job in Pune with 10+ Years ...\nWe're Hiring: DevOps Engineer 📍 Location: Pan India 💼 Experience: 6-9 Years (Notice Period: Immediate to 15 Days) 🕐 Job Type: Contractual Hiring",
+      "contact": null,
+      "verification_status": "Email application confirmed",
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 10+ yrs, candidate has 3.4"
+    },
+    {
       "id": "6b44d926a27f0357",
       "title": "Cloud DevOps Engineer",
       "company": "Unknown company",
@@ -10247,6 +10706,52 @@
       "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 15+ yrs, candidate has 3.4"
     },
     {
+      "id": "fed4cf6ceea2bbb8",
+      "title": "Network Automation Engineer (EU)",
+      "company": "Megaport",
+      "location": "United Kingdom",
+      "work_mode": "remote",
+      "experience_text": "5+ years",
+      "exp_min": 5.0,
+      "exp_max": null,
+      "recruiter_email": null,
+      "application_instructions": null,
+      "original_url": "https://www.arbeitnow.co.uk/jobs/companies/megaport/network-automation-engineer-eu-united-kingdom-61174",
+      "linkedin_url": null,
+      "career_url": null,
+      "posted_at": "2026-12-31T03:07:23+00:00",
+      "discovered_at": "2026-12-31T06:24:37+00:00",
+      "updated_at": "2026-12-31T06:24:37+00:00",
+      "classification": "NEEDS_MANUAL_VERIFICATION",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "source_label": "Arbeitnow",
+      "sources_seen": [
+        "Arbeitnow"
+      ],
+      "skills": [
+        "Observability",
+        "CI/CD"
+      ],
+      "match_score": 59,
+      "match_category": "Reject",
+      "matched_skills": [
+        "Observability",
+        "CI/CD"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: Observability, CI/CD; title close to 'Infrastructure Automation Engineer'; needs 5+ yrs (candidate 3.4); remote",
+      "match_gaps": "needs 5+ yrs (candidate 3.4)",
+      "evidence_excerpt": null,
+      "evidence_url": null,
+      "description_excerpt": "Network Automation Engineer (EU)\nAbout Megaport\n\nWe’re not your typical tech company - and don’t want to be. Megaport’s global automated infrastructure platform has transformed the way businesses connect to the cloud, data centers, and each other. We did it by combining the world’s largest Network as a Service (NaaS) platform and the bare-metal compute capabilities of our Latitude.sh subsidiary with object, block, and file storage. We’re publicly listed on the Australian Securities Exchange and partnered with the biggest names in tech like Amazon, Microsoft, Google, and more. Headquartered in…",
+      "contact": null,
+      "verification_status": "NEEDS_MANUAL_VERIFICATION",
+      "review_reason": "Email application mentioned but the address could not be verified automatically: email application mentioned but no address present in the readable text"
+    },
+    {
       "id": "9d1d47cf80e278bd",
       "title": "SRE Operations Engineer",
       "company": "federalsoftsystems.com (from email domain)",
@@ -10718,6 +11223,50 @@
       "evidence_excerpt": "Apply by sending your resume to: Tanyakharb47@gmail.com Visa status + Updated Resume",
       "evidence_url": "https://www.linkedin.com/posts/tanu-kharb-b22547326_immediate-hiring-devops-engineer-usa-activity-7534341946442530817-mtvp",
       "description_excerpt": "Tanu Kharb's Post - DevOps Engineer\nIMMEDIATE HIRING | DevOps Engineer. Apply by sending your resume to: Tanyakharb47@gmail.com Visa status + Updated Resume",
+      "contact": null,
+      "verification_status": "Email application confirmed",
+      "review_reason": "Email application confirmed, but match score below threshold: match score 56 < 60"
+    },
+    {
+      "id": "d697443565a4d30b",
+      "title": "AWS MLOps Engineer",
+      "company": "hclglobal.com (from email domain)",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": "17+ Years",
+      "exp_min": 17.0,
+      "exp_max": null,
+      "recruiter_email": "deepak@hclglobal.com",
+      "application_instructions": "Dallas, TX Kindly share resumes to Deepak@hclglobal.com",
+      "original_url": "https://www.linkedin.com/posts/sai-deepak-b8200124_role-aws-mlops-engineer-need-17-years-experience-activity-7535832599278096385-ZSmu",
+      "linkedin_url": "https://www.linkedin.com/posts/sai-deepak-b8200124_role-aws-mlops-engineer-need-17-years-experience-activity-7535832599278096385-ZSmu",
+      "career_url": null,
+      "posted_at": "2026-12-07T22:28:20+00:00",
+      "discovered_at": "2026-12-31T06:24:36+00:00",
+      "updated_at": "2026-12-31T06:24:36+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "AWS"
+      ],
+      "match_score": 56,
+      "match_category": "Reject",
+      "matched_skills": [
+        "AWS"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 17+ yrs (candidate 3.4); location not stated",
+      "match_gaps": "needs 17+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": "Dallas, TX Kindly share resumes to Deepak@hclglobal.com",
+      "evidence_url": "https://www.linkedin.com/posts/sai-deepak-b8200124_role-aws-mlops-engineer-need-17-years-experience-activity-7535832599278096385-ZSmu",
+      "description_excerpt": "Dallas, TX Kindly share resumes to Deepak@hclglobal.com\nRole: AWS MLOPS Engineer Need 17+ Years Experience ONLY LOCALS Location: Dallas, TX Kindly share resumes to Deepak@hclglobal.com.",
       "contact": null,
       "verification_status": "Email application confirmed",
       "review_reason": "Email application confirmed, but match score below threshold: match score 56 < 60"
@@ -11461,6 +12010,46 @@
       "evidence_excerpt": "Share your updated resume via DM or pavansaikandala.hr@gmail.com Let's connect with the right talent! 🤝 #Hiring #KubernetesJobs",
       "evidence_url": "https://www.linkedin.com/posts/anisha-kammanathi-2ab43227_kubernetes-devops-oms-activity-7534602898324733953-KKm2",
       "description_excerpt": "Kubernetes OMS Deployment Engineer Remote USA\nInterested candidates? Share your updated resume via DM or pavansaikandala.hr@gmail.com Let's connect with the right talent! 🤝 #Hiring #KubernetesJobs",
+      "contact": null,
+      "verification_status": "Email application confirmed",
+      "review_reason": "Email application confirmed, but match score below threshold: match score 49 < 60"
+    },
+    {
+      "id": "55acb0898289b15d",
+      "title": "Experienced MLOps Engineer",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "recruiter_email": "tanyakharb47@gmail.com",
+      "application_instructions": "Apply by sending your resume to: Tanyakharb47@gmail.com Visa status + Updated resume.",
+      "original_url": "https://www.linkedin.com/posts/justhire-technology_justhiretechnology-mlopsengineer-mlops-activity-7533567670336577536-u-JP",
+      "linkedin_url": "https://www.linkedin.com/posts/justhire-technology_justhiretechnology-mlopsengineer-mlops-activity-7533567670336577536-u-JP",
+      "career_url": null,
+      "posted_at": "2026-12-01T16:28:19+00:00",
+      "discovered_at": "2026-12-31T06:24:36+00:00",
+      "updated_at": "2026-12-31T06:24:36+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [],
+      "match_score": 49,
+      "match_category": "Reject",
+      "matched_skills": [],
+      "missing_skills": [],
+      "match_explanation": "title close to 'DevSecOps Engineer'; experience requirement not stated; US-market post (Visa status)",
+      "match_gaps": "full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": "Apply by sending your resume to: Tanyakharb47@gmail.com Visa status + Updated resume.",
+      "evidence_url": "https://www.linkedin.com/posts/justhire-technology_justhiretechnology-mlopsengineer-mlops-activity-7533567670336577536-u-JP",
+      "description_excerpt": "MLOps Engineer: Deploying Machine Learning Models in ...\nApply by sending your resume to: Tanyakharb47@gmail.com Visa status + Updated resume. We are looking for an experienced MLOps Engineer. Employment Type: Full- ...",
       "contact": null,
       "verification_status": "Email application confirmed",
       "review_reason": "Email application confirmed, but match score below threshold: match score 49 < 60"
