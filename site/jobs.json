@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T14:56:34+00:00",
-  "last_successful_scan": "2026-12-31T14:55:12+00:00",
-  "last_run": "2026-12-31T14:55:12+00:00",
+  "generated_at": "2026-12-31T21:26:51+00:00",
+  "last_successful_scan": "2026-12-31T21:25:13+00:00",
+  "last_run": "2026-12-31T21:25:13+00:00",
   "stats": {
-    "total_discovered": 1425,
-    "confirmed_email_jobs": 176,
-    "listed_jobs": 82,
+    "total_discovered": 1461,
+    "confirmed_email_jobs": 180,
+    "listed_jobs": 84,
     "review_jobs": 87,
-    "freelance_projects": 58,
+    "freelance_projects": 64,
     "apply_link_jobs": 26,
-    "new_today": 9,
-    "new_7_days": 57,
-    "strong_matches": 1,
-    "average_match_score": 67.8,
+    "new_today": 10,
+    "new_7_days": 59,
+    "strong_matches": 2,
+    "average_match_score": 68.0,
     "by_classification": {
-      "NO_EMAIL_FOUND": 316,
-      "EXTERNAL_ATS_ONLY": 849,
+      "NO_EMAIL_FOUND": 335,
+      "EXTERNAL_ATS_ONLY": 862,
       "EMAIL_CONTACT_FOUND_NOT_APPLICATION_CONFIRMED": 19,
-      "EMAIL_APPLICATION_CONFIRMED": 176,
+      "EMAIL_APPLICATION_CONFIRMED": 180,
       "EXPIRED_OR_CLOSED": 28,
       "LINKEDIN_DIRECT_APPLICATION": 16,
       "NEEDS_MANUAL_VERIFICATION": 21
@@ -27,30 +27,30 @@
       {
         "name": "Arbeitnow",
         "key": "arbeitnow",
-        "last_run": "2026-12-31T14:55:27+00:00",
-        "last_success": "2026-12-31T14:55:27+00:00",
+        "last_run": "2026-12-31T21:25:28+00:00",
+        "last_success": "2026-12-31T21:25:28+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
-        "discovered": 255,
+        "discovered": 265,
         "listed": 0
       },
       {
         "name": "Career pages",
         "key": "career_pages",
-        "last_run": "2026-12-31T14:55:50+00:00",
-        "last_success": "2026-12-31T14:55:50+00:00",
+        "last_run": "2026-12-31T21:25:52+00:00",
+        "last_success": "2026-12-31T21:25:52+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
-        "discovered": 200,
+        "discovered": 201,
         "listed": 0
       },
       {
         "name": "Himalayas",
         "key": "himalayas",
-        "last_run": "2026-12-31T14:55:34+00:00",
-        "last_success": "2026-12-31T14:55:34+00:00",
+        "last_run": "2026-12-31T21:25:35+00:00",
+        "last_success": "2026-12-31T21:25:35+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
@@ -60,8 +60,8 @@
       {
         "name": "Hacker News",
         "key": "hn_whoishiring",
-        "last_run": "2026-12-31T14:55:19+00:00",
-        "last_success": "2026-12-31T14:55:19+00:00",
+        "last_run": "2026-12-31T21:25:20+00:00",
+        "last_success": "2026-12-31T21:25:20+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
@@ -71,52 +71,52 @@
       {
         "name": "Jobicy",
         "key": "jobicy",
-        "last_run": "2026-12-31T14:55:31+00:00",
-        "last_success": "2026-12-31T14:55:31+00:00",
+        "last_run": "2026-12-31T21:25:32+00:00",
+        "last_success": "2026-12-31T21:25:32+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
-        "discovered": 131,
+        "discovered": 132,
         "listed": 0
       },
       {
         "name": "LinkedIn freelance posts",
         "key": "linkedin_freelance",
-        "last_run": "2026-12-31T14:55:16+00:00",
-        "last_success": "2026-12-31T14:55:16+00:00",
+        "last_run": "2026-12-31T21:25:18+00:00",
+        "last_success": "2026-12-31T21:25:18+00:00",
         "last_status": "ok",
         "last_error": null,
-        "last_note": "9 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
-        "discovered": 49,
+        "last_note": "14 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
+        "discovered": 55,
         "listed": 0
       },
       {
         "name": "LinkedIn posts",
         "key": "linkedin_posts",
-        "last_run": "2026-12-31T14:55:12+00:00",
-        "last_success": "2026-12-31T14:55:12+00:00",
+        "last_run": "2026-12-31T21:25:13+00:00",
+        "last_success": "2026-12-31T21:25:13+00:00",
         "last_status": "ok",
         "last_error": null,
-        "last_note": "29 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
-        "discovered": 434,
-        "listed": 82
+        "last_note": "27 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
+        "discovered": 451,
+        "listed": 84
       },
       {
         "name": "Remote OK",
         "key": "remoteok",
-        "last_run": "2026-12-31T14:55:30+00:00",
-        "last_success": "2026-12-31T14:55:30+00:00",
+        "last_run": "2026-12-31T21:25:31+00:00",
+        "last_success": "2026-12-31T21:25:31+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
-        "discovered": 19,
+        "discovered": 20,
         "listed": 0
       },
       {
         "name": "Remotive",
         "key": "remotive",
-        "last_run": "2026-12-31T14:55:21+00:00",
-        "last_success": "2026-12-31T14:55:21+00:00",
+        "last_run": "2026-12-31T21:25:22+00:00",
+        "last_success": "2026-12-31T21:25:22+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
@@ -172,6 +172,56 @@
       "evidence_excerpt": "Interested candidates can share their updated CV at: 📧 career@kwikza.com.",
       "evidence_url": "https://www.linkedin.com/posts/shajahan007_hiring-platformengineer-remotejobsindia-activity-7538861746887835648-Cd9-",
       "description_excerpt": "Platform Engineer AWS Kubernetes Terraform Python\nInterested candidates can share their updated CV at: 📧 career@kwikza.com. Like available to work from Mumbai or Pune. share their resume with hr@ ...",
+      "contact": null,
+      "verification_status": "Email application confirmed"
+    },
+    {
+      "id": "aeac86d2d5ee26c7",
+      "title": "DevOps Engineer",
+      "company": "palni.com (from email domain)",
+      "location": "Hyderabad, Noida, Gurgaon",
+      "work_mode": "unknown",
+      "experience_text": "5–8 Years",
+      "exp_min": 5.0,
+      "exp_max": 8.0,
+      "recruiter_email": "shruthi.bagareddy@palni.com",
+      "application_instructions": "Interested candidates, please share your updated resume via DM or Mail ID: shruthi.bagareddy@Palni.com #Hiring #DevOpsEngineer #AzureDevOps #Kubernetes ...",
+      "original_url": "https://www.linkedin.com/posts/shruthi-bagareddy-a9b879294_hiring-devopsengineer-azuredevops-activity-7533871864390119426-k1bi",
+      "linkedin_url": "https://www.linkedin.com/posts/shruthi-bagareddy-a9b879294_hiring-devopsengineer-azuredevops-activity-7533871864390119426-k1bi",
+      "career_url": null,
+      "posted_at": "2026-12-02T12:37:05+00:00",
+      "discovered_at": "2026-12-30T03:46:11+00:00",
+      "updated_at": "2026-12-31T21:26:12+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "Azure",
+        "Azure DevOps",
+        "Kubernetes",
+        "Terraform",
+        "SRE"
+      ],
+      "match_score": 80,
+      "match_category": "Strong Match",
+      "matched_skills": [
+        "Azure",
+        "Azure DevOps",
+        "Kubernetes",
+        "Terraform"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: Azure, Azure DevOps, Kubernetes, Terraform; title close to 'DevOps Engineer'; needs 5+ yrs (candidate 3.4); in India",
+      "match_gaps": "needs 5+ yrs (candidate 3.4)",
+      "evidence_excerpt": "Interested candidates, please share your updated resume via DM or Mail ID: shruthi.bagareddy@Palni.com #Hiring #DevOpsEngineer #AzureDevOps #Kubernetes ...",
+      "evidence_url": "https://www.linkedin.com/posts/shruthi-bagareddy-a9b879294_hiring-devopsengineer-azuredevops-activity-7533871864390119426-k1bi",
+      "description_excerpt": "DevOps Engineer Job in Hyderabad Noida Gurgaon\nWE ARE HIRING | DEVOPS ENGINEER Azure DevOps + Kubernetes + Terraform + SRE Location: Hyderabad / Noida / Gurgaon Experience: 5–8 Years. Experience: 5–8 Years. ...",
       "contact": null,
       "verification_status": "Email application confirmed"
     },
@@ -449,6 +499,51 @@
       "evidence_excerpt": "Interested candidates, please share your updated resume via sneha@vysystems.com #Hiring #DevOps #MNCJobs #GCP #Terraform #CI_CD #Bangalore #Hyderabad · 13.",
       "evidence_url": "https://www.linkedin.com/posts/varsha-kothandaraman_top-mnc-is-hiring-devops-engineer-job-in-activity-7538080178502148096-POia",
       "description_excerpt": "GCP DevOps Engineer for Cloud Migration Projects\nInterested candidates, please share your updated resume via sneha@vysystems.com #Hiring #DevOps #MNCJobs #GCP #Terraform #CI_CD #Bangalore #Hyderabad · 13.",
+      "contact": null,
+      "verification_status": "Email application confirmed"
+    },
+    {
+      "id": "bec8c1fea9197fa9",
+      "title": "Azure DevOps Engineer",
+      "company": "ENGINEER We",
+      "location": "Hyderabad",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "recruiter_email": "hrpayalbhuriya@gmail.com",
+      "application_instructions": "Interested candidates can share their updated resumes: hrpayalbhuriya@gmail.com 📞 9131542271 Please share this opportunity with relevant candidates in your ...",
+      "original_url": "https://www.linkedin.com/posts/payal-bhuriya_azure-devops-engineer-activity-7533570613513383936-2vGe",
+      "linkedin_url": "https://www.linkedin.com/posts/payal-bhuriya_azure-devops-engineer-activity-7533570613513383936-2vGe",
+      "career_url": null,
+      "posted_at": "2026-12-01T16:40:01+00:00",
+      "discovered_at": "2026-12-31T14:56:10+00:00",
+      "updated_at": "2026-12-31T21:26:12+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "Azure",
+        "Azure DevOps"
+      ],
+      "match_score": 76,
+      "match_category": "Good Match",
+      "matched_skills": [
+        "Azure",
+        "Azure DevOps"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; experience requirement not stated; in India",
+      "match_gaps": "full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": "Interested candidates can share their updated resumes: hrpayalbhuriya@gmail.com 📞 9131542271 Please share this opportunity with relevant candidates in your ...",
+      "evidence_url": "https://www.linkedin.com/posts/payal-bhuriya_azure-devops-engineer-activity-7533570613513383936-2vGe",
+      "description_excerpt": "Azure DevOps Engineer Job Opening in Hyderabad ...\nWALK-IN DRIVE | #AZURE #DEVOPS #ENGINEER We are hiring experienced professionals for a leading #MNC company! Position: Azure DevOps Engineer ...",
       "contact": null,
       "verification_status": "Email application confirmed"
     },
@@ -5642,6 +5737,60 @@
       ]
     },
     {
+      "id": "ed9d75a437ea4d1d",
+      "title": "Azure DevOps Engineer",
+      "company": "Unknown company",
+      "location": "Remote",
+      "work_mode": "remote",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "recruiter_email": null,
+      "application_instructions": null,
+      "original_url": "https://www.linkedin.com/posts/srujana-thotakura-203906207_jsonxml-authentication-and-authorization-activity-7533804177135898624-4Za9",
+      "linkedin_url": "https://www.linkedin.com/posts/srujana-thotakura-203906207_jsonxml-authentication-and-authorization-activity-7533804177135898624-4Za9",
+      "career_url": null,
+      "posted_at": "2026-12-02T08:08:07+00:00",
+      "discovered_at": "2026-12-31T21:26:12+00:00",
+      "updated_at": "2026-12-31T21:26:12+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "source": "linkedin_freelance",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "freelance",
+      "source_label": "LinkedIn freelance posts",
+      "sources_seen": [
+        "LinkedIn freelance posts"
+      ],
+      "skills": [
+        "Azure",
+        "Azure DevOps"
+      ],
+      "match_score": 78,
+      "match_category": "Good Match",
+      "matched_skills": [
+        "Azure",
+        "Azure DevOps"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; experience requirement not stated; remote",
+      "match_gaps": "full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": null,
+      "evidence_url": null,
+      "description_excerpt": "Azure DevOps Engineer with Strong Analytical Skills\n... Freelancing Remote Designs the application, integration and cloud ... I am urgently looking for a job opportunity in DevOps or Cloud Engineering.",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false,
+        "post_url": "https://www.linkedin.com/posts/srujana-thotakura-203906207_jsonxml-authentication-and-authorization-activity-7533804177135898624-4Za9"
+      },
+      "verification_status": "NO_EMAIL_FOUND",
+      "freelance_flags": [
+        "No contact shown in the indexed post text: open the post to see how to reach the poster"
+      ]
+    },
+    {
       "id": "24ff8dc616a415d5",
       "title": "DevSecOps Engineer",
       "company": "Unknown company",
@@ -6091,6 +6240,58 @@
       ]
     },
     {
+      "id": "d7563a551c055c78",
+      "title": "AWS DevOps Engineer",
+      "company": "Unknown company",
+      "location": "Remote 🕒 Work. Working Hours: 8 Hours/Day (IST) ✔️ Immediate Joiners or Notice P",
+      "work_mode": "remote",
+      "experience_text": "5+Years",
+      "exp_min": 5.0,
+      "exp_max": null,
+      "recruiter_email": null,
+      "application_instructions": null,
+      "original_url": "https://www.linkedin.com/posts/arvind-katara-16194931b_folks-ninjatech-opportunities-activity-7542109473901793280-IpZB",
+      "linkedin_url": "https://www.linkedin.com/posts/arvind-katara-16194931b_folks-ninjatech-opportunities-activity-7542109473901793280-IpZB",
+      "career_url": null,
+      "posted_at": "2026-12-25T06:10:24+00:00",
+      "discovered_at": "2026-12-31T06:24:36+00:00",
+      "updated_at": "2026-12-31T21:26:12+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "source": "linkedin_freelance",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "freelance",
+      "source_label": "LinkedIn freelance posts",
+      "sources_seen": [
+        "LinkedIn freelance posts"
+      ],
+      "skills": [
+        "AWS"
+      ],
+      "match_score": 72,
+      "match_category": "Good Match",
+      "matched_skills": [
+        "AWS"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 5+ yrs (candidate 3.4); remote",
+      "match_gaps": "needs 5+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": null,
+      "evidence_url": null,
+      "description_excerpt": "NinjaTech Hiring AWS DevOps Engineer Freelancer ...\nHIRING | AWS DEVOPS ENGINEER Ready to build, automate and manage cloud infrastructure? We're looking for an AWS DevOps Engineer to join our team! Experience: ...",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false,
+        "post_url": "https://www.linkedin.com/posts/arvind-katara-16194931b_folks-ninjatech-opportunities-activity-7542109473901793280-IpZB"
+      },
+      "verification_status": "NO_EMAIL_FOUND",
+      "freelance_flags": [
+        "No contact shown in the indexed post text: open the post to see how to reach the poster"
+      ]
+    },
+    {
       "id": "0b603ce2ae02264e",
       "title": "Cloud IAM Engineer",
       "company": "Unknown company",
@@ -6427,58 +6628,6 @@
       ]
     },
     {
-      "id": "d7563a551c055c78",
-      "title": "AWS DevOps Engineer",
-      "company": "Unknown company",
-      "location": "Remote 🕒 Work. Working Hours: 8 Hours/Day (IST) ✔️ Immediate Joiners or Notice P",
-      "work_mode": "remote",
-      "experience_text": null,
-      "exp_min": null,
-      "exp_max": null,
-      "recruiter_email": null,
-      "application_instructions": null,
-      "original_url": "https://www.linkedin.com/posts/arvind-katara-16194931b_folks-ninjatech-opportunities-activity-7542109473901793280-IpZB",
-      "linkedin_url": "https://www.linkedin.com/posts/arvind-katara-16194931b_folks-ninjatech-opportunities-activity-7542109473901793280-IpZB",
-      "career_url": null,
-      "posted_at": "2026-12-25T06:10:24+00:00",
-      "discovered_at": "2026-12-31T06:24:36+00:00",
-      "updated_at": "2026-12-31T14:56:11+00:00",
-      "classification": "NO_EMAIL_FOUND",
-      "source": "linkedin_freelance",
-      "source_type": "linkedin_post",
-      "evidence_type": "search_snippet",
-      "engagement": "freelance",
-      "source_label": "LinkedIn freelance posts",
-      "sources_seen": [
-        "LinkedIn freelance posts"
-      ],
-      "skills": [
-        "AWS"
-      ],
-      "match_score": 71,
-      "match_category": "Good Match",
-      "matched_skills": [
-        "AWS"
-      ],
-      "missing_skills": [],
-      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; experience requirement not stated; remote",
-      "match_gaps": "full skill list not visible in the indexed post text: open the post to check",
-      "evidence_excerpt": null,
-      "evidence_url": null,
-      "description_excerpt": "NinjaTech Hiring AWS DevOps Engineer Freelancer ...\nHIRING | AWS DEVOPS ENGINEER Ready to build, automate and manage cloud infrastructure? We're looking for an AWS DevOps Engineer to join our team! Experience: ...",
-      "contact": {
-        "method": null,
-        "email": null,
-        "whatsapp": [],
-        "dm": false,
-        "post_url": "https://www.linkedin.com/posts/arvind-katara-16194931b_folks-ninjatech-opportunities-activity-7542109473901793280-IpZB"
-      },
-      "verification_status": "NO_EMAIL_FOUND",
-      "freelance_flags": [
-        "No contact shown in the indexed post text: open the post to see how to reach the poster"
-      ]
-    },
-    {
       "id": "dc3207ff60ae296f",
       "title": "DevOps",
       "company": "Unknown company",
@@ -6535,6 +6684,60 @@
         "whatsapp": [],
         "dm": false,
         "post_url": "https://www.linkedin.com/posts/mohammad-khan-527a64155_systems-that-stay-up-activity-7535557374842011648-inWW"
+      },
+      "verification_status": "NO_EMAIL_FOUND",
+      "freelance_flags": [
+        "No contact shown in the indexed post text: open the post to see how to reach the poster"
+      ]
+    },
+    {
+      "id": "b7f2d6aee6825b3c",
+      "title": "Senior DevOps Cloud Engineer",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "recruiter_email": null,
+      "application_instructions": null,
+      "original_url": "https://www.linkedin.com/posts/priyanka-sharma-315ba6271_hiring-devopsengineer-cloudengineer-activity-7538999841444720642-o0Dr",
+      "linkedin_url": "https://www.linkedin.com/posts/priyanka-sharma-315ba6271_hiring-devopsengineer-cloudengineer-activity-7538999841444720642-o0Dr",
+      "career_url": null,
+      "posted_at": "2026-12-16T16:13:50+00:00",
+      "discovered_at": "2026-12-31T21:26:12+00:00",
+      "updated_at": "2026-12-31T21:26:12+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "source": "linkedin_freelance",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "freelance",
+      "source_label": "LinkedIn freelance posts",
+      "sources_seen": [
+        "LinkedIn freelance posts"
+      ],
+      "skills": [
+        "Docker",
+        "Azure"
+      ],
+      "match_score": 70,
+      "match_category": "Good Match",
+      "matched_skills": [
+        "Azure",
+        "Docker"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: Azure; title close to 'Cloud DevOps Engineer'; experience requirement not stated; location not stated",
+      "match_gaps": "senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": null,
+      "evidence_url": null,
+      "description_excerpt": "Senior DevOps Cloud Engineer - Docker Golden Images\nURGENT HIRING | DEVOPS ENGINEER – AZURE | FTE Glow Horizon ... Freelancers and recruitment partners are welcome to collaborate on this requirement.",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false,
+        "post_url": "https://www.linkedin.com/posts/priyanka-sharma-315ba6271_hiring-devopsengineer-cloudengineer-activity-7538999841444720642-o0Dr"
       },
       "verification_status": "NO_EMAIL_FOUND",
       "freelance_flags": [
@@ -6975,6 +7178,61 @@
       ]
     },
     {
+      "id": "cf21657b9ecf327d",
+      "title": "Azure Architect",
+      "company": "Unknown company",
+      "location": "Remote",
+      "work_mode": "remote",
+      "experience_text": "5+ years",
+      "exp_min": 5.0,
+      "exp_max": null,
+      "recruiter_email": null,
+      "application_instructions": null,
+      "original_url": "https://www.linkedin.com/posts/work-match-connect_hiring-remotejobs-remotework-activity-7537969966533255168-1lGh",
+      "linkedin_url": "https://www.linkedin.com/posts/work-match-connect_hiring-remotejobs-remotework-activity-7537969966533255168-1lGh",
+      "career_url": null,
+      "posted_at": "2026-12-13T20:01:28+00:00",
+      "discovered_at": "2026-12-29T18:03:26+00:00",
+      "updated_at": "2026-12-31T21:26:12+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "source": "linkedin_freelance",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "freelance",
+      "source_label": "LinkedIn freelance posts",
+      "sources_seen": [
+        "LinkedIn freelance posts",
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "Azure",
+        "GCP"
+      ],
+      "match_score": 64,
+      "match_category": "Moderate Match",
+      "matched_skills": [
+        "Azure",
+        "GCP"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: Azure, GCP; title close to 'Azure Cloud Architect'; needs 5+ yrs (candidate 3.4); remote",
+      "match_gaps": "needs 5+ yrs (candidate 3.4); architect level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": null,
+      "evidence_url": null,
+      "description_excerpt": "Remote Tech Jobs: AI Architect, Azure Architect, GCP ...\nRemote Tech Jobs: AI Architect, Azure Architect, GCP Cloud Engineer, Data Engineer · More Relevant Posts · Explore content categories.",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false,
+        "post_url": "https://www.linkedin.com/posts/work-match-connect_hiring-remotejobs-remotework-activity-7537969966533255168-1lGh"
+      },
+      "verification_status": "NO_EMAIL_FOUND",
+      "freelance_flags": [
+        "No contact shown in the indexed post text: open the post to see how to reach the poster"
+      ]
+    },
+    {
       "id": "f4ead9e8433291c1",
       "title": "DevOps",
       "company": "Unknown company",
@@ -7016,61 +7274,6 @@
         "whatsapp": [],
         "dm": false,
         "post_url": "https://www.linkedin.com/posts/gigsforme_hiring-devopsintern-devops-activity-7537253458333196288-44lh"
-      },
-      "verification_status": "NO_EMAIL_FOUND",
-      "freelance_flags": [
-        "No contact shown in the indexed post text: open the post to see how to reach the poster"
-      ]
-    },
-    {
-      "id": "cf21657b9ecf327d",
-      "title": "Azure Architect",
-      "company": "Unknown company",
-      "location": "Remote",
-      "work_mode": "remote",
-      "experience_text": null,
-      "exp_min": null,
-      "exp_max": null,
-      "recruiter_email": null,
-      "application_instructions": null,
-      "original_url": "https://www.linkedin.com/posts/work-match-connect_hiring-remotejobs-remotework-activity-7537969966533255168-1lGh",
-      "linkedin_url": "https://www.linkedin.com/posts/work-match-connect_hiring-remotejobs-remotework-activity-7537969966533255168-1lGh",
-      "career_url": null,
-      "posted_at": "2026-12-13T20:01:28+00:00",
-      "discovered_at": "2026-12-29T18:03:26+00:00",
-      "updated_at": "2026-12-30T18:44:33+00:00",
-      "classification": "NO_EMAIL_FOUND",
-      "source": "linkedin_freelance",
-      "source_type": "linkedin_post",
-      "evidence_type": "search_snippet",
-      "engagement": "freelance",
-      "source_label": "LinkedIn freelance posts",
-      "sources_seen": [
-        "LinkedIn freelance posts",
-        "LinkedIn posts"
-      ],
-      "skills": [
-        "Azure",
-        "GCP"
-      ],
-      "match_score": 63,
-      "match_category": "Moderate Match",
-      "matched_skills": [
-        "Azure",
-        "GCP"
-      ],
-      "missing_skills": [],
-      "match_explanation": "Skills: Azure, GCP; title close to 'Azure Cloud Architect'; experience requirement not stated; remote",
-      "match_gaps": "architect level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
-      "evidence_excerpt": null,
-      "evidence_url": null,
-      "description_excerpt": "Remote Tech Jobs: AI Architect, Azure Architect, GCP ...\nRemote Tech Jobs: AI Architect, Azure Architect, GCP Cloud Engineer, Data Engineer · More Relevant Posts · Explore content categories.",
-      "contact": {
-        "method": null,
-        "email": null,
-        "whatsapp": [],
-        "dm": false,
-        "post_url": "https://www.linkedin.com/posts/work-match-connect_hiring-remotejobs-remotework-activity-7537969966533255168-1lGh"
       },
       "verification_status": "NO_EMAIL_FOUND",
       "freelance_flags": [
@@ -7410,6 +7613,64 @@
       ]
     },
     {
+      "id": "2d228ac5209541a2",
+      "title": "Cloud Transformation Engineer",
+      "company": "Unknown company",
+      "location": "Remote",
+      "work_mode": "remote",
+      "experience_text": "10+ years",
+      "exp_min": 10.0,
+      "exp_max": null,
+      "recruiter_email": null,
+      "application_instructions": null,
+      "original_url": "https://www.linkedin.com/posts/professional-community-of-freelance-translators-and-interpreters_cloud-transformation-engineer-caught-in-activity-7542273081579491328-406l",
+      "linkedin_url": "https://www.linkedin.com/posts/professional-community-of-freelance-translators-and-interpreters_cloud-transformation-engineer-caught-in-activity-7542273081579491328-406l",
+      "career_url": null,
+      "posted_at": "2026-12-25T17:00:31+00:00",
+      "discovered_at": "2026-12-31T21:26:12+00:00",
+      "updated_at": "2026-12-31T21:26:12+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "source": "linkedin_freelance",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "freelance",
+      "source_label": "LinkedIn freelance posts",
+      "sources_seen": [
+        "LinkedIn freelance posts"
+      ],
+      "skills": [
+        "AWS",
+        "GCP",
+        "Java"
+      ],
+      "match_score": 59,
+      "match_category": "Reject",
+      "matched_skills": [
+        "AWS",
+        "GCP"
+      ],
+      "missing_skills": [
+        "Java"
+      ],
+      "match_explanation": "Skills: AWS, GCP; title close to 'Cloud Engineer'; needs 10+ yrs (candidate 3.4); remote",
+      "match_gaps": "Missing: Java; needs 10+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": null,
+      "evidence_url": null,
+      "description_excerpt": "Cloud Transformation Engineer ⚡ Caught in a ...\n100% Remote Cloud Transformation Engineer for enterprise application modernization and migration to AWS and GCP. Requires 10+ years with strong Java and Spring ...",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false,
+        "post_url": "https://www.linkedin.com/posts/professional-community-of-freelance-translators-and-interpreters_cloud-transformation-engineer-caught-in-activity-7542273081579491328-406l"
+      },
+      "verification_status": "NO_EMAIL_FOUND",
+      "freelance_flags": [
+        "No contact shown in the indexed post text: open the post to see how to reach the poster",
+        "Low CV match (match score 59 < 60)"
+      ]
+    },
+    {
       "id": "4c21c0f639fc5102",
       "title": "S Post AWS DevOps Engineer",
       "company": "Unknown company",
@@ -7455,6 +7716,104 @@
         "whatsapp": [],
         "dm": false,
         "post_url": "https://www.linkedin.com/posts/professional-community-of-freelance-translators-and-interpreters_aws-devops-engineer-caught-in-a-linkedin-activity-7542167396741197824-VkpJ"
+      },
+      "verification_status": "NO_EMAIL_FOUND",
+      "freelance_flags": [
+        "No contact shown in the indexed post text: open the post to see how to reach the poster",
+        "Low CV match (match score 59 < 60)"
+      ]
+    },
+    {
+      "id": "fb8f4a4d86c86dcd",
+      "title": "Freelance DevOps Engineer",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "recruiter_email": null,
+      "application_instructions": null,
+      "original_url": "https://www.linkedin.com/posts/connelius_a-freelance-devops-or-cloud-engineer-is-looking-activity-7541049972423622658-zC-A",
+      "linkedin_url": "https://www.linkedin.com/posts/connelius_a-freelance-devops-or-cloud-engineer-is-looking-activity-7541049972423622658-zC-A",
+      "career_url": null,
+      "posted_at": "2026-12-22T08:00:19+00:00",
+      "discovered_at": "2026-12-31T21:26:12+00:00",
+      "updated_at": "2026-12-31T21:26:12+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "source": "linkedin_freelance",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "freelance",
+      "source_label": "LinkedIn freelance posts",
+      "sources_seen": [
+        "LinkedIn freelance posts"
+      ],
+      "skills": [],
+      "match_score": 59,
+      "match_category": "Reject",
+      "matched_skills": [],
+      "missing_skills": [],
+      "match_explanation": "title close to 'DevOps Engineer'; experience requirement not stated; location not stated",
+      "match_gaps": "full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": null,
+      "evidence_url": null,
+      "description_excerpt": "Freelance DevOps Engineer Seeks Product Team\nA freelance DevOps or cloud engineer is looking for a product team that needs exactly that profile. If this is you, or you know them, write to me in DM.",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false,
+        "post_url": "https://www.linkedin.com/posts/connelius_a-freelance-devops-or-cloud-engineer-is-looking-activity-7541049972423622658-zC-A"
+      },
+      "verification_status": "NO_EMAIL_FOUND",
+      "freelance_flags": [
+        "No contact shown in the indexed post text: open the post to see how to reach the poster",
+        "Low CV match (match score 59 < 60)"
+      ]
+    },
+    {
+      "id": "c2784f7a5a81b19a",
+      "title": "DevOps",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "recruiter_email": null,
+      "application_instructions": null,
+      "original_url": "https://www.linkedin.com/posts/shubhi-sharma-547539212_agitss-trainerrequirement-devops-activity-7540645884905029632-njtt",
+      "linkedin_url": "https://www.linkedin.com/posts/shubhi-sharma-547539212_agitss-trainerrequirement-devops-activity-7540645884905029632-njtt",
+      "career_url": null,
+      "posted_at": "2026-12-21T05:14:37+00:00",
+      "discovered_at": "2026-12-31T21:26:12+00:00",
+      "updated_at": "2026-12-31T21:26:12+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "source": "linkedin_freelance",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "freelance",
+      "source_label": "LinkedIn freelance posts",
+      "sources_seen": [
+        "LinkedIn freelance posts"
+      ],
+      "skills": [],
+      "match_score": 59,
+      "match_category": "Reject",
+      "matched_skills": [],
+      "missing_skills": [],
+      "match_explanation": "title close to 'DevOps Engineer'; experience requirement not stated; location not stated",
+      "match_gaps": "full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": null,
+      "evidence_url": null,
+      "description_excerpt": "Experienced Trainers Wanted for DevOps Cloud ...\nWe are looking for experienced freelance corporate trainers for the following training domains: 1. DevOps + Cloud Computing + API Lifecycle 2. Cloud + DSA + ...",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false,
+        "post_url": "https://www.linkedin.com/posts/shubhi-sharma-547539212_agitss-trainerrequirement-devops-activity-7540645884905029632-njtt"
       },
       "verification_status": "NO_EMAIL_FOUND",
       "freelance_flags": [
@@ -8424,6 +8783,55 @@
       "freelance_flags": [
         "No contact shown in the indexed post text: open the post to see how to reach the poster",
         "Low CV match (match score 53 < 60)"
+      ]
+    },
+    {
+      "id": "9642652117800cd7",
+      "title": "Unknown role",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": "3–5 years",
+      "exp_min": 3.0,
+      "exp_max": 5.0,
+      "recruiter_email": null,
+      "application_instructions": null,
+      "original_url": "https://www.linkedin.com/posts/merje-netherlands_hiring-solutionarchitect-cloudarchitecture-activity-7544387044584779776-rgUO",
+      "linkedin_url": "https://www.linkedin.com/posts/merje-netherlands_hiring-solutionarchitect-cloudarchitecture-activity-7544387044584779776-rgUO",
+      "career_url": null,
+      "posted_at": "2026-12-31T13:00:39+00:00",
+      "discovered_at": "2026-12-31T21:26:12+00:00",
+      "updated_at": "2026-12-31T21:26:12+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "source": "linkedin_freelance",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "freelance",
+      "source_label": "LinkedIn freelance posts",
+      "sources_seen": [
+        "LinkedIn freelance posts"
+      ],
+      "skills": [],
+      "match_score": 52,
+      "match_category": "Reject",
+      "matched_skills": [],
+      "missing_skills": [],
+      "match_explanation": "3.4 yrs fits 3–5 yrs; location not stated",
+      "match_gaps": "full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": null,
+      "evidence_url": null,
+      "description_excerpt": "Merje's Post\nContract: Long-term freelance | Commitment: 40 hours per week. Compensation: $30–$50 per hour | Experience: 3–5 years. Compensation: $50–$60 per hour",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false,
+        "post_url": "https://www.linkedin.com/posts/merje-netherlands_hiring-solutionarchitect-cloudarchitecture-activity-7544387044584779776-rgUO"
+      },
+      "verification_status": "NO_EMAIL_FOUND",
+      "freelance_flags": [
+        "No contact shown in the indexed post text: open the post to see how to reach the poster",
+        "Low CV match (match score 52 < 60)"
       ]
     },
     {
