@@ -1,38 +1,38 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T21:26:51+00:00",
-  "last_successful_scan": "2026-12-31T21:25:13+00:00",
-  "last_run": "2026-12-31T21:25:13+00:00",
+  "generated_at": "2027-01-01T02:11:29+00:00",
+  "last_successful_scan": "2027-01-01T02:11:09+00:00",
+  "last_run": "2027-01-01T02:11:09+00:00",
   "stats": {
-    "total_discovered": 1461,
-    "confirmed_email_jobs": 180,
-    "listed_jobs": 84,
-    "review_jobs": 87,
-    "freelance_projects": 64,
+    "total_discovered": 1487,
+    "confirmed_email_jobs": 187,
+    "listed_jobs": 85,
+    "review_jobs": 91,
+    "freelance_projects": 65,
     "apply_link_jobs": 26,
-    "new_today": 10,
-    "new_7_days": 59,
+    "new_today": 0,
+    "new_7_days": 49,
     "strong_matches": 2,
     "average_match_score": 68.0,
     "by_classification": {
-      "NO_EMAIL_FOUND": 335,
-      "EXTERNAL_ATS_ONLY": 862,
+      "NO_EMAIL_FOUND": 345,
+      "EXTERNAL_ATS_ONLY": 870,
       "EMAIL_CONTACT_FOUND_NOT_APPLICATION_CONFIRMED": 19,
-      "EMAIL_APPLICATION_CONFIRMED": 180,
+      "EMAIL_APPLICATION_CONFIRMED": 187,
       "EXPIRED_OR_CLOSED": 28,
       "LINKEDIN_DIRECT_APPLICATION": 16,
-      "NEEDS_MANUAL_VERIFICATION": 21
+      "NEEDS_MANUAL_VERIFICATION": 22
     },
     "by_source": [
       {
         "name": "Arbeitnow",
         "key": "arbeitnow",
-        "last_run": "2026-12-31T21:25:28+00:00",
-        "last_success": "2026-12-31T21:25:28+00:00",
+        "last_run": "2027-01-01T02:11:16+00:00",
+        "last_success": "2027-01-01T02:11:16+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
-        "discovered": 265,
+        "discovered": 273,
         "listed": 0
       },
       {
@@ -60,8 +60,8 @@
       {
         "name": "Hacker News",
         "key": "hn_whoishiring",
-        "last_run": "2026-12-31T21:25:20+00:00",
-        "last_success": "2026-12-31T21:25:20+00:00",
+        "last_run": "2027-01-01T02:11:13+00:00",
+        "last_success": "2027-01-01T02:11:13+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
@@ -93,13 +93,13 @@
       {
         "name": "LinkedIn posts",
         "key": "linkedin_posts",
-        "last_run": "2026-12-31T21:25:13+00:00",
-        "last_success": "2026-12-31T21:25:13+00:00",
+        "last_run": "2027-01-01T02:11:09+00:00",
+        "last_success": "2027-01-01T02:11:09+00:00",
         "last_status": "ok",
         "last_error": null,
-        "last_note": "27 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
-        "discovered": 451,
-        "listed": 84
+        "last_note": "28 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
+        "discovered": 469,
+        "listed": 85
       },
       {
         "name": "Remote OK",
@@ -217,8 +217,8 @@
         "Terraform"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Azure, Azure DevOps, Kubernetes, Terraform; title close to 'DevOps Engineer'; needs 5+ yrs (candidate 3.4); in India",
-      "match_gaps": "needs 5+ yrs (candidate 3.4)",
+      "match_explanation": "Skills: Azure, Azure DevOps, Kubernetes, Terraform; title close to 'DevOps Engineer'; needs 5+ yrs (candidate 3.5); in India",
+      "match_gaps": "needs 5+ yrs (candidate 3.5)",
       "evidence_excerpt": "Interested candidates, please share your updated resume via DM or Mail ID: shruthi.bagareddy@Palni.com #Hiring #DevOpsEngineer #AzureDevOps #Kubernetes ...",
       "evidence_url": "https://www.linkedin.com/posts/shruthi-bagareddy-a9b879294_hiring-devopsengineer-azuredevops-activity-7533871864390119426-k1bi",
       "description_excerpt": "DevOps Engineer Job in Hyderabad Noida Gurgaon\nWE ARE HIRING | DEVOPS ENGINEER Azure DevOps + Kubernetes + Terraform + SRE Location: Hyderabad / Noida / Gurgaon Experience: 5–8 Years. Experience: 5–8 Years. ...",
@@ -264,7 +264,7 @@
         "CI/CD"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Azure, AWS; title close to 'DevOps Engineer'; 3.4 yrs fits 2–6 yrs; in India",
+      "match_explanation": "Skills: Azure, AWS; title close to 'DevOps Engineer'; 3.5 yrs fits 2–6 yrs; in India",
       "match_gaps": "full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Interested candidates can share their resumes at: jobs+407@goognu.com",
       "evidence_url": "https://www.linkedin.com/posts/mahima-tripathi-hrprofessional_hiring-devops-devopsengineer-activity-7538110044421357568-W_vw",
@@ -367,6 +367,51 @@
       "verification_status": "Email application confirmed"
     },
     {
+      "id": "e495aca19708ed59",
+      "title": "Azure DevOps Engineer",
+      "company": "Venkat N posted on ...",
+      "location": "Hyderabad, Gurgaon, Noida",
+      "work_mode": "unknown",
+      "experience_text": "5+ Years",
+      "exp_min": 5.0,
+      "exp_max": null,
+      "recruiter_email": "hr.ind@livebest4you.com",
+      "application_instructions": "Send resumes to hr.ind@livebest4you.com Strong experience with Microsoft Azure and Azure DevOps.",
+      "original_url": "https://www.linkedin.com/posts/venkat-n-288807141_hiring-azuredevops-devopsengineer-activity-7533547788819845121-xq7-",
+      "linkedin_url": "https://www.linkedin.com/posts/venkat-n-288807141_hiring-azuredevops-devopsengineer-activity-7533547788819845121-xq7-",
+      "career_url": null,
+      "posted_at": "2026-12-01T15:09:19+00:00",
+      "discovered_at": "2026-12-21T18:28:46+00:00",
+      "updated_at": "2026-12-23T04:48:16+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "Azure",
+        "Azure DevOps"
+      ],
+      "match_score": 77,
+      "match_category": "Good Match",
+      "matched_skills": [
+        "Azure",
+        "Azure DevOps"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; needs 5+ yrs (candidate 3.5); in India",
+      "match_gaps": "needs 5+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": "Send resumes to hr.ind@livebest4you.com Strong experience with Microsoft Azure and Azure DevOps.",
+      "evidence_url": "https://www.linkedin.com/posts/venkat-n-288807141_hiring-azuredevops-devopsengineer-activity-7533547788819845121-xq7-",
+      "description_excerpt": "Azure DevOps Engineer - Hyderabad | Venkat N posted on ...\nAzure DevOps Engineer (FTE) Experience: 5+ Years Location: Hyderabad / Gurgaon / Noida Employment Type: Full-Time Budget: Up to ₹13 LPA Shift: 1:30 PM – 10:30 ...",
+      "contact": null,
+      "verification_status": "Email application confirmed"
+    },
+    {
       "id": "c2d0daa87950a1e5",
       "title": "Microsoft Azure Kubernetes DevOps SRE",
       "company": "Mumbai ...",
@@ -404,8 +449,8 @@
         "Kubernetes"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Azure, Kubernetes; title close to 'Site Reliability Engineer'; needs 5+ yrs (candidate 3.4); remote",
-      "match_gaps": "needs 5+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: Azure, Kubernetes; title close to 'Site Reliability Engineer'; needs 5+ yrs (candidate 3.5); remote",
+      "match_gaps": "needs 5+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "DevOps SRE Experience: 5+ Years Location: Remote – India Open Positions: Interested candidates, share your updated CV at: aswini@greathrsol.com.",
       "evidence_url": "https://www.linkedin.com/posts/aswini-suresh-200527148_hiring-devops-sre-activity-7532079968399474690-DKS3",
       "description_excerpt": "DevOps SRE Hiring Microsoft Azure Kubernetes\nDevOps SRE Experience: 5+ Years Location: Remote – India Open Positions: Interested candidates, share your updated CV at: aswini@greathrsol.com. Pune | Mumbai ...",
@@ -548,51 +593,6 @@
       "verification_status": "Email application confirmed"
     },
     {
-      "id": "e495aca19708ed59",
-      "title": "Azure DevOps Engineer",
-      "company": "Venkat N posted on ...",
-      "location": "Hyderabad, Gurgaon, Noida",
-      "work_mode": "unknown",
-      "experience_text": "5+ Years",
-      "exp_min": 5.0,
-      "exp_max": null,
-      "recruiter_email": "hr.ind@livebest4you.com",
-      "application_instructions": "Send resumes to hr.ind@livebest4you.com Strong experience with Microsoft Azure and Azure DevOps.",
-      "original_url": "https://www.linkedin.com/posts/venkat-n-288807141_hiring-azuredevops-devopsengineer-activity-7533547788819845121-xq7-",
-      "linkedin_url": "https://www.linkedin.com/posts/venkat-n-288807141_hiring-azuredevops-devopsengineer-activity-7533547788819845121-xq7-",
-      "career_url": null,
-      "posted_at": "2026-12-01T15:09:19+00:00",
-      "discovered_at": "2026-12-21T18:28:46+00:00",
-      "updated_at": "2026-12-23T04:48:16+00:00",
-      "classification": "EMAIL_APPLICATION_CONFIRMED",
-      "source": "linkedin_posts",
-      "source_type": "linkedin_post",
-      "evidence_type": "search_snippet",
-      "engagement": "job",
-      "source_label": "LinkedIn posts",
-      "sources_seen": [
-        "LinkedIn posts"
-      ],
-      "skills": [
-        "Azure",
-        "Azure DevOps"
-      ],
-      "match_score": 76,
-      "match_category": "Good Match",
-      "matched_skills": [
-        "Azure",
-        "Azure DevOps"
-      ],
-      "missing_skills": [],
-      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; needs 5+ yrs (candidate 3.4); in India",
-      "match_gaps": "needs 5+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
-      "evidence_excerpt": "Send resumes to hr.ind@livebest4you.com Strong experience with Microsoft Azure and Azure DevOps.",
-      "evidence_url": "https://www.linkedin.com/posts/venkat-n-288807141_hiring-azuredevops-devopsengineer-activity-7533547788819845121-xq7-",
-      "description_excerpt": "Azure DevOps Engineer - Hyderabad | Venkat N posted on ...\nAzure DevOps Engineer (FTE) Experience: 5+ Years Location: Hyderabad / Gurgaon / Noida Employment Type: Full-Time Budget: Up to ₹13 LPA Shift: 1:30 PM – 10:30 ...",
-      "contact": null,
-      "verification_status": "Email application confirmed"
-    },
-    {
       "id": "5e3ad61115cefa70",
       "title": "Python DevOps Engineer",
       "company": "gotechnosys.com (from email domain)",
@@ -627,7 +627,7 @@
         "Python"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Python; title close to 'DevOps Engineer'; 3.4 yrs fits 3+ yrs; in India",
+      "match_explanation": "Skills: Python; title close to 'DevOps Engineer'; 3.5 yrs fits 3+ yrs; in India",
       "match_gaps": "full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Share your CV at career@gotechnosys.com #Hiring #PythonDeveloper #FastAPI ...",
       "evidence_url": "https://www.linkedin.com/posts/pln-lucky_devops-azure-aws-activity-7538929614211936257-ng2V",
@@ -817,8 +817,8 @@
         "Azure DevOps"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; needs 6+ yrs (candidate 3.4); in India",
-      "match_gaps": "needs 6+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; needs 6+ yrs (candidate 3.5); in India",
+      "match_gaps": "needs 6+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Share your CV at shivani.b@ergobite.com.",
       "evidence_url": "https://www.linkedin.com/posts/swetha-duggisetty-841a5799_devops-devopsengineer-cloudengineer-activity-7539391737010683904-QJUE",
       "description_excerpt": "Azure DevOps Engineer Job Pune Kharadi\nWE ARE HIRING | Azure DevOps Engineer … 6+ Years Location: Pune – Kharadi. Share your CV at shivani.b@ergobite.com. Share your updated resume via DM or email. ...",
@@ -920,6 +920,55 @@
       "verification_status": "Email application confirmed"
     },
     {
+      "id": "4cd737d3edddddb0",
+      "title": "Senior DevOps Lead",
+      "company": "AWS, Kubernetes, Jenkins, GitLab",
+      "location": "Gurugram",
+      "work_mode": "hybrid",
+      "experience_text": "6+ Years",
+      "exp_min": 6.0,
+      "exp_max": null,
+      "recruiter_email": "dimple.tiwari@mindinventory.com",
+      "application_instructions": "Send your CV to dimple.tiwari@mindinventory.com #Hiring #DevOps #Cloud ...",
+      "original_url": "https://www.linkedin.com/posts/aretemindstechnologiesprivatelimited_hiring-devops-devsecops-activity-7533826099542224896-8yFC",
+      "linkedin_url": "https://www.linkedin.com/posts/aretemindstechnologiesprivatelimited_hiring-devops-devsecops-activity-7533826099542224896-8yFC",
+      "career_url": null,
+      "posted_at": "2026-12-02T09:35:13+00:00",
+      "discovered_at": "2026-12-21T18:28:46+00:00",
+      "updated_at": "2026-12-31T14:56:11+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "AWS",
+        "Kubernetes",
+        "Jenkins",
+        "DevSecOps"
+      ],
+      "match_score": 73,
+      "match_category": "Good Match",
+      "matched_skills": [
+        "AWS",
+        "Kubernetes",
+        "Jenkins",
+        "DevSecOps"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: AWS, Kubernetes, Jenkins, DevSecOps; title close to 'DevOps Engineer'; needs 6+ yrs (candidate 3.5); hybrid in India",
+      "match_gaps": "needs 6+ yrs (candidate 3.5); lead level is above candidate's mid level",
+      "evidence_excerpt": "Send your CV to dimple.tiwari@mindinventory.com #Hiring #DevOps #Cloud ...",
+      "evidence_url": "https://www.linkedin.com/posts/aretemindstechnologiesprivatelimited_hiring-devops-devsecops-activity-7533826099542224896-8yFC",
+      "description_excerpt": "Senior DevOps Lead | AWS, Kubernetes, Jenkins, GitLab\nHey Connections! WE ARE HIRING | Senior DevOps / DevSecOps Lead Experience: 6+ Years in DevOps Location: Gurugram (Hybrid) Notice Period: Immediate ...",
+      "contact": null,
+      "verification_status": "Email application confirmed"
+    },
+    {
       "id": "1b54b5cde56dfb60",
       "title": "US DevOps SRE",
       "company": "Kopiustech",
@@ -960,55 +1009,6 @@
       "evidence_excerpt": "Send your resume to jalbarello@kopiustech.com.",
       "evidence_url": "https://www.linkedin.com/posts/josefinaalbarello_us-careers-hiring-activity-7537242280013746176-kNa-",
       "description_excerpt": "US DevOps SRE Platform Engineer Jobs at Kopiustech\nSend your resume to jalbarello@kopiustech.com. You'll work on AI platforms, Kubernetes-based environments, in a fully remote setup across the #US. send your ...",
-      "contact": null,
-      "verification_status": "Email application confirmed"
-    },
-    {
-      "id": "4cd737d3edddddb0",
-      "title": "Senior DevOps Lead",
-      "company": "AWS, Kubernetes, Jenkins, GitLab",
-      "location": "Gurugram",
-      "work_mode": "hybrid",
-      "experience_text": "6+ Years",
-      "exp_min": 6.0,
-      "exp_max": null,
-      "recruiter_email": "dimple.tiwari@mindinventory.com",
-      "application_instructions": "Send your CV to dimple.tiwari@mindinventory.com #Hiring #DevOps #Cloud ...",
-      "original_url": "https://www.linkedin.com/posts/aretemindstechnologiesprivatelimited_hiring-devops-devsecops-activity-7533826099542224896-8yFC",
-      "linkedin_url": "https://www.linkedin.com/posts/aretemindstechnologiesprivatelimited_hiring-devops-devsecops-activity-7533826099542224896-8yFC",
-      "career_url": null,
-      "posted_at": "2026-12-02T09:35:13+00:00",
-      "discovered_at": "2026-12-21T18:28:46+00:00",
-      "updated_at": "2026-12-31T14:56:11+00:00",
-      "classification": "EMAIL_APPLICATION_CONFIRMED",
-      "source": "linkedin_posts",
-      "source_type": "linkedin_post",
-      "evidence_type": "search_snippet",
-      "engagement": "job",
-      "source_label": "LinkedIn posts",
-      "sources_seen": [
-        "LinkedIn posts"
-      ],
-      "skills": [
-        "AWS",
-        "Kubernetes",
-        "Jenkins",
-        "DevSecOps"
-      ],
-      "match_score": 72,
-      "match_category": "Good Match",
-      "matched_skills": [
-        "AWS",
-        "Kubernetes",
-        "Jenkins",
-        "DevSecOps"
-      ],
-      "missing_skills": [],
-      "match_explanation": "Skills: AWS, Kubernetes, Jenkins, DevSecOps; title close to 'DevOps Engineer'; needs 6+ yrs (candidate 3.4); hybrid in India",
-      "match_gaps": "needs 6+ yrs (candidate 3.4); lead level is above candidate's mid level",
-      "evidence_excerpt": "Send your CV to dimple.tiwari@mindinventory.com #Hiring #DevOps #Cloud ...",
-      "evidence_url": "https://www.linkedin.com/posts/aretemindstechnologiesprivatelimited_hiring-devops-devsecops-activity-7533826099542224896-8yFC",
-      "description_excerpt": "Senior DevOps Lead | AWS, Kubernetes, Jenkins, GitLab\nHey Connections! WE ARE HIRING | Senior DevOps / DevSecOps Lead Experience: 6+ Years in DevOps Location: Gurugram (Hybrid) Notice Period: Immediate ...",
       "contact": null,
       "verification_status": "Email application confirmed"
     },
@@ -1086,7 +1086,7 @@
       "match_category": "Good Match",
       "matched_skills": [],
       "missing_skills": [],
-      "match_explanation": "title close to 'DevOps Engineer'; 3.4 yrs fits 2–5 yrs; remote",
+      "match_explanation": "title close to 'DevOps Engineer'; 3.5 yrs fits 2–5 yrs; remote",
       "match_gaps": "full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Jenkins If anyone interested, please share resume at usabdm2025@gmail.com · 1 ... ✓ Required Skills ✔️ Linux and shell scripting ✔️ CI/CD (Jenkins ...",
       "evidence_url": "https://www.linkedin.com/posts/amanmujwar_hiring-hiring-devops-activity-7537586817458606080-mQXI",
@@ -1129,8 +1129,8 @@
         "Terraform"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Terraform; title close to 'Cloud Engineer'; needs 5+ yrs (candidate 3.4); remote",
-      "match_gaps": "needs 5+ yrs (candidate 3.4); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: Terraform; title close to 'Cloud Engineer'; needs 5+ yrs (candidate 3.5); remote",
+      "match_gaps": "needs 5+ yrs (candidate 3.5); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Remote Employment Type: Contract … send resume to dinesh@techiq-it.com 2",
       "evidence_url": "https://www.linkedin.com/posts/rohith-kumar-lakkarsu-55395725_cloudengineer-srcloudengineer-srcloud-activity-7537261080599797760-K7kt",
       "description_excerpt": "Senior Cloud Engineer with Terraform Experience Wanted\nIf you or someone in your network is a good fit, please feel free to share your updated resume! ... · 5+ years of hands-on Terraform Enterpriseexperience. · ...",
@@ -1227,6 +1227,49 @@
       "verification_status": "Email application confirmed"
     },
     {
+      "id": "4f2cd5d03c3f3591",
+      "title": "Senior Cloud Engineer",
+      "company": "esolglobal.com (from email domain)",
+      "location": "Location: Navi Mumbai 💼 Experience: 5+ Years 🕒 Working Hours",
+      "work_mode": "unknown",
+      "experience_text": "5+ Years",
+      "exp_min": 5.0,
+      "exp_max": null,
+      "recruiter_email": "shreya.a@esolglobal.com",
+      "application_instructions": "Interested candidates can share their updated CV at shreya.a@esolglobal.com or ...",
+      "original_url": "https://www.linkedin.com/posts/muskan-tanwar-b6a78623a_hiring-awscloud-seniorcloudengineer-activity-7539266764292063232-1UHR",
+      "linkedin_url": "https://www.linkedin.com/posts/muskan-tanwar-b6a78623a_hiring-awscloud-seniorcloudengineer-activity-7539266764292063232-1UHR",
+      "career_url": null,
+      "posted_at": "2026-12-17T09:54:29+00:00",
+      "discovered_at": "2026-12-28T14:10:26+00:00",
+      "updated_at": "2026-12-31T06:24:36+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "AWS"
+      ],
+      "match_score": 70,
+      "match_category": "Good Match",
+      "matched_skills": [
+        "AWS"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: AWS; title close to 'Cloud Engineer'; needs 5+ yrs (candidate 3.5); in India",
+      "match_gaps": "needs 5+ yrs (candidate 3.5); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": "Interested candidates can share their updated CV at shreya.a@esolglobal.com or ...",
+      "evidence_url": "https://www.linkedin.com/posts/muskan-tanwar-b6a78623a_hiring-awscloud-seniorcloudengineer-activity-7539266764292063232-1UHR",
+      "description_excerpt": "AWS Cloud Engineer Sr. - Navi Mumbai\nPosition: Senior Cloud Engineer 📍 Location: Navi Mumbai 💼 Experience: 5+ Years 🕒 Working Hours: Must be comfortable with US Pacific Time overlap Mandatory ...",
+      "contact": null,
+      "verification_status": "Email application confirmed"
+    },
+    {
       "id": "1f676f47f88395f1",
       "title": "Infrastructure Engineer",
       "company": "AWS DevOps Nexzibyte Solutions",
@@ -1300,7 +1343,7 @@
       "match_category": "Good Match",
       "matched_skills": [],
       "missing_skills": [],
-      "match_explanation": "title close to 'DevOps Engineer'; 3.4 yrs fits 3–5 yrs; in India",
+      "match_explanation": "title close to 'DevOps Engineer'; 3.5 yrs fits 3–5 yrs; in India",
       "match_gaps": "full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Delhi NCR ... send there resume to below mail id Nagapriya.p@tekpages.in · Like Comment.",
       "evidence_url": "https://www.linkedin.com/posts/pln-lucky_devops-azure-aws-activity-7538833886085222400-O71T",
@@ -1521,7 +1564,7 @@
       "match_category": "Good Match",
       "matched_skills": [],
       "missing_skills": [],
-      "match_explanation": "title close to 'DevOps Engineer'; 3.4 yrs fits 3–5 yrs; onsite in India",
+      "match_explanation": "title close to 'DevOps Engineer'; 3.5 yrs fits 3–5 yrs; onsite in India",
       "match_gaps": "full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Experience: 3-5 Years 🔹 Location: Chennai ( WFO) Please share your updated resume to this mail id - Chandrasekhar@akshayaitsolutions.com.",
       "evidence_url": "https://www.linkedin.com/posts/chandra-sekhar-reddy-k-bba8422a6_hi-folks-greetings-from-akshaya-business-activity-7533756275776544768-t8Zm",
@@ -1603,54 +1646,11 @@
       "match_category": "Good Match",
       "matched_skills": [],
       "missing_skills": [],
-      "match_explanation": "title close to 'Cloud Engineer'; 3.4 yrs fits 3+ yrs; remote",
+      "match_explanation": "title close to 'Cloud Engineer'; 3.5 yrs fits 3+ yrs; remote",
       "match_gaps": "full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Share your resume at: imran.khan@verazinc.com",
       "evidence_url": "https://www.linkedin.com/posts/kashish-singhal-57b444223_hiring-cloudengineer-gcp-activity-7530712671617392640-wX8c",
       "description_excerpt": "Kashish Singhal's Post\nWe are looking for an experienced Cloud Engineer for a 6-month remote contract opportunity. Duration: 6 Months 🕒 Must be available to work EST hours 🎥",
-      "contact": null,
-      "verification_status": "Email application confirmed"
-    },
-    {
-      "id": "4f2cd5d03c3f3591",
-      "title": "Senior Cloud Engineer",
-      "company": "esolglobal.com (from email domain)",
-      "location": "Location: Navi Mumbai 💼 Experience: 5+ Years 🕒 Working Hours",
-      "work_mode": "unknown",
-      "experience_text": "5+ Years",
-      "exp_min": 5.0,
-      "exp_max": null,
-      "recruiter_email": "shreya.a@esolglobal.com",
-      "application_instructions": "Interested candidates can share their updated CV at shreya.a@esolglobal.com or ...",
-      "original_url": "https://www.linkedin.com/posts/muskan-tanwar-b6a78623a_hiring-awscloud-seniorcloudengineer-activity-7539266764292063232-1UHR",
-      "linkedin_url": "https://www.linkedin.com/posts/muskan-tanwar-b6a78623a_hiring-awscloud-seniorcloudengineer-activity-7539266764292063232-1UHR",
-      "career_url": null,
-      "posted_at": "2026-12-17T09:54:29+00:00",
-      "discovered_at": "2026-12-28T14:10:26+00:00",
-      "updated_at": "2026-12-31T06:24:36+00:00",
-      "classification": "EMAIL_APPLICATION_CONFIRMED",
-      "source": "linkedin_posts",
-      "source_type": "linkedin_post",
-      "evidence_type": "search_snippet",
-      "engagement": "job",
-      "source_label": "LinkedIn posts",
-      "sources_seen": [
-        "LinkedIn posts"
-      ],
-      "skills": [
-        "AWS"
-      ],
-      "match_score": 69,
-      "match_category": "Moderate Match",
-      "matched_skills": [
-        "AWS"
-      ],
-      "missing_skills": [],
-      "match_explanation": "Skills: AWS; title close to 'Cloud Engineer'; needs 5+ yrs (candidate 3.4); in India",
-      "match_gaps": "needs 5+ yrs (candidate 3.4); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
-      "evidence_excerpt": "Interested candidates can share their updated CV at shreya.a@esolglobal.com or ...",
-      "evidence_url": "https://www.linkedin.com/posts/muskan-tanwar-b6a78623a_hiring-awscloud-seniorcloudengineer-activity-7539266764292063232-1UHR",
-      "description_excerpt": "AWS Cloud Engineer Sr. - Navi Mumbai\nPosition: Senior Cloud Engineer 📍 Location: Navi Mumbai 💼 Experience: 5+ Years 🕒 Working Hours: Must be comfortable with US Pacific Time overlap Mandatory ...",
       "contact": null,
       "verification_status": "Email application confirmed"
     },
@@ -1692,8 +1692,8 @@
       "missing_skills": [
         "SRE"
       ],
-      "match_explanation": "Skills: Azure; title close to 'Site Reliability Engineer'; needs 5+ yrs (candidate 3.4); in India",
-      "match_gaps": "Missing: SRE; needs 5+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: Azure; title close to 'Site Reliability Engineer'; needs 5+ yrs (candidate 3.5); in India",
+      "match_gaps": "Missing: SRE; needs 5+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "... send your resume to: onam.jain@nagarro.com Location: Gurgaon, Mumbai, Chennai Experience: 5-6 Year Know someone who'd be a great fit?",
       "evidence_url": "https://www.linkedin.com/posts/onamjain_nagarro-hiring-sre-activity-7537480282686472192-CJhK",
       "description_excerpt": "Nagarro Hiring Azure SRE DevOps Engineer\n... send your resume to: onam.jain@nagarro.com Location: Gurgaon, Mumbai, Chennai Experience: 5-6 Year Know someone who'd be a great fit? Share this post ...",
@@ -1956,8 +1956,8 @@
         "Azure"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Azure; title close to 'DevOps Engineer'; needs 5+ yrs (candidate 3.4); in India",
-      "match_gaps": "needs 5+ yrs (candidate 3.4); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: Azure; title close to 'DevOps Engineer'; needs 5+ yrs (candidate 3.5); in India",
+      "match_gaps": "needs 5+ yrs (candidate 3.5); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Share your updated CV through DM or email at ratis@praisit.com with your total experience, ...",
       "evidence_url": "https://www.linkedin.com/posts/anchal-rathi-423041185_hiring-devops-azure-activity-7533101987500945408-7UVJ",
       "description_excerpt": "Senior DevOps Engineer - Azure Cloud Job in Mumbai ...\nWe're Hiring | Senior DevOps Engineer – Azure Cloud We are looking for an experienced Senior DevOps Engineer – Azure Cloud to join a leading organisation in ...",
@@ -2215,8 +2215,8 @@
         "AWS"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: AWS; title close to 'DevOps Engineer'; needs 6+ yrs (candidate 3.4); onsite in India",
-      "match_gaps": "needs 6+ yrs (candidate 3.4); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: AWS; title close to 'DevOps Engineer'; needs 6+ yrs (candidate 3.5); onsite in India",
+      "match_gaps": "needs 6+ yrs (candidate 3.5); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Share your resume at chayanikarecruittech@gmail.com Call us at 9827726886 ...",
       "evidence_url": "https://www.linkedin.com/posts/manav-mishra-009_hiring-devops-ml-activity-7538566452589723648-67bd",
       "description_excerpt": "DevOps Engineer with ML Ops Experience N2/N3 Japanese\nJob Title: Senior DevOps Engineer Fulltime Onsite Location: Bangalore Required Skills Experience: 6+ Years (one position) 8+ Years Strong experience with AWS ...",
@@ -2604,7 +2604,7 @@
         "AWS"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: AWS; title close to 'DevOps Engineer'; 3.4 yrs fits 3+ yrs; location not stated",
+      "match_explanation": "Skills: AWS; title close to 'DevOps Engineer'; 3.5 yrs fits 3+ yrs; location not stated",
       "match_gaps": "senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Send your resume to: bhupendra.chauhan@compunnel.com Subject: AWS DevOps Engineer – Harness ...",
       "evidence_url": "https://www.linkedin.com/posts/asha-bhovi-500937243_need-resume-for-title-sr-mlops-engineer-activity-7531113623126118400-UxcU",
@@ -2686,7 +2686,7 @@
       "match_category": "Moderate Match",
       "matched_skills": [],
       "missing_skills": [],
-      "match_explanation": "title close to 'DevOps Engineer'; 3.4 yrs fits 3–5 yrs; unknown outside India",
+      "match_explanation": "title close to 'DevOps Engineer'; 3.5 yrs fits 3–5 yrs; unknown outside India",
       "match_gaps": "full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Send your resume to etns.info@etnsglobal.com 📞 Call/WhatsApp: +91 9124754242",
       "evidence_url": "https://www.linkedin.com/posts/etn-solutions-private-limited_hiring-devopsengineer-devopsjobs-activity-7538974004246806528-9Fc-",
@@ -2725,8 +2725,8 @@
       "match_category": "Moderate Match",
       "matched_skills": [],
       "missing_skills": [],
-      "match_explanation": "title close to 'Platform Engineer'; needs 4+ yrs (candidate 3.4); location not stated; relevant experience: ai platform",
-      "match_gaps": "needs 4+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "title close to 'Platform Engineer'; needs 4+ yrs (candidate 3.5); location not stated; relevant experience: ai platform",
+      "match_gaps": "needs 4+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Immediate Interview Positions-Send resume to ranjith@gacsol.com 1.Job Title :: Power BI Architect with Microsoft Fabric exp Location :: Newark NJ or Tampa ...",
       "evidence_url": "https://www.linkedin.com/posts/ranjith-s-a888a5163_immediate-interview-positions-send-resume-activity-7533599304683315200-jPAt",
       "description_excerpt": "Power BI Architect & AI Platform Engineer Openings\nImmediate Interview Positions-Send resume to ranjith@gacsol.com 1.Job Title :: Power BI Architect with Microsoft Fabric exp Location :: Newark NJ or Tampa ...",
@@ -3359,6 +3359,49 @@
       "verification_status": "Email application confirmed"
     },
     {
+      "id": "d05cda5301d21e5a",
+      "title": "SRE",
+      "company": "msrscorp.com (from email domain)",
+      "location": "Bengaluru, India",
+      "work_mode": "unknown",
+      "experience_text": "6+ Years",
+      "exp_min": 6.0,
+      "exp_max": null,
+      "recruiter_email": "sonam.kumari@msrscorp.com",
+      "application_instructions": "Share your updated resume at: sonam.kumari@msrscorp.com",
+      "original_url": "https://www.linkedin.com/posts/bharathkumar-reddy-n_hiring-devops-devops-activity-7541131483273388032-dWVO",
+      "linkedin_url": "https://www.linkedin.com/posts/bharathkumar-reddy-n_hiring-devops-devops-activity-7541131483273388032-dWVO",
+      "career_url": null,
+      "posted_at": "2026-12-22T13:24:13+00:00",
+      "discovered_at": "2026-12-30T18:44:33+00:00",
+      "updated_at": "2026-12-30T18:44:33+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "SRE"
+      ],
+      "match_score": 61,
+      "match_category": "Moderate Match",
+      "matched_skills": [],
+      "missing_skills": [
+        "SRE"
+      ],
+      "match_explanation": "title close to 'Site Reliability Engineer'; needs 6+ yrs (candidate 3.5); in India",
+      "match_gaps": "Missing: SRE; needs 6+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": "Share your updated resume at: sonam.kumari@msrscorp.com",
+      "evidence_url": "https://www.linkedin.com/posts/bharathkumar-reddy-n_hiring-devops-devops-activity-7541131483273388032-dWVO",
+      "description_excerpt": "Bharath Kumar Reddy N.'s Post\nEngineer (SRE) Experience: 6+ Years Location: Bengaluru, India. Share your updated resume at: sonam.kumari@msrscorp.com",
+      "contact": null,
+      "verification_status": "Email application confirmed"
+    },
+    {
       "id": "0e98a7056371d6fa",
       "title": "Lead DevOps Engineer",
       "company": "tranzeal.com (from email domain)",
@@ -3510,54 +3553,11 @@
       "match_category": "Moderate Match",
       "matched_skills": [],
       "missing_skills": [],
-      "match_explanation": "title close to 'Cloud DevOps Engineer'; needs 5+ yrs (candidate 3.4); in India",
-      "match_gaps": "needs 5+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "title close to 'Cloud DevOps Engineer'; needs 5+ yrs (candidate 3.5); in India",
+      "match_gaps": "needs 5+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Share your updated resume at: poojitha.k.yadav@gmail.com.",
       "evidence_url": "https://www.linkedin.com/posts/poojitha-k-b-258a29259_actively-hiring-cloud-ops-engineer-activity-7534514323990405121-m8z-",
       "description_excerpt": "Full-Time Job Summary We are looking for an experienced ...\nCLOUD OPS ENGINEER Location: Bangalore, India Experience: 5+ Years. Share your updated resume at: poojitha.k.yadav@gmail.com. Share your updated resume via DM.",
-      "contact": null,
-      "verification_status": "Email application confirmed"
-    },
-    {
-      "id": "d05cda5301d21e5a",
-      "title": "SRE",
-      "company": "msrscorp.com (from email domain)",
-      "location": "Bengaluru, India",
-      "work_mode": "unknown",
-      "experience_text": "6+ Years",
-      "exp_min": 6.0,
-      "exp_max": null,
-      "recruiter_email": "sonam.kumari@msrscorp.com",
-      "application_instructions": "Share your updated resume at: sonam.kumari@msrscorp.com",
-      "original_url": "https://www.linkedin.com/posts/bharathkumar-reddy-n_hiring-devops-devops-activity-7541131483273388032-dWVO",
-      "linkedin_url": "https://www.linkedin.com/posts/bharathkumar-reddy-n_hiring-devops-devops-activity-7541131483273388032-dWVO",
-      "career_url": null,
-      "posted_at": "2026-12-22T13:24:13+00:00",
-      "discovered_at": "2026-12-30T18:44:33+00:00",
-      "updated_at": "2026-12-30T18:44:33+00:00",
-      "classification": "EMAIL_APPLICATION_CONFIRMED",
-      "source": "linkedin_posts",
-      "source_type": "linkedin_post",
-      "evidence_type": "search_snippet",
-      "engagement": "job",
-      "source_label": "LinkedIn posts",
-      "sources_seen": [
-        "LinkedIn posts"
-      ],
-      "skills": [
-        "SRE"
-      ],
-      "match_score": 60,
-      "match_category": "Moderate Match",
-      "matched_skills": [],
-      "missing_skills": [
-        "SRE"
-      ],
-      "match_explanation": "title close to 'Site Reliability Engineer'; needs 6+ yrs (candidate 3.4); in India",
-      "match_gaps": "Missing: SRE; needs 6+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
-      "evidence_excerpt": "Share your updated resume at: sonam.kumari@msrscorp.com",
-      "evidence_url": "https://www.linkedin.com/posts/bharathkumar-reddy-n_hiring-devops-devops-activity-7541131483273388032-dWVO",
-      "description_excerpt": "Bharath Kumar Reddy N.'s Post\nEngineer (SRE) Experience: 6+ Years Location: Bengaluru, India. Share your updated resume at: sonam.kumari@msrscorp.com",
       "contact": null,
       "verification_status": "Email application confirmed"
     },
@@ -3636,6 +3636,49 @@
       "evidence_excerpt": "Please share your updated resume: Email: prakashreddy.g@proventech.in Contact: +91 8978325652 You can also reach out through ...",
       "evidence_url": "https://www.linkedin.com/posts/prakash-reddy-a20293221_hiring-devopsengineer-devopsjobs-activity-7538958052046286848-RYig",
       "description_excerpt": "Prakash Reddy's Post\nWE ARE HIRING | DEVOPS ENGINEER. Please share your updated resume: Email: prakashreddy.g@proventech.in Contact: +91 8978325652 You can also reach out through ...",
+      "contact": null,
+      "verification_status": "Email application confirmed"
+    },
+    {
+      "id": "cee6a00703de8363",
+      "title": "DevOps Platform Engineer",
+      "company": "intverse.io (from email domain)",
+      "location": "India",
+      "work_mode": "unknown",
+      "experience_text": "6+ Years",
+      "exp_min": 6.0,
+      "exp_max": 6.0,
+      "recruiter_email": "hireme@intverse.io",
+      "application_instructions": "Interested candidates who can join immediately, please share your updated resume at hireme@intverse.io.",
+      "original_url": "https://www.linkedin.com/posts/intverse_hiring-immediatehiring-devops-activity-7538053714281107456-o4OF",
+      "linkedin_url": "https://www.linkedin.com/posts/intverse_hiring-immediatehiring-devops-activity-7538053714281107456-o4OF",
+      "career_url": null,
+      "posted_at": "2026-12-14T01:34:15+00:00",
+      "discovered_at": "2026-12-21T18:28:46+00:00",
+      "updated_at": "2026-12-29T11:52:32+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "SRE"
+      ],
+      "match_score": 60,
+      "match_category": "Moderate Match",
+      "matched_skills": [],
+      "missing_skills": [
+        "SRE"
+      ],
+      "match_explanation": "title close to 'Platform Engineer'; needs 6+ yrs (candidate 3.5); in India",
+      "match_gaps": "Missing: SRE; needs 6+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": "Interested candidates who can join immediately, please share your updated resume at hireme@intverse.io.",
+      "evidence_url": "https://www.linkedin.com/posts/intverse_hiring-immediatehiring-devops-activity-7538053714281107456-o4OF",
+      "description_excerpt": "DevOps Platform Engineer - Immediate Joiner - IntVerse.io\nRole: DevOps Platform Engineer Experience: 6+ Years Location: India … 5+ years of experience in DevOps, SRE, or production support. Send your resume to hello@ ...",
       "contact": null,
       "verification_status": "Email application confirmed"
     },
@@ -3829,7 +3872,7 @@
         "EKS",
         "GKE"
       ],
-      "match_explanation": "Skills: AWS, Zero Trust, Python, Terraform, Kubernetes, DNS, Grafana, Jenkins; title close to 'Site Reliability Engineer'; 3.4 yrs fits 3+ yrs; hybrid in India; relevant experience: incident, runbook, zero trust",
+      "match_explanation": "Skills: AWS, Zero Trust, Python, Terraform, Kubernetes, DNS, Grafana, Jenkins; title close to 'Site Reliability Engineer'; 3.5 yrs fits 3+ yrs; hybrid in India; relevant experience: incident, runbook, zero trust",
       "match_gaps": "Missing: Java, Ansible, EKS, GKE; senior level is above candidate's mid level",
       "evidence_excerpt": null,
       "evidence_url": null,
@@ -3899,7 +3942,7 @@
         "Prometheus",
         "Ansible"
       ],
-      "match_explanation": "Skills: AWS, Azure, GCP, Python, Zero Trust, Grafana, Terraform, DNS; title close to 'Site Reliability Engineer'; 3.4 yrs fits 2–3 yrs; hybrid in India; relevant experience: incident, zero trust",
+      "match_explanation": "Skills: AWS, Azure, GCP, Python, Zero Trust, Grafana, Terraform, DNS; title close to 'Site Reliability Engineer'; 3.5 yrs fits 2–3 yrs; hybrid in India; relevant experience: incident, zero trust",
       "match_gaps": "Missing: Prometheus, Ansible",
       "evidence_excerpt": null,
       "evidence_url": null,
@@ -3980,8 +4023,8 @@
         "Ansible",
         "ArgoCD"
       ],
-      "match_explanation": "Skills: Azure, IAM, GitHub Actions, Azure DevOps, Kubernetes, AKS, Terraform, Python; title close to 'Platform Engineer'; needs 5+ yrs (candidate 3.4); remote; certs: AZ-400, AZ-305, AZ-104; relevant experience: gitops, healthcare",
-      "match_gaps": "Missing: Ansible, ArgoCD; Certs asked: CKA, Terraform Associate; needs 5+ yrs (candidate 3.4); senior level is above candidate's mid level",
+      "match_explanation": "Skills: Azure, IAM, GitHub Actions, Azure DevOps, Kubernetes, AKS, Terraform, Python; title close to 'Platform Engineer'; needs 5+ yrs (candidate 3.5); remote; certs: AZ-400, AZ-305, AZ-104; relevant experience: gitops, healthcare",
+      "match_gaps": "Missing: Ansible, ArgoCD; Certs asked: CKA, Terraform Associate; needs 5+ yrs (candidate 3.5); senior level is above candidate's mid level",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Sr Platform Engineer - DevOps\nYour Future Evolves Here\n\nEvolent partners with health plans and providers to achieve better outcomes for people with most complex and costly health conditions. Working across specialties and primary care, we seek to connect the pieces of fragmented health care system and ensure people get the same level of care and compassion we would want for our loved ones.\n\nEvolent employees enjoy work/life balance, the flexibility to suit their work to their lives, and autonomy they need to get things done. We believe that people do their best work when they're supported to…",
@@ -4037,7 +4080,7 @@
         "PowerShell"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Azure, Windows Server, Entra ID, Azure Monitor, IAM, PowerShell; title close to 'Cloud Engineer'; 3.4 yrs fits 2–3 yrs; hybrid outside India; relevant experience: ai platform, incident",
+      "match_explanation": "Skills: Azure, Windows Server, Entra ID, Azure Monitor, IAM, PowerShell; title close to 'Cloud Engineer'; 3.5 yrs fits 2–3 yrs; hybrid outside India; relevant experience: ai platform, incident",
       "match_gaps": "",
       "evidence_excerpt": null,
       "evidence_url": null,
@@ -4121,8 +4164,8 @@
         "New Relic",
         "Splunk"
       ],
-      "match_explanation": "Skills: AWS, Azure, GCP, JFrog Artifactory, Helm, Kubernetes, GitHub Actions, Jenkins; title close to 'DevOps Engineer'; needs 4+ yrs (candidate 3.4); hybrid in India",
-      "match_gaps": "Missing: ArgoCD, Groovy, New Relic, Splunk; needs 4+ yrs (candidate 3.4)",
+      "match_explanation": "Skills: AWS, Azure, GCP, JFrog Artifactory, Helm, Kubernetes, GitHub Actions, Jenkins; title close to 'DevOps Engineer'; needs 4+ yrs (candidate 3.5); hybrid in India",
+      "match_gaps": "Missing: ArgoCD, Groovy, New Relic, Splunk; needs 4+ yrs (candidate 3.5)",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "DevOps Engineer\nAt JFrog:\n\nJFrog Ltd. (Nasdaq: FROG), the creator of the software supply chain system of record, is on a mission to create a world of trusted software delivery without friction from development to production, whether software is written by developers or by AI. Driven by a “Liquid Software” vision, the JFrog Platform is designed to help organizations manage, secure, and govern binaries, models, agents, and AI-generated assets, and distribute trusted software with speed, scale and control. The universal JFrog Platform is available as a SaaS service across all major cloud provide…",
@@ -4196,8 +4239,8 @@
         "S3",
         "HashiCorp Vault"
       ],
-      "match_explanation": "Skills: AWS, DevSecOps, GitHub Actions, SAST/DAST, Cloud Networking, IAM, RDS, Terraform; title close to 'Platform Engineer'; needs 5+ yrs (candidate 3.4); remote; relevant experience: incident",
-      "match_gaps": "Missing: EC2, S3, HashiCorp Vault; needs 5+ yrs (candidate 3.4)",
+      "match_explanation": "Skills: AWS, DevSecOps, GitHub Actions, SAST/DAST, Cloud Networking, IAM, RDS, Terraform; title close to 'Platform Engineer'; needs 5+ yrs (candidate 3.5); remote; relevant experience: incident",
+      "match_gaps": "Missing: EC2, S3, HashiCorp Vault; needs 5+ yrs (candidate 3.5)",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Platform Engineer\nThis is a remote position.\n\nPlatform Engineer (DevSecOps / AWS / MySQL)@ PEOPLE10\n\nJOB LOCATION: Bangalore, India (Remote)\n\nEXPERIENCE:5–6 Years\n\nSHIFT: 4PM -12AM IST\n\nRequirement Type:Contract :3-6 Months\n\nRole Summary :\n\nWe are seeking a hands-on Platform Engineer with strong technical execution and a focus \n\non production support, platform stability, and operational excellence. \nThis role requires someone who can own problems end-to-end — from implementation \nand operational support to troubleshooting and continuous improvement — while \ncommunicating clearly with stakehol…",
@@ -4251,8 +4294,8 @@
         "Infrastructure as Code"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Azure, Jenkins, GitHub Actions, Azure DevOps; title close to 'DevOps Engineer'; needs 4+ yrs (candidate 3.4); remote",
-      "match_gaps": "needs 4+ yrs (candidate 3.4)",
+      "match_explanation": "Skills: Azure, Jenkins, GitHub Actions, Azure DevOps; title close to 'DevOps Engineer'; needs 4+ yrs (candidate 3.5); remote",
+      "match_gaps": "needs 4+ yrs (candidate 3.5)",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Salesforce DevOps Engineer\n99BrightMinds provides offshore development centers, IT staff augmentation, managed software teams, and technology leadership services that help clients move their digital transformation initiatives forward. Working across the Information Technology and Services sector, the company supports complex software delivery needs with scalable engineering capability and hands-on technical leadership.\n\nAs a Salesforce DevOps Engineer, you will help strengthen the release and deployment foundation behind a large-scale Salesforce program. This role is focused on creating relia…",
@@ -4337,7 +4380,7 @@
         "ArgoCD",
         "Prometheus"
       ],
-      "match_explanation": "Skills: AWS, GCP, Terraform, Kubernetes, RDS, IAM, Python, Jenkins; title close to 'DevOps Engineer'; 3.4 yrs fits 3+ yrs; hybrid in India; relevant experience: incident",
+      "match_explanation": "Skills: AWS, GCP, Terraform, Kubernetes, RDS, IAM, Python, Jenkins; title close to 'DevOps Engineer'; 3.5 yrs fits 3+ yrs; hybrid in India; relevant experience: incident",
       "match_gaps": "Missing: EKS, New Relic, ELK, EC2, S3, Java, ArgoCD, Prometheus",
       "evidence_excerpt": null,
       "evidence_url": null,
@@ -4605,8 +4648,8 @@
         "Ansible",
         "GitLab CI"
       ],
-      "match_explanation": "Skills: AWS, Terraform, Kubernetes, Bash, Python, Jenkins; title close to 'DevOps Engineer'; needs 5+ yrs (candidate 3.4); remote; relevant experience: incident",
-      "match_gaps": "Missing: Ansible, GitLab CI; needs 5+ yrs (candidate 3.4)",
+      "match_explanation": "Skills: AWS, Terraform, Kubernetes, Bash, Python, Jenkins; title close to 'DevOps Engineer'; needs 5+ yrs (candidate 3.5); remote; relevant experience: incident",
+      "match_gaps": "Missing: Ansible, GitLab CI; needs 5+ yrs (candidate 3.5)",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "DevOps\nThis position is within a project with one of the foundational LLM companies. The goal is to assist these foundational LLM companies in enhancing their Large Language Models.\n\nOne way we help these companies improve their models is by providing them with high-quality proprietary data. This data serves two main purposes: first, as a basis for fine-tuning their models, and second, as an evaluation set to benchmark the performance of their models or competitor models.\n\nFor example, for SFT data generation, you might have to put together or be provided a prompt which contains provided code…",
@@ -4662,11 +4705,71 @@
         "Bash"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: AWS, Azure, GCP, IAM, Python, PowerShell, Bash; title close to 'Cloud DevOps Engineer'; role targets up to 2 yrs (candidate 3.4); hybrid in India",
-      "match_gaps": "role targets up to 2 yrs (candidate 3.4)",
+      "match_explanation": "Skills: AWS, Azure, GCP, IAM, Python, PowerShell, Bash; title close to 'Cloud DevOps Engineer'; role targets up to 2 yrs (candidate 3.5); hybrid in India",
+      "match_gaps": "role targets up to 2 yrs (candidate 3.5)",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Jr. Cloud Computing Engineer\nTO GET TIMELY UPDATES ON JOB OPENINGS, FEEL FREE TO JOIN OUR COMMUNITY @ (4L+ MEMBERS FROM 35+ COUNTRIES)\n\nJob Overview:\n\nAs a Junior Cloud Computing Engineer, you will play a crucial role in supporting the design, implementation, and management of cloud-based infrastructure and services. You will work closely with senior engineers to deploy and optimize cloud environments, troubleshoot issues, and assist in the development of automation tools and scripts. This role offers an excellent opportunity to gain hands-on experience with cutting-edge cloud technologies an…",
+      "contact": null,
+      "verification_status": "EXTERNAL_ATS_ONLY"
+    },
+    {
+      "id": "f5870f0f768f33cc",
+      "title": "Sr. Cloud Computing Engineer",
+      "company": "Cloud Counselage Pvt Ltd",
+      "location": "India",
+      "work_mode": "hybrid",
+      "experience_text": "4+ years",
+      "exp_min": 4.0,
+      "exp_max": null,
+      "recruiter_email": null,
+      "application_instructions": null,
+      "original_url": "https://himalayas.app/companies/cloud-counselage-pvt-ltd/jobs/sr-cloud-computing-engineer",
+      "linkedin_url": null,
+      "career_url": null,
+      "posted_at": "2026-12-16T19:32:12+00:00",
+      "discovered_at": "2026-12-21T17:10:06+00:00",
+      "updated_at": "2026-12-21T17:10:06+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "source": "himalayas",
+      "source_type": "public_board",
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "source_label": "Himalayas",
+      "sources_seen": [
+        "Himalayas"
+      ],
+      "skills": [
+        "AWS",
+        "Azure",
+        "GCP",
+        "Docker",
+        "Serverless",
+        "Infrastructure as Code",
+        "IAM",
+        "Python",
+        "PowerShell",
+        "Bash"
+      ],
+      "match_score": 80,
+      "match_category": "Strong Match",
+      "matched_skills": [
+        "AWS",
+        "Azure",
+        "GCP",
+        "Docker",
+        "Infrastructure as Code",
+        "IAM",
+        "Python",
+        "PowerShell",
+        "Bash"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: AWS, Azure, GCP, IAM, Python, PowerShell, Bash; title close to 'Cloud DevOps Engineer'; needs 4+ yrs (candidate 3.5); hybrid in India; relevant experience: serverless",
+      "match_gaps": "needs 4+ yrs (candidate 3.5); senior level is above candidate's mid level",
+      "evidence_excerpt": null,
+      "evidence_url": null,
+      "description_excerpt": "Sr. Cloud Computing Engineer\nTO GET TIMELY UPDATES ON JOB OPENINGS, FEEL FREE TO JOIN OUR COMMUNITY @ (4L+ MEMBERS FROM 35+ COUNTRIES)\n\nJob Overview:\n\nAs a Senior Cloud Computing Engineer, you will lead the design, implementation, and management of complex cloud-based infrastructure and services. Leveraging your deep expertise in cloud computing technologies and architectures, you will collaborate with cross-functional teams to develop scalable and resilient solutions that meet the evolving needs of our clients. This role offers an exciting opportunity to drive innovation, mentor junior engin…",
       "contact": null,
       "verification_status": "EXTERNAL_ATS_ONLY"
     },
@@ -4756,71 +4859,11 @@
         "ELK",
         "HashiCorp Vault"
       ],
-      "match_explanation": "Skills: AWS, GCP, Kubernetes, ECS, GitOps, Terraform, IAM, CloudFormation; title close to 'Site Reliability Engineer'; needs 5+ yrs (candidate 3.4); onsite in India; relevant experience: gitops, incident",
-      "match_gaps": "Missing: EKS, GKE, Ansible, ArgoCD, GitLab CI, Prometheus, ELK, HashiCorp Vault; needs 5+ yrs (candidate 3.4); senior level is above candidate's mid level",
+      "match_explanation": "Skills: AWS, GCP, Kubernetes, ECS, GitOps, Terraform, IAM, CloudFormation; title close to 'Site Reliability Engineer'; needs 5+ yrs (candidate 3.5); onsite in India; relevant experience: gitops, incident",
+      "match_gaps": "Missing: EKS, GKE, Ansible, ArgoCD, GitLab CI, Prometheus, ELK, HashiCorp Vault; needs 5+ yrs (candidate 3.5); senior level is above candidate's mid level",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Senior Site Reliability Engineer - Kubernetes & AWS\nSecure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n\nWhat You’ll Be Doing\n\nDes…",
-      "contact": null,
-      "verification_status": "EXTERNAL_ATS_ONLY"
-    },
-    {
-      "id": "f5870f0f768f33cc",
-      "title": "Sr. Cloud Computing Engineer",
-      "company": "Cloud Counselage Pvt Ltd",
-      "location": "India",
-      "work_mode": "hybrid",
-      "experience_text": "4+ years",
-      "exp_min": 4.0,
-      "exp_max": null,
-      "recruiter_email": null,
-      "application_instructions": null,
-      "original_url": "https://himalayas.app/companies/cloud-counselage-pvt-ltd/jobs/sr-cloud-computing-engineer",
-      "linkedin_url": null,
-      "career_url": null,
-      "posted_at": "2026-12-16T19:32:12+00:00",
-      "discovered_at": "2026-12-21T17:10:06+00:00",
-      "updated_at": "2026-12-21T17:10:06+00:00",
-      "classification": "EXTERNAL_ATS_ONLY",
-      "source": "himalayas",
-      "source_type": "public_board",
-      "evidence_type": "api_description",
-      "engagement": "job",
-      "source_label": "Himalayas",
-      "sources_seen": [
-        "Himalayas"
-      ],
-      "skills": [
-        "AWS",
-        "Azure",
-        "GCP",
-        "Docker",
-        "Serverless",
-        "Infrastructure as Code",
-        "IAM",
-        "Python",
-        "PowerShell",
-        "Bash"
-      ],
-      "match_score": 79,
-      "match_category": "Good Match",
-      "matched_skills": [
-        "AWS",
-        "Azure",
-        "GCP",
-        "Docker",
-        "Infrastructure as Code",
-        "IAM",
-        "Python",
-        "PowerShell",
-        "Bash"
-      ],
-      "missing_skills": [],
-      "match_explanation": "Skills: AWS, Azure, GCP, IAM, Python, PowerShell, Bash; title close to 'Cloud DevOps Engineer'; needs 4+ yrs (candidate 3.4); hybrid in India; relevant experience: serverless",
-      "match_gaps": "needs 4+ yrs (candidate 3.4); senior level is above candidate's mid level",
-      "evidence_excerpt": null,
-      "evidence_url": null,
-      "description_excerpt": "Sr. Cloud Computing Engineer\nTO GET TIMELY UPDATES ON JOB OPENINGS, FEEL FREE TO JOIN OUR COMMUNITY @ (4L+ MEMBERS FROM 35+ COUNTRIES)\n\nJob Overview:\n\nAs a Senior Cloud Computing Engineer, you will lead the design, implementation, and management of complex cloud-based infrastructure and services. Leveraging your deep expertise in cloud computing technologies and architectures, you will collaborate with cross-functional teams to develop scalable and resilient solutions that meet the evolving needs of our clients. This role offers an exciting opportunity to drive innovation, mentor junior engin…",
       "contact": null,
       "verification_status": "EXTERNAL_ATS_ONLY"
     },
@@ -4879,11 +4922,82 @@
       "missing_skills": [
         "Prometheus"
       ],
-      "match_explanation": "Skills: GCP, BigQuery, Grafana, Python, Terraform; title close to 'Site Reliability Engineer'; needs 4+ yrs (candidate 3.4); onsite in India; relevant experience: zero-downtime",
-      "match_gaps": "Missing: Prometheus; needs 4+ yrs (candidate 3.4)",
+      "match_explanation": "Skills: GCP, BigQuery, Grafana, Python, Terraform; title close to 'Site Reliability Engineer'; needs 4+ yrs (candidate 3.5); onsite in India; relevant experience: zero-downtime",
+      "match_gaps": "Missing: Prometheus; needs 4+ yrs (candidate 3.5)",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Database Reliability Engineer\nAbout the Role\n\nWe are seeking an experienced Database Reliability Engineer to own the reliability, performance, and scalability of our end-to-end database infrastructure. You will manage both our low-latency transactional engines and our real-time analytical/lakehouse storage systems. You will bridge systems engineering, database internals, and automation to maintain rock-solid data integrity, low query latency, and high availability across the entire data lifecycle.\n\nWhat you'll do\n\nPerformance & Query Optimization: Diagnose and resolve latency regressions, loc…",
+      "contact": null,
+      "verification_status": "EXTERNAL_ATS_ONLY"
+    },
+    {
+      "id": "3917fcdc70adba15",
+      "title": "Sr. Site Reliability Engineer, Engineering Stack Support ",
+      "company": "Netskope",
+      "location": "Bengaluru, Karnataka, India",
+      "work_mode": "onsite",
+      "experience_text": "5+ years",
+      "exp_min": 5.0,
+      "exp_max": null,
+      "recruiter_email": null,
+      "application_instructions": null,
+      "original_url": "https://www.netskope.com/company/careers/open-positions?gh_jid=8088811",
+      "linkedin_url": null,
+      "career_url": "https://boards.greenhouse.io/netskope",
+      "posted_at": "2026-12-15T20:05:16+00:00",
+      "discovered_at": "2026-12-27T05:40:53+00:00",
+      "updated_at": "2026-12-27T05:40:53+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "source": "career_pages:greenhouse",
+      "source_type": "career_page",
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "source_label": "Career pages",
+      "sources_seen": [
+        "Career pages"
+      ],
+      "skills": [
+        "SRE",
+        "Zero Trust",
+        "Observability",
+        "Linux",
+        "TLS/SSL",
+        "VPN",
+        "Java",
+        "Python",
+        "Ansible",
+        "Kubernetes",
+        "CI/CD",
+        "AWS",
+        "GCP",
+        "Grafana",
+        "Prometheus"
+      ],
+      "match_score": 78,
+      "match_category": "Good Match",
+      "matched_skills": [
+        "AWS",
+        "GCP",
+        "Zero Trust",
+        "Observability",
+        "Linux",
+        "TLS/SSL",
+        "VPN",
+        "Python",
+        "Kubernetes",
+        "CI/CD",
+        "Grafana"
+      ],
+      "missing_skills": [
+        "Java",
+        "Ansible",
+        "Prometheus"
+      ],
+      "match_explanation": "Skills: AWS, GCP, Zero Trust, VPN, Python, Kubernetes, Grafana; title close to 'Site Reliability Engineer'; needs 5+ yrs (candidate 3.5); onsite in India; relevant experience: zero trust",
+      "match_gaps": "Missing: Java, Ansible, Prometheus; needs 5+ yrs (candidate 3.5); senior level is above candidate's mid level",
+      "evidence_excerpt": null,
+      "evidence_url": null,
+      "description_excerpt": "Sr. Site Reliability Engineer, Engineering Stack Support \nJoin the Future of Security at Netskope\n\nNetskope (NASDAQ: NTSK) is a leader in modern security and networking for the cloud and AI era. We secure and accelerate cloud, data, and AI in real time, everywhere. Thousands of customers, including more than 30 of the Fortune 100, trust the Netskope One platform, its Zero Trust Engine, and the powerful NewEdge network to gain full visibility and control without performance trade-offs.\n\nAt Netskope, our technology is driven by our greatest strength: our people. We believe that belonging powers…",
       "contact": null,
       "verification_status": "EXTERNAL_ATS_ONLY"
     },
@@ -4992,8 +5106,8 @@
         "Node.js",
         "Java"
       ],
-      "match_explanation": "Skills: Azure, AWS, DevSecOps, Terraform, Python, Kubernetes; title close to 'Platform Engineer'; needs 5+ yrs (candidate 3.4); remote; relevant experience: microservices, serverless",
-      "match_gaps": "Missing: Node.js, Java; needs 5+ yrs (candidate 3.4); lead level is above candidate's mid level",
+      "match_explanation": "Skills: Azure, AWS, DevSecOps, Terraform, Python, Kubernetes; title close to 'Platform Engineer'; needs 5+ yrs (candidate 3.5); remote; relevant experience: microservices, serverless",
+      "match_gaps": "Missing: Node.js, Java; needs 5+ yrs (candidate 3.5); lead level is above candidate's mid level",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Lead Engineer, Cloud and Platform Engineering\nWork Flexibility: Remote\nPosition summary:\n\nThe Full Stack Engineer designs, develops, and maintains enterprise cloud platform software within Stryker’s Cloud Center of Excellence. The role builds the self-service cloud portal, APIs, integrations, and automation workflows that enable application and product teams to provision and manage cloud environments securely and consistently across Microsoft Azure, Amazon Web Services, and other approved cloud platforms.\n\nWorking with cloud architects, infrastructure engineers, Cybersecurity, and Cloud Opera…",
@@ -5067,82 +5181,11 @@
         "Prometheus",
         "ELK"
       ],
-      "match_explanation": "Skills: Kubernetes, Jenkins, Python, Bash, Terraform, Grafana; title close to 'Site Reliability Engineer'; 3.4 yrs fits 2–3 yrs; remote",
+      "match_explanation": "Skills: Kubernetes, Jenkins, Python, Bash, Terraform, Grafana; title close to 'Site Reliability Engineer'; 3.5 yrs fits 2–3 yrs; remote",
       "match_gaps": "Missing: Ansible, Pulumi, Chef, Puppet, Prometheus, ELK",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Site Reliability Engineer II..\nDoes shaping the next generation managed Kubernetes cloud market excite you?\n\nDo you have a passion for cutting edge technologies and tackling distributed system problems?\n\nJoin our highly skilled Cloud Native SRE Team!\n\nOur team designs, develops, and manages applications and infrastructure that support Akamai's Compute products and services. We specialize in creating solutions that help improve observability and enforce SLAs across all internal teams. We do all of this while maintaining Akamai's mission to make life better for billions of people, billions of t…",
-      "contact": null,
-      "verification_status": "EXTERNAL_ATS_ONLY"
-    },
-    {
-      "id": "3917fcdc70adba15",
-      "title": "Sr. Site Reliability Engineer, Engineering Stack Support ",
-      "company": "Netskope",
-      "location": "Bengaluru, Karnataka, India",
-      "work_mode": "onsite",
-      "experience_text": "5+ years",
-      "exp_min": 5.0,
-      "exp_max": null,
-      "recruiter_email": null,
-      "application_instructions": null,
-      "original_url": "https://www.netskope.com/company/careers/open-positions?gh_jid=8088811",
-      "linkedin_url": null,
-      "career_url": "https://boards.greenhouse.io/netskope",
-      "posted_at": "2026-12-15T20:05:16+00:00",
-      "discovered_at": "2026-12-27T05:40:53+00:00",
-      "updated_at": "2026-12-27T05:40:53+00:00",
-      "classification": "EXTERNAL_ATS_ONLY",
-      "source": "career_pages:greenhouse",
-      "source_type": "career_page",
-      "evidence_type": "api_description",
-      "engagement": "job",
-      "source_label": "Career pages",
-      "sources_seen": [
-        "Career pages"
-      ],
-      "skills": [
-        "SRE",
-        "Zero Trust",
-        "Observability",
-        "Linux",
-        "TLS/SSL",
-        "VPN",
-        "Java",
-        "Python",
-        "Ansible",
-        "Kubernetes",
-        "CI/CD",
-        "AWS",
-        "GCP",
-        "Grafana",
-        "Prometheus"
-      ],
-      "match_score": 77,
-      "match_category": "Good Match",
-      "matched_skills": [
-        "AWS",
-        "GCP",
-        "Zero Trust",
-        "Observability",
-        "Linux",
-        "TLS/SSL",
-        "VPN",
-        "Python",
-        "Kubernetes",
-        "CI/CD",
-        "Grafana"
-      ],
-      "missing_skills": [
-        "Java",
-        "Ansible",
-        "Prometheus"
-      ],
-      "match_explanation": "Skills: AWS, GCP, Zero Trust, VPN, Python, Kubernetes, Grafana; title close to 'Site Reliability Engineer'; needs 5+ yrs (candidate 3.4); onsite in India; relevant experience: zero trust",
-      "match_gaps": "Missing: Java, Ansible, Prometheus; needs 5+ yrs (candidate 3.4); senior level is above candidate's mid level",
-      "evidence_excerpt": null,
-      "evidence_url": null,
-      "description_excerpt": "Sr. Site Reliability Engineer, Engineering Stack Support \nJoin the Future of Security at Netskope\n\nNetskope (NASDAQ: NTSK) is a leader in modern security and networking for the cloud and AI era. We secure and accelerate cloud, data, and AI in real time, everywhere. Thousands of customers, including more than 30 of the Fortune 100, trust the Netskope One platform, its Zero Trust Engine, and the powerful NewEdge network to gain full visibility and control without performance trade-offs.\n\nAt Netskope, our technology is driven by our greatest strength: our people. We believe that belonging powers…",
       "contact": null,
       "verification_status": "EXTERNAL_ATS_ONLY"
     },
@@ -5230,8 +5273,8 @@
         "Prometheus",
         "ELK"
       ],
-      "match_explanation": "Skills: AWS, Kubernetes, Helm, ECS, RDS, IAM, Terraform, APIM; title close to 'Site Reliability Engineer'; needs 5+ yrs (candidate 3.4); onsite in India; relevant experience: incident, microservices, serverless",
-      "match_gaps": "Missing: Istio, EKS, S3, Chef, Ansible, Lambda, Prometheus, ELK; Certs asked: CKA, CKAD, AWS DevOps Professional; needs 5+ yrs (candidate 3.4); staff level is above candidate's mid level",
+      "match_explanation": "Skills: AWS, Kubernetes, Helm, ECS, RDS, IAM, Terraform, APIM; title close to 'Site Reliability Engineer'; needs 5+ yrs (candidate 3.5); onsite in India; relevant experience: incident, microservices, serverless",
+      "match_gaps": "Missing: Istio, EKS, S3, Chef, Ansible, Lambda, Prometheus, ELK; Certs asked: CKA, CKAD, AWS DevOps Professional; needs 5+ yrs (candidate 3.5); staff level is above candidate's mid level",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Staff SRE for K8s Platform Team (AWS, Kubernetes, Platform Creation, Helm, Karpenter, Istio)\nSecure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are to…",
@@ -5365,8 +5408,8 @@
         "Ansible",
         "Chef"
       ],
-      "match_explanation": "Skills: AWS, GCP, Kubernetes, Python, Terraform; title close to 'DevOps Engineer'; needs 4+ yrs (candidate 3.4); remote",
-      "match_gaps": "Missing: Puppet, Ansible, Chef; needs 4+ yrs (candidate 3.4); senior level is above candidate's mid level",
+      "match_explanation": "Skills: AWS, GCP, Kubernetes, Python, Terraform; title close to 'DevOps Engineer'; needs 4+ yrs (candidate 3.5); remote",
+      "match_gaps": "Missing: Puppet, Ansible, Chef; needs 4+ yrs (candidate 3.5); senior level is above candidate's mid level",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Senior DevOps\nWe are looking for a Senior DevOps Engineer who loves automating dev processes and is a problem solver. This will give you an opportunity to set up all CI/CD, DevOps tools and processes from scratch.\n\nWhat will you do?\n\nAutomating and managing AWS/GCP cloud based production system\n\nBuild, release and configuration management\n\nSetup best practises and processes for security of production systems. \n\nTry PoC and quick roll-outs of ideas, in fast paced environments working alongside some of the most talented and smartest people in the industry. \n\nCommunicate effectively, both orally…",
@@ -5430,7 +5473,7 @@
         "ELK",
         "Prometheus"
       ],
-      "match_explanation": "Skills: AWS, Azure, GCP, Databricks, Kubernetes, Grafana, Python; title close to 'Platform Engineer'; 3.4 yrs fits 2+ yrs; onsite in India; relevant experience: ai platform, incident",
+      "match_explanation": "Skills: AWS, Azure, GCP, Databricks, Kubernetes, Grafana, Python; title close to 'Platform Engineer'; 3.5 yrs fits 2+ yrs; onsite in India; relevant experience: ai platform, incident",
       "match_gaps": "Missing: ELK, Prometheus; lead level is above candidate's mid level",
       "evidence_excerpt": null,
       "evidence_url": null,
@@ -5483,7 +5526,7 @@
         "Cloud Networking",
         "Java"
       ],
-      "match_score": 72,
+      "match_score": 73,
       "match_category": "Good Match",
       "matched_skills": [
         "AWS",
@@ -5505,8 +5548,8 @@
         "ArgoCD",
         "Java"
       ],
-      "match_explanation": "Skills: AWS, Azure, GCP, Kubernetes, AKS, Terraform, Python, Cloud Networking; title close to 'Site Reliability Engineer'; needs 6+ yrs (candidate 3.4); hybrid in India; relevant experience: data platform, incident",
-      "match_gaps": "Missing: EKS, GKE, Ansible, Pulumi, ArgoCD, Java; needs 6+ yrs (candidate 3.4); senior level is above candidate's mid level",
+      "match_explanation": "Skills: AWS, Azure, GCP, Kubernetes, AKS, Terraform, Python, Cloud Networking; title close to 'Site Reliability Engineer'; needs 6+ yrs (candidate 3.5); hybrid in India; relevant experience: data platform, incident",
+      "match_gaps": "Missing: EKS, GKE, Ansible, Pulumi, ArgoCD, Java; needs 6+ yrs (candidate 3.5); senior level is above candidate's mid level",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Senior Staff Site Reliability Engineer\nFrom Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly data-driven.\n\nAbout Us\n\nFivetran and dbt Labs are bringing together two industry-leading companies with a shared mission: helping organizations unlock the full value of their data.\n\nTogether, we’r…",
@@ -5609,8 +5652,8 @@
         "Azure"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: AWS, Azure; title close to 'DevOps Engineer'; needs 4+ yrs (candidate 3.4); remote",
-      "match_gaps": "needs 4+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: AWS, Azure; title close to 'DevOps Engineer'; needs 4+ yrs (candidate 3.5); remote",
+      "match_gaps": "needs 4+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Part-Time DevOps Engineer AWS Azure Crystal Tech Lab\nWe are looking for an experienced Part-Time DevOps Engineer. Open to Freelance & Remote Opportunities … feel free to connect with me or DM me. I'm available ...",
@@ -5672,6 +5715,59 @@
         "post_url": "https://www.linkedin.com/posts/hafiz-portal_part-time-devops-engineer-jobs-2026-at-crystal-activity-7538962779668602881-YXX-"
       },
       "verification_status": "EMAIL_CONTACT_FOUND_NOT_APPLICATION_CONFIRMED",
+      "freelance_flags": []
+    },
+    {
+      "id": "6352008e725d13eb",
+      "title": "Dallas OpenShift Platform Engineer",
+      "company": "hrpundits.com (from email domain)",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": "5+ years",
+      "exp_min": 5.0,
+      "exp_max": null,
+      "recruiter_email": "gmohammed@hrpundits.com",
+      "application_instructions": "please send your updated resume to Gmohammed@hrpundits.com.",
+      "original_url": "https://www.linkedin.com/posts/griffin-m-a06779219_c2c-w2-h1bvisa-activity-7541192359707967488-CPzy",
+      "linkedin_url": "https://www.linkedin.com/posts/griffin-m-a06779219_c2c-w2-h1bvisa-activity-7541192359707967488-CPzy",
+      "career_url": null,
+      "posted_at": "2026-12-22T17:26:07+00:00",
+      "discovered_at": "2027-01-01T02:11:20+00:00",
+      "updated_at": "2027-01-01T02:11:20+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "freelance",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "OpenShift",
+        "Linux"
+      ],
+      "match_score": 60,
+      "match_category": "Moderate Match",
+      "matched_skills": [
+        "Linux"
+      ],
+      "missing_skills": [
+        "OpenShift"
+      ],
+      "match_explanation": "Skills: Linux; title close to 'Platform Engineer'; needs 5+ yrs (candidate 3.5); location not stated",
+      "match_gaps": "Missing: OpenShift; needs 5+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": "please send your updated resume to Gmohammed@hrpundits.com.",
+      "evidence_url": "https://www.linkedin.com/posts/griffin-m-a06779219_c2c-w2-h1bvisa-activity-7541192359707967488-CPzy",
+      "description_excerpt": "Dallas OpenShift Platform Engineer Contract Position\nplease send your updated resume to Gmohammed@hrpundits.com. Qualification 5+ years of RHEL installation, configuration, and maintenance … | $85–$90/hr",
+      "contact": {
+        "method": "email",
+        "email": "gmohammed@hrpundits.com",
+        "whatsapp": [],
+        "dm": false,
+        "post_url": "https://www.linkedin.com/posts/griffin-m-a06779219_c2c-w2-h1bvisa-activity-7541192359707967488-CPzy"
+      },
+      "verification_status": "Email application confirmed",
       "freelance_flags": []
     },
     {
@@ -5940,7 +6036,7 @@
         "AWS"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: AWS; title close to 'DevOps Engineer'; 3.4 yrs fits 3+ yrs; remote",
+      "match_explanation": "Skills: AWS; title close to 'DevOps Engineer'; 3.5 yrs fits 3+ yrs; remote",
       "match_gaps": "senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": null,
       "evidence_url": null,
@@ -6274,8 +6370,8 @@
         "AWS"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 5+ yrs (candidate 3.4); remote",
-      "match_gaps": "needs 5+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 5+ yrs (candidate 3.5); remote",
+      "match_gaps": "needs 5+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "NinjaTech Hiring AWS DevOps Engineer Freelancer ...\nHIRING | AWS DEVOPS ENGINEER Ready to build, automate and manage cloud infrastructure? We're looking for an AWS DevOps Engineer to join our team! Experience: ...",
@@ -6446,8 +6542,8 @@
         "Azure DevOps"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'DevOps Engineer'; needs 5+ yrs (candidate 3.4); location not stated",
-      "match_gaps": "needs 5+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'DevOps Engineer'; needs 5+ yrs (candidate 3.5); location not stated",
+      "match_gaps": "needs 5+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Freelance Microsoft SME for .NET, Azure DevOps & GitHub\nFreelance Microsoft SME– Software Engineering, DevOps. Experience: 5–10 years We're looking for freelance Microsoft SMEs with expertise",
@@ -6554,7 +6650,7 @@
         "Azure"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Azure; title close to 'Cloud Engineer'; 3.4 yrs fits 3+ yrs; location not stated",
+      "match_explanation": "Skills: Azure; title close to 'Cloud Engineer'; 3.5 yrs fits 3+ yrs; location not stated",
       "match_gaps": "full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": null,
       "evidence_url": null,
@@ -6610,8 +6706,8 @@
         "Azure DevOps"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: AWS, Azure, Azure DevOps; title close to 'DevOps Engineer'; needs 6+ yrs (candidate 3.4); in India",
-      "match_gaps": "needs 6+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: AWS, Azure, Azure DevOps; title close to 'DevOps Engineer'; needs 6+ yrs (candidate 3.5); in India",
+      "match_gaps": "needs 6+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "AWS/Azure DevOps Engineer Wanted in Bangalore\nWe're Hiring : AWS/Azure Devops Engineer ! Experience Required: 6-10 Years. Interested freelance professionals can share their updated CV via DM.",
@@ -6797,6 +6893,60 @@
       ]
     },
     {
+      "id": "72e728a11e56ed37",
+      "title": "S Post Freelance Azure DevOps Engineer",
+      "company": "6+ Years Experience. Interested freelancers, please DM your updated CV, availability and hourly rate.",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": "6+ Years",
+      "exp_min": 6.0,
+      "exp_max": null,
+      "recruiter_email": null,
+      "application_instructions": null,
+      "original_url": "https://www.linkedin.com/posts/saddam-ansari-zts_hiring-freelance-devops-activity-7543264627388993536-H8CS",
+      "linkedin_url": "https://www.linkedin.com/posts/saddam-ansari-zts_hiring-freelance-devops-activity-7543264627388993536-H8CS",
+      "career_url": null,
+      "posted_at": "2026-12-28T10:40:34+00:00",
+      "discovered_at": "2026-12-28T14:10:26+00:00",
+      "updated_at": "2026-12-28T14:10:26+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "source": "linkedin_freelance",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "freelance",
+      "source_label": "LinkedIn freelance posts",
+      "sources_seen": [
+        "LinkedIn freelance posts"
+      ],
+      "skills": [
+        "Azure",
+        "Azure DevOps"
+      ],
+      "match_score": 69,
+      "match_category": "Moderate Match",
+      "matched_skills": [
+        "Azure",
+        "Azure DevOps"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'DevOps Engineer'; needs 6+ yrs (candidate 3.5); location not stated",
+      "match_gaps": "needs 6+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": null,
+      "evidence_url": null,
+      "description_excerpt": "Saddam Ansari's Post\nFreelance Azure DevOps Engineer | 6+ Years Experience. Interested freelancers, please DM your updated CV, availability and hourly rate.",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false,
+        "post_url": "https://www.linkedin.com/posts/saddam-ansari-zts_hiring-freelance-devops-activity-7543264627388993536-H8CS"
+      },
+      "verification_status": "NO_EMAIL_FOUND",
+      "freelance_flags": [
+        "No contact shown in the indexed post text: open the post to see how to reach the poster"
+      ]
+    },
+    {
       "id": "a5e878fb3c2f8dd7",
       "title": "DevOps Engineer",
       "company": "Unknown company",
@@ -6851,60 +7001,6 @@
         "whatsapp": [],
         "dm": false,
         "post_url": "https://www.linkedin.com/posts/professional-community-of-freelance-translators-and-interpreters_azure-devops-engineer-caught-in-a-linkedin-activity-7537728216309039104-k0aa"
-      },
-      "verification_status": "NO_EMAIL_FOUND",
-      "freelance_flags": [
-        "No contact shown in the indexed post text: open the post to see how to reach the poster"
-      ]
-    },
-    {
-      "id": "72e728a11e56ed37",
-      "title": "S Post Freelance Azure DevOps Engineer",
-      "company": "6+ Years Experience. Interested freelancers, please DM your updated CV, availability and hourly rate.",
-      "location": "Not specified",
-      "work_mode": "unknown",
-      "experience_text": "6+ Years",
-      "exp_min": 6.0,
-      "exp_max": null,
-      "recruiter_email": null,
-      "application_instructions": null,
-      "original_url": "https://www.linkedin.com/posts/saddam-ansari-zts_hiring-freelance-devops-activity-7543264627388993536-H8CS",
-      "linkedin_url": "https://www.linkedin.com/posts/saddam-ansari-zts_hiring-freelance-devops-activity-7543264627388993536-H8CS",
-      "career_url": null,
-      "posted_at": "2026-12-28T10:40:34+00:00",
-      "discovered_at": "2026-12-28T14:10:26+00:00",
-      "updated_at": "2026-12-28T14:10:26+00:00",
-      "classification": "NO_EMAIL_FOUND",
-      "source": "linkedin_freelance",
-      "source_type": "linkedin_post",
-      "evidence_type": "search_snippet",
-      "engagement": "freelance",
-      "source_label": "LinkedIn freelance posts",
-      "sources_seen": [
-        "LinkedIn freelance posts"
-      ],
-      "skills": [
-        "Azure",
-        "Azure DevOps"
-      ],
-      "match_score": 68,
-      "match_category": "Moderate Match",
-      "matched_skills": [
-        "Azure",
-        "Azure DevOps"
-      ],
-      "missing_skills": [],
-      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'DevOps Engineer'; needs 6+ yrs (candidate 3.4); location not stated",
-      "match_gaps": "needs 6+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
-      "evidence_excerpt": null,
-      "evidence_url": null,
-      "description_excerpt": "Saddam Ansari's Post\nFreelance Azure DevOps Engineer | 6+ Years Experience. Interested freelancers, please DM your updated CV, availability and hourly rate.",
-      "contact": {
-        "method": null,
-        "email": null,
-        "whatsapp": [],
-        "dm": false,
-        "post_url": "https://www.linkedin.com/posts/saddam-ansari-zts_hiring-freelance-devops-activity-7543264627388993536-H8CS"
       },
       "verification_status": "NO_EMAIL_FOUND",
       "freelance_flags": [
@@ -7215,8 +7311,8 @@
         "GCP"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Azure, GCP; title close to 'Azure Cloud Architect'; needs 5+ yrs (candidate 3.4); remote",
-      "match_gaps": "needs 5+ yrs (candidate 3.4); architect level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: Azure, GCP; title close to 'Azure Cloud Architect'; needs 5+ yrs (candidate 3.5); remote",
+      "match_gaps": "needs 5+ yrs (candidate 3.5); architect level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Remote Tech Jobs: AI Architect, Azure Architect, GCP ...\nRemote Tech Jobs: AI Architect, Azure Architect, GCP Cloud Engineer, Data Engineer · More Relevant Posts · Explore content categories.",
@@ -7432,8 +7528,8 @@
       "match_category": "Moderate Match",
       "matched_skills": [],
       "missing_skills": [],
-      "match_explanation": "title close to 'DevOps Engineer'; needs 6+ yrs (candidate 3.4); remote",
-      "match_gaps": "needs 6+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "title close to 'DevOps Engineer'; needs 6+ yrs (candidate 3.5); remote",
+      "match_gaps": "needs 6+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Swetha Duggisetty's Post\nWe are looking for an experienced Integration Developer / DevOps Engineer for a freelance remote support opportunity. Experience Required: 6+ Years",
@@ -7484,8 +7580,8 @@
         "AWS"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: AWS; title close to 'DevOps Engineer'; needs 6+ yrs (candidate 3.4); location not stated",
-      "match_gaps": "needs 6+ yrs (candidate 3.4); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: AWS; title close to 'DevOps Engineer'; needs 6+ yrs (candidate 3.5); location not stated",
+      "match_gaps": "needs 6+ yrs (candidate 3.5); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "not listed Senior DevOps role on a 1-year extendable…\nCaught in a LinkedIn hiring post. DevOps role on a 1-year extendable freelance project. Needs hands-on AWS … 6–10 years' experience required.",
@@ -7532,8 +7628,8 @@
       "match_category": "Moderate Match",
       "matched_skills": [],
       "missing_skills": [],
-      "match_explanation": "title close to 'DevOps Engineer'; needs 6+ yrs (candidate 3.4); remote",
-      "match_gaps": "needs 6+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "title close to 'DevOps Engineer'; needs 6+ yrs (candidate 3.5); remote",
+      "match_gaps": "needs 6+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Freelance DevOps Engineer & Full Stack Developer ...\nlooking for 3 freelance profiles for a one-year assignment DevOps Engineer (1): Bac+5, 6 years of experience, 8 projects Full Stack Developer (2): ...",
@@ -7652,8 +7748,8 @@
       "missing_skills": [
         "Java"
       ],
-      "match_explanation": "Skills: AWS, GCP; title close to 'Cloud Engineer'; needs 10+ yrs (candidate 3.4); remote",
-      "match_gaps": "Missing: Java; needs 10+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: AWS, GCP; title close to 'Cloud Engineer'; needs 10+ yrs (candidate 3.5); remote",
+      "match_gaps": "Missing: Java; needs 10+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Cloud Transformation Engineer ⚡ Caught in a ...\n100% Remote Cloud Transformation Engineer for enterprise application modernization and migration to AWS and GCP. Requires 10+ years with strong Java and Spring ...",
@@ -7863,8 +7959,8 @@
         "Kubernetes"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: AWS, Azure, Kubernetes; title close to 'DevOps Engineer'; needs 7+ yrs (candidate 3.4); remote",
-      "match_gaps": "needs 7+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: AWS, Azure, Kubernetes; title close to 'DevOps Engineer'; needs 7+ yrs (candidate 3.5); remote",
+      "match_gaps": "needs 7+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Freelance DevOps Engineer Hourly Work on Paper\nA company posted a senior DevOps freelance role. It is remote, asks for 7 plus years, and pays by the hour. The skills are CI/CD, AWS, Azure, Kubernetes and ...",
@@ -7938,28 +8034,29 @@
     {
       "id": "3c7b5ab0fdb41c44",
       "title": "Kubernetes AKS Freelance DevOps Engineer",
-      "company": "Unknown company",
+      "company": "nxitservices.com (from email domain)",
       "location": "Not specified",
       "work_mode": "unknown",
       "experience_text": "7+ years",
       "exp_min": 7.0,
       "exp_max": null,
-      "recruiter_email": null,
-      "application_instructions": null,
+      "recruiter_email": "ta@nxitservices.com",
+      "application_instructions": "Interested candidates can share their CV at: ta@nxitservices.com Know someone ...",
       "original_url": "https://www.linkedin.com/posts/ashwini-havalammanavar-59405b15a_kubernetes-aks-azure-activity-7539589920949166080-jHrz",
       "linkedin_url": "https://www.linkedin.com/posts/ashwini-havalammanavar-59405b15a_kubernetes-aks-azure-activity-7539589920949166080-jHrz",
       "career_url": null,
       "posted_at": "2026-12-18T07:18:35+00:00",
       "discovered_at": "2026-12-29T18:03:26+00:00",
-      "updated_at": "2026-12-29T18:03:26+00:00",
-      "classification": "NO_EMAIL_FOUND",
+      "updated_at": "2027-01-01T02:11:20+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
       "source": "linkedin_freelance",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
       "engagement": "freelance",
       "source_label": "LinkedIn freelance posts",
       "sources_seen": [
-        "LinkedIn freelance posts"
+        "LinkedIn freelance posts",
+        "LinkedIn posts"
       ],
       "skills": [
         "Kubernetes",
@@ -7976,21 +8073,20 @@
         "Terraform"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: GCP, Kubernetes, AKS, Terraform; title close to 'DevOps Engineer'; needs 7+ yrs (candidate 3.4); location not stated",
-      "match_gaps": "needs 7+ yrs (candidate 3.4)",
-      "evidence_excerpt": null,
-      "evidence_url": null,
+      "match_explanation": "Skills: GCP, Kubernetes, AKS, Terraform; title close to 'DevOps Engineer'; needs 7+ yrs (candidate 3.5); location not stated",
+      "match_gaps": "needs 7+ yrs (candidate 3.5)",
+      "evidence_excerpt": "Interested candidates can share their CV at: ta@nxitservices.com Know someone ...",
+      "evidence_url": "https://www.linkedin.com/posts/ashwini-havalammanavar-59405b15a_kubernetes-aks-azure-activity-7539589920949166080-jHrz",
       "description_excerpt": "L3 Support Engineer - Kubernetes AKS\nFreelance DevOps Engineer with 7+ years of experience. Required Skills: - Google Cloud Platform (GCP) - Terraform - Kubernetes",
       "contact": {
-        "method": null,
-        "email": null,
+        "method": "email",
+        "email": "ta@nxitservices.com",
         "whatsapp": [],
         "dm": false,
         "post_url": "https://www.linkedin.com/posts/ashwini-havalammanavar-59405b15a_kubernetes-aks-azure-activity-7539589920949166080-jHrz"
       },
-      "verification_status": "NO_EMAIL_FOUND",
+      "verification_status": "Email application confirmed",
       "freelance_flags": [
-        "No contact shown in the indexed post text: open the post to see how to reach the poster",
         "Low CV match (match score 59 < 60)"
       ]
     },
@@ -8031,8 +8127,8 @@
         "Azure DevOps"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; needs 8+ yrs (candidate 3.4); location not stated",
-      "match_gaps": "needs 8+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; needs 8+ yrs (candidate 3.5); location not stated",
+      "match_gaps": "needs 8+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Azure DevOps Engineer - Middle Town NJ Contract\nAzure DevOps Engineer Middle Town. Interview mandatory) 12+ months contract. Duration: 6+ Months. Rate: $60–$65/hr … 8–10 Years Experience. Second-round onsite ...",
@@ -8149,8 +8245,8 @@
         "OWASP"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: DevSecOps, OWASP; title close to 'DevSecOps Engineer'; needs 5+ yrs (candidate 3.4); remote but restricted (REMOTE (Canada)",
-      "match_gaps": "needs 5+ yrs (candidate 3.4)",
+      "match_explanation": "Skills: DevSecOps, OWASP; title close to 'DevSecOps Engineer'; needs 5+ yrs (candidate 3.5); remote but restricted (REMOTE (Canada)",
+      "match_gaps": "needs 5+ yrs (candidate 3.5)",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Eureka DevSecOps | Founding Head of Growth Marketing | Vancouver, BC or REMOTE (Canada) | Contract → paid role as we fund | https://www.eurekadevsecops.com/about/founding-head-of-growt...\nEureka is the AI AppSec engineer for dev teams. Finds the handful of vulnerabilities an attacker could actually chain together, writes the fix, opens the pull request. Built on OWASP ASVS and OWASP SPVS by a team that helped write parts of both.\nFounding role, foundation is built (positioning, website, growth plan, campaign playbooks, AI voice tools). You take it to market. Founders include a security vetera…",
@@ -8348,8 +8444,8 @@
         "AWS"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 10+ yrs (candidate 3.4); US-market post (C2C)",
-      "match_gaps": "needs 10+ yrs (candidate 3.4); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 10+ yrs (candidate 3.5); US-market post (C2C)",
+      "match_gaps": "needs 10+ yrs (candidate 3.5); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Senior AWS DevOps Engineer Cleveland OH Remote ...\nWE ARE HIRING – SENIOR AWS DEVOPS ENGINEER. Need 10+ years Profiles only. Max rate - $53/hr on C2C … please reach me on 408-335-6231",
@@ -8610,8 +8706,8 @@
         "AWS"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: AWS; needs 5+ yrs (candidate 3.4); remote",
-      "match_gaps": "needs 5+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: AWS; needs 5+ yrs (candidate 3.5); remote",
+      "match_gaps": "needs 5+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "US Freelance IT Project Managers Wanted AWS Agile ...\nWe're hiring Freelance IT Project Managers! Remote, flexible, and focused on AWS, cloud migration, and GenAI projects. You'll need 5+ years of IT PM experience ...",
@@ -8767,8 +8863,8 @@
       "match_category": "Reject",
       "matched_skills": [],
       "missing_skills": [],
-      "match_explanation": "title close to 'Cloud Engineer'; needs 8+ yrs (candidate 3.4); location not stated",
-      "match_gaps": "needs 8+ yrs (candidate 3.4); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "title close to 'Cloud Engineer'; needs 8+ yrs (candidate 3.5); location not stated",
+      "match_gaps": "needs 8+ yrs (candidate 3.5); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Senior Cloud Engineer Jobs in Alpharetta GA and NYC\nWe are looking for an experienced Senior Cloud Engineer to join our Cloud Infrastructure team. Share your updated resume and expected hourly rate. Technical ...",
@@ -8816,7 +8912,7 @@
       "match_category": "Reject",
       "matched_skills": [],
       "missing_skills": [],
-      "match_explanation": "3.4 yrs fits 3–5 yrs; location not stated",
+      "match_explanation": "3.5 yrs fits 3–5 yrs; location not stated",
       "match_gaps": "full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": null,
       "evidence_url": null,
@@ -8861,12 +8957,12 @@
         "LinkedIn freelance posts"
       ],
       "skills": [],
-      "match_score": 51,
+      "match_score": 52,
       "match_category": "Reject",
       "matched_skills": [],
       "missing_skills": [],
-      "match_explanation": "needs 5+ yrs (candidate 3.4); location not stated",
-      "match_gaps": "needs 5+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "needs 5+ yrs (candidate 3.5); location not stated",
+      "match_gaps": "needs 5+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Hiring Freelance Data Engineers & DevOps Engineers\nWe're looking for experienced freelancers for upcoming projects: Senior DevOps Engineer – 5 to 10 years of experience … send a DM with your profile and ...",
@@ -8879,7 +8975,7 @@
       },
       "verification_status": "NO_EMAIL_FOUND",
       "freelance_flags": [
-        "Low CV match (match score 51 < 60)"
+        "Low CV match (match score 52 < 60)"
       ]
     },
     {
@@ -8961,8 +9057,8 @@
       "match_category": "Reject",
       "matched_skills": [],
       "missing_skills": [],
-      "match_explanation": "title close to 'DevOps Engineer'; needs 10+ yrs (candidate 3.4); US-market post (United States)",
-      "match_gaps": "needs 10+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "title close to 'DevOps Engineer'; needs 10+ yrs (candidate 3.5); US-market post (United States)",
+      "match_gaps": "needs 10+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Freelanly's Post\nDevOps Engineer ⚡ Caught in a LinkedIn hiring post — before it hits the job boards. United States (Remote) USD 132600-179400/year Client needs a ...",
@@ -9412,8 +9508,8 @@
       "missing_skills": [
         "Java"
       ],
-      "match_explanation": "Skills: AWS, CloudFormation, VPN, DNS, Python; title close to 'DevOps Engineer'; needs 6+ yrs (candidate 3.4); remote but restricted (REMOTE (US)",
-      "match_gaps": "Missing: Java; needs 6+ yrs (candidate 3.4)",
+      "match_explanation": "Skills: AWS, CloudFormation, VPN, DNS, Python; title close to 'DevOps Engineer'; needs 6+ yrs (candidate 3.5); remote but restricted (REMOTE (US)",
+      "match_gaps": "Missing: Java; needs 6+ yrs (candidate 3.5)",
       "evidence_excerpt": "To apply, email your resume to tim [at] braidfi.com with \"HN – DevOps Engineer\" in the subject.",
       "evidence_url": "https://news.ycombinator.com/item?id=50766939",
       "description_excerpt": "Braid Technologies | DevOps Engineer | REMOTE (US only) | Full-time | $110k–$135k + equity | https://www.braidfi.com\nBraid makes banks \"developer friendly.\" Partner banks and fintechs use our platform to move money over ACH, wire, FedNow and card networks, so uptime, security and auditability matter every day.\nWe're hiring a DevOps Engineer to own our AWS infrastructure as code (CloudFormation). You'd also own networking (VPCs, VPN, Route 53, TLS, WAF/CloudFront, the FortiGate edge), CI/CD for our Java/Spring Boot and Python services, and the infrastructure controls behind our SOC 1 and SOC 2…",
@@ -9456,14 +9552,14 @@
         "IAM"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: IAM; title close to 'DevOps Engineer'; needs 12+ yrs (candidate 3.4); in India",
-      "match_gaps": "needs 12+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: IAM; title close to 'DevOps Engineer'; needs 12+ yrs (candidate 3.5); in India",
+      "match_gaps": "needs 12+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Alternatively, send your CV to jobs@revahr.com",
       "evidence_url": "https://www.linkedin.com/posts/reva-hr-solutions_hiring-itjobs-cloudjobs-activity-7533444826936086529-cook",
       "description_excerpt": "IT Infrastructure and Cloud Jobs in Pan India | Reva HR ...\nWe are hiring experienced IT professionals for multiple technology opportunities across Cloud, DevOps, Cybersecurity, Infrastructure Operations, EUC & IAM/PAM. ...",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 12+ yrs, candidate has 3.4"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 12+ yrs, candidate has 3.5"
     },
     {
       "id": "777a155c85c22c35",
@@ -9548,14 +9644,14 @@
         "Azure DevOps"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; needs 8+ yrs (candidate 3.4); location not stated",
-      "match_gaps": "needs 8+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; needs 8+ yrs (candidate 3.5); location not stated",
+      "match_gaps": "needs 8+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Share resumes: shiv.sharma@deskpei.com.",
       "evidence_url": "https://www.linkedin.com/posts/abhishek-gupta-5b9417179_mandatoryskills-repository-devops-activity-7533255268357529600-ehpo",
       "description_excerpt": "Azure DevOps Engineer Wanted in Alpharetta GA ...\nShare resumes: shiv.sharma@deskpei.com. Interested candidates, please share your updated resume along with contact details. #Hiring #AzureDevOps",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 8+ yrs, candidate has 3.4"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 8+ yrs, candidate has 3.5"
     },
     {
       "id": "6c7eac364abe82ff",
@@ -9594,14 +9690,14 @@
         "Azure DevOps"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; needs 12+ yrs (candidate 3.4); remote",
-      "match_gaps": "needs 12+ yrs (candidate 3.4); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; needs 12+ yrs (candidate 3.5); remote",
+      "match_gaps": "needs 12+ yrs (candidate 3.5); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Please share your updated resume at: kevin.nandha@deltassi.com Please feel free to share this opportunity with your ...",
       "evidence_url": "https://www.linkedin.com/posts/kevinnandha_hiring-azuredevops-seniorazuredevopsengineer-activity-7533645345793318912-d3_O",
       "description_excerpt": "Senior Azure DevOps Engineer - Buffalo NY\nHiring: Senior Azure DevOps Engineer. Please share your updated resume at: kevin.nandha@deltassi.com Please feel free to share this opportunity with your ...",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 12+ yrs, candidate has 3.4"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 12+ yrs, candidate has 3.5"
     },
     {
       "id": "53f6835ca68d2de6",
@@ -9640,14 +9736,14 @@
         "Terraform"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: GCP, Terraform; title close to 'DevOps Engineer'; needs 8+ yrs (candidate 3.4); location not stated",
-      "match_gaps": "needs 8+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: GCP, Terraform; title close to 'DevOps Engineer'; needs 8+ yrs (candidate 3.5); location not stated",
+      "match_gaps": "needs 8+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Share your resume at: ritu@yptllc.com HIRING",
       "evidence_url": "https://www.linkedin.com/posts/ritu-nagi-95ba78141_hiring-terraform-gcp-activity-7533528693600829441-gPaP",
       "description_excerpt": "Terraform GCP DevOps Engineer Job in New Jersey\nShare your resume at: ritu@yptllc.com HIRING | TERRAFORM GCP DEVOPS ENGINEER Location: New Jersey (Onsite) Experience: 8+ Years Mandatory Skills: Strong ...",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 8+ yrs, candidate has 3.4"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 8+ yrs, candidate has 3.5"
     },
     {
       "id": "217ddf450dec8e73",
@@ -9686,14 +9782,14 @@
         "Azure"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: AWS, Azure; title close to 'DevOps Engineer'; needs 12+ yrs (candidate 3.4); onsite in India",
-      "match_gaps": "needs 12+ yrs (candidate 3.4); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: AWS, Azure; title close to 'DevOps Engineer'; needs 12+ yrs (candidate 3.5); onsite in India",
+      "match_gaps": "needs 12+ yrs (candidate 3.5); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Interested candidates can share their CV at: Interested candidates can share their updated CV at: saraswathy.p@voltoconsulting.com.",
       "evidence_url": "https://www.linkedin.com/posts/lakshmi-padmanabhan-a22216180_hiring-senior-devops-engineer-on-premises-activity-7531758249352511488-adUK",
       "description_excerpt": "Senior DevOps Engineer & Full Stack Developer Jobs in ...\nWe are looking for experienced Sr. AWS DevOps Engineers to join our team! Skills Required: Strong hands-on experience with AWS and Azure.",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 12+ yrs, candidate has 3.4"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 12+ yrs, candidate has 3.5"
     },
     {
       "id": "41c319e765f42985",
@@ -9730,14 +9826,14 @@
         "AWS"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 10+ yrs (candidate 3.4); remote",
-      "match_gaps": "needs 10+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 10+ yrs (candidate 3.5); remote",
+      "match_gaps": "needs 10+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Interested candidates can share their updated CV at: priya.gupta@webmobril.com Please mention your Total",
       "evidence_url": "https://www.linkedin.com/posts/hudaq05_hiring-awsdevops-devopsengineer-activity-7538557345065439232-9byV",
       "description_excerpt": "AWS DevOps Engineer Job Opening Remote\nWE ARE HIRING | AWS DevOps Engineer Exciting opportunity with a reputed MNC client! Experience: 10+ Years Location: Remote (Work From Home) Job ...",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 10+ yrs, candidate has 3.4"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 10+ yrs, candidate has 3.5"
     },
     {
       "id": "ba6a9580bbe2ab41",
@@ -9774,14 +9870,14 @@
         "AWS"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 8+ yrs (candidate 3.4); remote",
-      "match_gaps": "needs 8+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 8+ yrs (candidate 3.5); remote",
+      "match_gaps": "needs 8+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Share your CV: anushi.mishra@aceiserv.com.",
       "evidence_url": "https://www.linkedin.com/posts/anushi-mishra-4a3427174_hiring-aws-devops-activity-7531332001535234050-Jfbq",
       "description_excerpt": "AWS DevOps Engineer with SecOps Experience Wanted\nInterested and CV Shared. Share your CV: anushi.mishra@aceiserv.com. Remote Employment: Contract Experience: 8–10 Years",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 8+ yrs, candidate has 3.4"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 8+ yrs, candidate has 3.5"
     },
     {
       "id": "f368daf20fe0031a",
@@ -9820,14 +9916,14 @@
         "Azure DevOps"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; needs 15+ yrs (candidate 3.4); remote",
-      "match_gaps": "needs 15+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; needs 15+ yrs (candidate 3.5); remote",
+      "match_gaps": "needs 15+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Interested candidates, please share your updated resume at: npadala@aquainsys.com … 15+ years of experience ...",
       "evidence_url": "https://www.linkedin.com/posts/kartik-sana-5b07a5255_seniorazuredevopswithgithubdevopsengineerexp-activity-7534617114452590592-wnEA",
       "description_excerpt": "Senior Azure DevOps Engineer Job Dallas Phoenix\nHiring: Azure DevOps Engineer 📍 Location: Remote 💼. Interested candidates, please share your updated resume at: npadala@aquainsys.com … 15+ years of experience ...",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 15+ yrs, candidate has 3.4"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 15+ yrs, candidate has 3.5"
     },
     {
       "id": "bdaeafa00b77763b",
@@ -9946,58 +10042,14 @@
         "Azure DevOps"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; needs 10+ yrs (candidate 3.4); remote",
-      "match_gaps": "needs 10+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; needs 10+ yrs (candidate 3.5); remote",
+      "match_gaps": "needs 10+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Please share resume at jeet@iconma.com Must have : Recent Azure Devops experience.",
       "evidence_url": "https://www.linkedin.com/posts/jeet-pandey-674434149_azuredevopsengineer-activity-7537275323558604800-dsGt",
       "description_excerpt": "Azure DevOps Engineer Wanted - Dallas, Atlanta, New ...\nPlease share resume at jeet@iconma.com Must have : Recent Azure Devops experience. Remote Duration: 6 months with possible extension. s.maurya@iconma.com. ...",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 10+ yrs, candidate has 3.4"
-    },
-    {
-      "id": "cee6a00703de8363",
-      "title": "DevOps Platform Engineer",
-      "company": "intverse.io (from email domain)",
-      "location": "India",
-      "work_mode": "unknown",
-      "experience_text": "6+ Years",
-      "exp_min": 6.0,
-      "exp_max": 6.0,
-      "recruiter_email": "hireme@intverse.io",
-      "application_instructions": "Interested candidates who can join immediately, please share your updated resume at hireme@intverse.io.",
-      "original_url": "https://www.linkedin.com/posts/intverse_hiring-immediatehiring-devops-activity-7538053714281107456-o4OF",
-      "linkedin_url": "https://www.linkedin.com/posts/intverse_hiring-immediatehiring-devops-activity-7538053714281107456-o4OF",
-      "career_url": null,
-      "posted_at": "2026-12-14T01:34:15+00:00",
-      "discovered_at": "2026-12-21T18:28:46+00:00",
-      "updated_at": "2026-12-29T11:52:32+00:00",
-      "classification": "EMAIL_APPLICATION_CONFIRMED",
-      "source": "linkedin_posts",
-      "source_type": "linkedin_post",
-      "evidence_type": "search_snippet",
-      "engagement": "job",
-      "source_label": "LinkedIn posts",
-      "sources_seen": [
-        "LinkedIn posts"
-      ],
-      "skills": [
-        "SRE"
-      ],
-      "match_score": 59,
-      "match_category": "Reject",
-      "matched_skills": [],
-      "missing_skills": [
-        "SRE"
-      ],
-      "match_explanation": "title close to 'Platform Engineer'; needs 6+ yrs (candidate 3.4); in India",
-      "match_gaps": "Missing: SRE; needs 6+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
-      "evidence_excerpt": "Interested candidates who can join immediately, please share your updated resume at hireme@intverse.io.",
-      "evidence_url": "https://www.linkedin.com/posts/intverse_hiring-immediatehiring-devops-activity-7538053714281107456-o4OF",
-      "description_excerpt": "DevOps Platform Engineer - Immediate Joiner - IntVerse.io\nRole: DevOps Platform Engineer Experience: 6+ Years Location: India … 5+ years of experience in DevOps, SRE, or production support. Send your resume to hello@ ...",
-      "contact": null,
-      "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 10+ yrs, candidate has 3.5"
     },
     {
       "id": "e0dd7b5790130cd7",
@@ -10036,14 +10088,14 @@
         "DevSecOps"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Azure, DevSecOps; title close to 'DevSecOps Engineer'; needs 10+ yrs (candidate 3.4); remote",
-      "match_gaps": "needs 10+ yrs (candidate 3.4); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: Azure, DevSecOps; title close to 'DevSecOps Engineer'; needs 10+ yrs (candidate 3.5); remote",
+      "match_gaps": "needs 10+ yrs (candidate 3.5); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Please share me your resume at raj@convextech.com raj@convextech.com Position: Senior Azure Cloud OR Azure DevSecOps Engineer Location: Remote Duration: 6 ...",
       "evidence_url": "https://www.linkedin.com/posts/md-raj-khan-9b1498204_im-hiring-know-anyone-who-might-be-interested-activity-7530656616606625792-IVYY",
       "description_excerpt": "Senior Azure DevSecOps Engineer Wanted - Remote 6 ...\nPlease share me your resume at raj@convextech.com raj@convextech.com Position: Senior Azure Cloud OR Azure DevSecOps Engineer Location: Remote Duration: 6 ...",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 10+ yrs, candidate has 3.4"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 10+ yrs, candidate has 3.5"
     },
     {
       "id": "22bd5cf91613f0df",
@@ -10087,14 +10139,14 @@
       "missing_skills": [
         "EC2"
       ],
-      "match_explanation": "Skills: AWS, RDS, DNS; title close to 'DevOps Infrastructure Engineer'; needs 12+ yrs (candidate 3.4); location not stated",
-      "match_gaps": "Missing: EC2; needs 12+ yrs (candidate 3.4)",
+      "match_explanation": "Skills: AWS, RDS, DNS; title close to 'DevOps Infrastructure Engineer'; needs 12+ yrs (candidate 3.5); location not stated",
+      "match_gaps": "Missing: EC2; needs 12+ yrs (candidate 3.5)",
       "evidence_excerpt": "Interested candidates, please share your updated resume at Ethan@aifa-solutions.com. please share your updated ...",
       "evidence_url": "https://www.linkedin.com/posts/chamakuri-lokpradeep-93a258202_hiring-aws-devops-activity-7533926390774067201-iLzd",
       "description_excerpt": "AWS DevOps Engineer - PeopleSoft - Long-term Contract\nHiring: AWS DevOps Infrastructure Engineer – PeopleSoft. Experience: 12+ Years Required Skills: AWS (EC2, RDS, DMS, Route 53) Lead AWS DevOps Engineer ...",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 12+ yrs, candidate has 3.4"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 12+ yrs, candidate has 3.5"
     },
     {
       "id": "486e7df37e6b36bf",
@@ -10133,14 +10185,14 @@
         "Azure DevOps"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; needs 9+ yrs (candidate 3.4); in India",
-      "match_gaps": "needs 9+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; needs 9+ yrs (candidate 3.5); in India",
+      "match_gaps": "needs 9+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Share your CV at dev@exceltechcomputers.com.",
       "evidence_url": "https://www.linkedin.com/posts/devesh-kumar122_hiring-yes-hiring-activity-7534476496258715648-iS6J",
       "description_excerpt": "Devesh Kumar's Post\nBulk hiring for Azure DevOps. Share your CV at dev@exceltechcomputers.com. Experience Required: 9–15 Years Salary Budget: Up to ₹32 LPA Joining: Immediate",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 9+ yrs, candidate has 3.4"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 9+ yrs, candidate has 3.5"
     },
     {
       "id": "159315880162cd02",
@@ -10177,8 +10229,8 @@
         "AWS"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 8+ yrs (candidate 3.4); location not stated",
-      "match_gaps": "needs 8+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 8+ yrs (candidate 3.5); location not stated",
+      "match_gaps": "needs 8+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "AWS DevOps Engineer Wanted - 8-10 Years Experience\nInterested or know someone who might be a great fit? Please share your updated resume and availability to interview via DM or email. #Hiring #AWS #AWSDevOps ...",
@@ -10267,14 +10319,14 @@
         "Terraform"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: AWS, Terraform; title close to 'Cloud DevOps Engineer'; needs 10+ yrs (candidate 3.4); location not stated",
-      "match_gaps": "needs 10+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: AWS, Terraform; title close to 'Cloud DevOps Engineer'; needs 10+ yrs (candidate 3.5); location not stated",
+      "match_gaps": "needs 10+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Phone: +1 980-737-1481 amit@metrixit.com ・ have shared my resume via email.",
       "evidence_url": "https://www.linkedin.com/posts/amit-kumar-mishra-a6315842_urgent-activity-7533990759595655170-hKWf",
       "description_excerpt": "Amit Kumar Mishra - Cloud DevOps Engineer Job Plano TX\nUrgent Hiring Cloud DevOps Engineer Location: Plano, TX Onsite(LOcal) Long term 10+ Years JD: Top Skills: strong in AWS, Terraform, DevOps, ...",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 10+ yrs, candidate has 3.4"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 10+ yrs, candidate has 3.5"
     },
     {
       "id": "5837029b3be390e9",
@@ -10311,14 +10363,14 @@
         "AWS"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 8+ yrs (candidate 3.4); in India",
-      "match_gaps": "needs 8+ yrs (candidate 3.4); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 8+ yrs (candidate 3.5); in India",
+      "match_gaps": "needs 8+ yrs (candidate 3.5); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Contract JC 223178 Send your CV to hiring@secureminds.pro - please mention ...",
       "evidence_url": "https://www.linkedin.com/posts/secure-minds_contract-to-hire-it-jobs-india-careers-activity-7534120375849287682-KC59",
       "description_excerpt": "Careers at Secure Minds - Contract-to-Hire IT Jobs India\nContract JC 223178 Send your CV to hiring@secureminds.pro - please mention ... We're hiring — AWS DevOps Senior Engineer (Contract JC 219368) ...",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 8+ yrs, candidate has 3.4"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 8+ yrs, candidate has 3.5"
     },
     {
       "id": "971b418dc51334d0",
@@ -10357,14 +10409,14 @@
         "Azure DevOps"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; needs 9+ yrs (candidate 3.4); in India",
-      "match_gaps": "needs 9+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; needs 9+ yrs (candidate 3.5); in India",
+      "match_gaps": "needs 9+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Send your updated CV to: Samruddhi.Akkewar@alphacom.in … you can connect them directly.",
       "evidence_url": "https://www.linkedin.com/posts/lokeshwer-ganesan-3b0b20225_hiring-azuredevops-devopsengineer-activity-7539216298422173697-gh7l",
       "description_excerpt": "Azure DevOps Engineer Job in Pune at IQ GIANTS\nSend your updated CV to: Samruddhi.Akkewar@alphacom.in … you can connect them directly. Required: 9–15 Years Salary Budget: Up to ₹32 LPA. Interested ...",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 9+ yrs, candidate has 3.4"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 9+ yrs, candidate has 3.5"
     },
     {
       "id": "c33079d7309041f8",
@@ -10401,14 +10453,14 @@
         "GCP"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: GCP; title close to 'GCP DevOps Engineer'; needs 8+ yrs (candidate 3.4); location not stated",
-      "match_gaps": "needs 8+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: GCP; title close to 'GCP DevOps Engineer'; needs 8+ yrs (candidate 3.5); location not stated",
+      "match_gaps": "needs 8+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "GCP DEVOPS ENGINEER Share your resume at: ritu@yptllc.comritu@yptllc.com Location: New Jersey (Onsite) Experience: 8+ Years Work Model: Onsite ...",
       "evidence_url": "https://www.linkedin.com/posts/ritu-nagi-95ba78141_hiring-gcp-devopsengineer-activity-7533181226036420608-qcn9",
       "description_excerpt": "GCP DevOps Engineer - 8+ Years Experience\nHIRING | GCP DEVOPS ENGINEER Share your resume at: ritu@yptllc.comritu@yptllc.com Location: New Jersey (Onsite) Experience: 8+ Years Work Model: Onsite ...",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 8+ yrs, candidate has 3.4"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 8+ yrs, candidate has 3.5"
     },
     {
       "id": "d19f1edeb4bd8ce6",
@@ -10445,14 +10497,14 @@
         "AWS"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: AWS; title close to 'Cloud DevOps Engineer'; needs 8+ yrs (candidate 3.4); remote",
-      "match_gaps": "needs 8+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: AWS; title close to 'Cloud DevOps Engineer'; needs 8+ yrs (candidate 3.5); remote",
+      "match_gaps": "needs 8+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Send resume to ragu@kovantech.com",
       "evidence_url": "https://www.linkedin.com/posts/ragu-s-870470107_hiring-devops-cloud-engineer-location-activity-7538739172094926848-3q1U",
       "description_excerpt": "Strong AWS infrastructure and cloud engineering… | Ragu S\nHiring: DevOps / Cloud Engineer Location: Remote – India Experience: 8+ Years Working Hours: UK Business. Send resume to ragu@kovantech.com",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 8+ yrs, candidate has 3.4"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 8+ yrs, candidate has 3.5"
     },
     {
       "id": "469e00bc969663d7",
@@ -10491,14 +10543,14 @@
         "AWS"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Azure, AWS; title close to 'Cloud Infrastructure Engineer'; needs 7+ yrs (candidate 3.4); hybrid in India",
-      "match_gaps": "needs 7+ yrs (candidate 3.4); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: Azure, AWS; title close to 'Cloud Infrastructure Engineer'; needs 7+ yrs (candidate 3.5); hybrid in India",
+      "match_gaps": "needs 7+ yrs (candidate 3.5); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Send your updated resume to: 📩 recruiter@blute.co.in.",
       "evidence_url": "https://www.linkedin.com/posts/blute-technologies-pvt-ltd_hiring-stillhiring-applynow-activity-7539181157502894080-UHfS",
       "description_excerpt": "Senior DevOps & Cloud Infrastructure Engineer\nExperience: 4–7+ Years. Send your updated resume to: 📩 recruiter@blute.co.in. AZURE/AWS DEVOPS ENGINEER. Experience: 4–6 Years Employment Type: Full-Time Key ...",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 7+ yrs, candidate has 3.4"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 7+ yrs, candidate has 3.5"
     },
     {
       "id": "c433c152c8651734",
@@ -10535,14 +10587,14 @@
         "GCP"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: GCP; title close to 'GCP DevOps Engineer'; needs 7+ yrs (candidate 3.4); remote",
-      "match_gaps": "needs 7+ yrs (candidate 3.4); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: GCP; title close to 'GCP DevOps Engineer'; needs 7+ yrs (candidate 3.5); remote",
+      "match_gaps": "needs 7+ yrs (candidate 3.5); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Share your updated resume at harshini.t@tscs.global.",
       "evidence_url": "https://www.linkedin.com/posts/harshini-thalakoti-6282a7198_hiring-gcp-gke-activity-7538945567670886400-sL6F",
       "description_excerpt": "Senior GCP DevOps Engineer Remote Job Opening\nHIRING: Senior GCP DevOps Engineer | Remote | Immediate Joiners We are looking for an experienced Senior GCP DevOps Engineer with strong expertise in GCP, ...",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 7+ yrs, candidate has 3.4"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 7+ yrs, candidate has 3.5"
     },
     {
       "id": "ebd1e33a5354a538",
@@ -10581,14 +10633,14 @@
         "Jenkins"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Jenkins; title close to 'DevOps Engineer'; needs 10+ yrs (candidate 3.4); in India",
-      "match_gaps": "needs 10+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: Jenkins; title close to 'DevOps Engineer'; needs 10+ yrs (candidate 3.5); in India",
+      "match_gaps": "needs 10+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "We are hiring experienced CI/CD DevOps Engineers … 📩 Share updated resumes: shalini@techinfo.co.",
       "evidence_url": "https://www.linkedin.com/posts/shalini-mv-b6734a2ba_hiring-devops-cicd-activity-7539778070426222593-ztno",
       "description_excerpt": "CI/CD DevOps Engineer Hiring - 10+ Years Experience\nWe are hiring experienced CI/CD DevOps Engineers … 📩 Share updated resumes: shalini@techinfo.co. Strong experience with DevOps and Cloud Engineering. Jenkins, ...",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 10+ yrs, candidate has 3.4"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 10+ yrs, candidate has 3.5"
     },
     {
       "id": "a0f3180a15e71d8b",
@@ -10630,14 +10682,14 @@
       "missing_skills": [
         "EKS"
       ],
-      "match_explanation": "Skills: AWS, Kubernetes; title close to 'DevOps Engineer'; needs 8+ yrs (candidate 3.4); in India",
-      "match_gaps": "Missing: EKS; needs 8+ yrs (candidate 3.4); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: AWS, Kubernetes; title close to 'DevOps Engineer'; needs 8+ yrs (candidate 3.5); in India",
+      "match_gaps": "Missing: EKS; needs 8+ yrs (candidate 3.5); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Share your updated resume at: Chirag.P@vadenconsultancy.com",
       "evidence_url": "https://www.linkedin.com/posts/bharathkumar-reddy-n_hiring-devops-devops-activity-7537469216841596929-s4zE",
       "description_excerpt": "Bharath Kumar Reddy N.'s Post\nWE ARE HIRING | Senior DevOps Engineer – AWS & Kubernetes. Experience: 8–12 Years. Professional / EKS Certification. Hiring Across India",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 8+ yrs, candidate has 3.4"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 8+ yrs, candidate has 3.5"
     },
     {
       "id": "38cdc33df0199d88",
@@ -10807,14 +10859,14 @@
         "CI/CD"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Terraform, Kubernetes; title close to 'DevOps Engineer'; needs 8+ yrs (candidate 3.4); location not stated",
-      "match_gaps": "needs 8+ yrs (candidate 3.4); senior level is above candidate's mid level",
+      "match_explanation": "Skills: Terraform, Kubernetes; title close to 'DevOps Engineer'; needs 8+ yrs (candidate 3.5); location not stated",
+      "match_gaps": "needs 8+ yrs (candidate 3.5); senior level is above candidate's mid level",
       "evidence_excerpt": "Interested candidates can share their updated resume at: Email: swayam.garthe@staffbees.comswayam.garthe@staffbees.com",
       "evidence_url": "https://www.linkedin.com/posts/siddharth-l-4a8889199_hi-team-role-senior-devops-engineer-with-activity-7538311170240397313-TPVA",
       "description_excerpt": "Senior DevOps Engineer with Terraform in Oaks, PA\nIdeal Candidate Profile: A strong SRE/DevOps Engineer with 5–8+ years of experience in cloud infrastructure, Kubernetes, CI/CD automation, Terraform ...",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 8+ yrs, candidate has 3.4"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 8+ yrs, candidate has 3.5"
     },
     {
       "id": "92aee771ecfba7c7",
@@ -10851,14 +10903,14 @@
         "AWS"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: AWS; title close to 'DevOps Engineer'; needs 10+ yrs (candidate 3.4); hybrid in India",
-      "match_gaps": "needs 10+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: AWS; title close to 'DevOps Engineer'; needs 10+ yrs (candidate 3.5); hybrid in India",
+      "match_gaps": "needs 10+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Kubernetes, Amazon EKS, Docker, Interested candidates can share their updated CV at career@refercircle.in.",
       "evidence_url": "https://www.linkedin.com/posts/swetha-duggisetty-841a5799_devops-devopsengineer-cloudengineer-activity-7538185329221160961-OmmC",
       "description_excerpt": "AWS DevOps Engineer Job in Pune with 10+ Years ...\nWe're Hiring: DevOps Engineer 📍 Location: Pan India 💼 Experience: 6-9 Years (Notice Period: Immediate to 15 Days) 🕐 Job Type: Contractual Hiring",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 10+ yrs, candidate has 3.4"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 10+ yrs, candidate has 3.5"
     },
     {
       "id": "6b44d926a27f0357",
@@ -11023,14 +11075,14 @@
         "Kubernetes"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: AWS, Kubernetes; title close to 'DevOps Engineer'; needs 7+ yrs (candidate 3.4); in India",
-      "match_gaps": "needs 7+ yrs (candidate 3.4); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: AWS, Kubernetes; title close to 'DevOps Engineer'; needs 7+ yrs (candidate 3.5); in India",
+      "match_gaps": "needs 7+ yrs (candidate 3.5); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Kindly share your resume to: shrikanth@saanvitechin.com. ...",
       "evidence_url": "https://www.linkedin.com/posts/swathi-reddy-029a3a7a_hiring-seniordevopsengineer-devopsjobs-activity-7539199726517334016-ClMs",
       "description_excerpt": "Senior DevOps Engineer Job in Bangalore AWS Kubernetes\nTotal Experience: 8–12 Years 🛠️ Relevant DevOps Experience: 7+ Years 💰 Budget: Up to ₹18 LPA. Kindly share your resume to: shrikanth@saanvitechin.com. ...",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 7+ yrs, candidate has 3.4"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 7+ yrs, candidate has 3.5"
     },
     {
       "id": "3b0158a64fde9924",
@@ -11067,14 +11119,14 @@
         "AWS"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 10+ yrs (candidate 3.4); hybrid in India",
-      "match_gaps": "needs 10+ yrs (candidate 3.4); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 10+ yrs (candidate 3.5); hybrid in India",
+      "match_gaps": "needs 10+ yrs (candidate 3.5); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Share your updated CV at career@refercircle.in or DM me.",
       "evidence_url": "https://www.linkedin.com/posts/gauri-naik-453656213_we-are-hiring-senior-aws-devops-platform-activity-7539268901516230657-qii5",
       "description_excerpt": "Senior AWS DevOps Engineer Job in Pune\nWE ARE HIRING | Senior AWS DevOps / Platform Engineer ☁️ Location: Pune (Hybrid) Experience: 10+ Years. Share your updated CV at career@refercircle.in or DM me.",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 10+ yrs, candidate has 3.4"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 10+ yrs, candidate has 3.5"
     },
     {
       "id": "c2d233f6a73ebaac",
@@ -11199,8 +11251,8 @@
         "Observability"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Azure, AWS; title close to 'Cloud Engineer'; needs 8+ yrs (candidate 3.4); location not stated",
-      "match_gaps": "needs 8+ yrs (candidate 3.4); lead level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: Azure, AWS; title close to 'Cloud Engineer'; needs 8+ yrs (candidate 3.5); location not stated",
+      "match_gaps": "needs 8+ yrs (candidate 3.5); lead level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Lead Cloud Engineer – Azure FinOps Observability\nInterested candidates can share their updated CV at: Email: certedprofile ... Open positions: **1️⃣ Lead Cloud Engineer (AWS/Azure) | 8+ yrs ...",
@@ -11287,14 +11339,14 @@
         "GCP"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: GCP; title close to 'GCP DevOps Engineer'; needs 8+ yrs (candidate 3.4); location not stated",
-      "match_gaps": "needs 8+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: GCP; title close to 'GCP DevOps Engineer'; needs 8+ yrs (candidate 3.5); location not stated",
+      "match_gaps": "needs 8+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "📩 Share your updated resume at: 📧 mano.m@sightspectrum.com 🤝 Referrals are welcome and appreciated!",
       "evidence_url": "https://www.linkedin.com/posts/nithiyanandham-k-1b007622b_gcpdevopsengineer-batonrouge-onsite-activity-7538286646920810499-24U3",
       "description_excerpt": "GCP DevOps Engineer Needed in Baton Rouge LA\n📩 Share your updated resume at: 📧 mano.m@sightspectrum.com 🤝 Referrals are welcome and appreciated! Immediate Hiring: GCP Devops. Experience: 8+ Years. Please ...",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 8+ yrs, candidate has 3.4"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 8+ yrs, candidate has 3.5"
     },
     {
       "id": "f11bf9137dfcc34d",
@@ -11331,14 +11383,14 @@
         "DevSecOps"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: DevSecOps; title close to 'DevOps Engineer'; needs 15+ yrs (candidate 3.4); in India",
-      "match_gaps": "needs 15+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: DevSecOps; title close to 'DevOps Engineer'; needs 15+ yrs (candidate 3.5); in India",
+      "match_gaps": "needs 15+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Send your CV to Vandana.p@alchemytechsol.com.",
       "evidence_url": "https://www.linkedin.com/posts/shrikantpagare_hiring-techleadgroup-devopsjobs-activity-7534578655063150594-c-p-",
       "description_excerpt": "DevOps Engineer - IBM watsonx Platform\nDevOps/DevSecOps Engineer Location: Airoli, Mumbai. Experience: 3.5–5 Years 🕒. Send your CV to Vandana.p@alchemytechsol.com. Total Experience: 15+ Years ...",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 15+ yrs, candidate has 3.4"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 15+ yrs, candidate has 3.5"
     },
     {
       "id": "fed4cf6ceea2bbb8",
@@ -11377,8 +11429,8 @@
         "CI/CD"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Observability, CI/CD; title close to 'Infrastructure Automation Engineer'; needs 5+ yrs (candidate 3.4); remote",
-      "match_gaps": "needs 5+ yrs (candidate 3.4)",
+      "match_explanation": "Skills: Observability, CI/CD; title close to 'Infrastructure Automation Engineer'; needs 5+ yrs (candidate 3.5); remote",
+      "match_gaps": "needs 5+ yrs (candidate 3.5)",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Network Automation Engineer (EU)\nAbout Megaport\n\nWe’re not your typical tech company - and don’t want to be. Megaport’s global automated infrastructure platform has transformed the way businesses connect to the cloud, data centers, and each other. We did it by combining the world’s largest Network as a Service (NaaS) platform and the bare-metal compute capabilities of our Latitude.sh subsidiary with object, block, and file storage. We’re publicly listed on the Australian Securities Exchange and partnered with the biggest names in tech like Amazon, Microsoft, Google, and more. Headquartered in…",
@@ -11427,14 +11479,58 @@
         "Kubernetes"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Azure, Azure DevOps, Kubernetes; title close to 'Azure DevOps Engineer'; needs 7+ yrs (candidate 3.4); location not stated",
-      "match_gaps": "needs 7+ yrs (candidate 3.4)",
+      "match_explanation": "Skills: Azure, Azure DevOps, Kubernetes; title close to 'Azure DevOps Engineer'; needs 7+ yrs (candidate 3.5); location not stated",
+      "match_gaps": "needs 7+ yrs (candidate 3.5)",
       "evidence_excerpt": "Position: Azure DevOps Engineer 💼 Experience: 7+ Years (Mandatory) resume to: archanaa.srivastav@vitimcloud.com.",
       "evidence_url": "https://www.linkedin.com/posts/sakshi10sao_azuredevops-activity-7538561625126039553-ET0n",
       "description_excerpt": "Sakshi Sao - azuredevops\nWALK-IN DRIVE at SAKON! Position: Azure DevOps Engineer 💼 Experience: 7+ Years (Mandatory) resume to: archanaa.srivastav@vitimcloud.com. CI/CD and Kubernetes.",
       "contact": null,
       "verification_status": "Email application confirmed",
-      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 7+ yrs, candidate has 3.4"
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 7+ yrs, candidate has 3.5"
+    },
+    {
+      "id": "0b9b7086c7485bf6",
+      "title": "Senior Platform Engineer",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "recruiter_email": "aurumverse.in@gmail.com",
+      "application_instructions": "Send resumes to: aurumverse.in@gmail.comaurumverse.in@gmail.com",
+      "original_url": "https://www.linkedin.com/posts/kalyan-k-bb5030267_hiring-urgenthiring-platformengineer-activity-7538631672418693120-SJoi",
+      "linkedin_url": "https://www.linkedin.com/posts/kalyan-k-bb5030267_hiring-urgenthiring-platformengineer-activity-7538631672418693120-SJoi",
+      "career_url": null,
+      "posted_at": "2026-12-15T15:50:51+00:00",
+      "discovered_at": "2027-01-01T02:11:20+00:00",
+      "updated_at": "2027-01-01T02:11:20+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "OpenShift"
+      ],
+      "match_score": 59,
+      "match_category": "Reject",
+      "matched_skills": [],
+      "missing_skills": [
+        "OpenShift"
+      ],
+      "match_explanation": "title close to 'Platform Engineer'; experience requirement not stated; location not stated",
+      "match_gaps": "Missing: OpenShift; senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": "Send resumes to: aurumverse.in@gmail.comaurumverse.in@gmail.com",
+      "evidence_url": "https://www.linkedin.com/posts/kalyan-k-bb5030267_hiring-urgenthiring-platformengineer-activity-7538631672418693120-SJoi",
+      "description_excerpt": "Senior Platform Engineer - Spotify Backstage OpenShift NYC\nInterested candidates, please share your updated resume! Send resumes to: aurumverse.in@gmail.comaurumverse.in@gmail.com",
+      "contact": null,
+      "verification_status": "Email application confirmed",
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60"
     },
     {
       "id": "9d1d47cf80e278bd",
@@ -11471,8 +11567,8 @@
       "missing_skills": [
         "SRE"
       ],
-      "match_explanation": "title close to 'Site Reliability Engineer'; needs 8+ yrs (candidate 3.4); remote",
-      "match_gaps": "Missing: SRE; needs 8+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "title close to 'Site Reliability Engineer'; needs 8+ yrs (candidate 3.5); remote",
+      "match_gaps": "Missing: SRE; needs 8+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Share your resume at: Akashdeep.R@federalsoftsystems.com.",
       "evidence_url": "https://www.linkedin.com/posts/akashdeep-rajput-293a9b180_hiring-sre-aisre-activity-7539048675491201024-LGtW",
       "description_excerpt": "AI-SRE Operations Engineer Remote Job\nHiring: AI-SRE Operations Engineer Location: Remote ⏳ Duration: 12 Months Experience: 8–10 Years. Share your resume at: Akashdeep.R@federalsoftsystems.com. DM ...",
@@ -11569,6 +11665,51 @@
       "review_reason": "Email application confirmed, but match score below threshold: match score 58 < 60"
     },
     {
+      "id": "3d42d4d60c93e9d0",
+      "title": "Kubernetes Administrator",
+      "company": "tekitsolution.com (from email domain)",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "recruiter_email": "shehnila.r@tekitsolution.com",
+      "application_instructions": "Interested candidates, please share your updated CV along with your certification details at shehnila.r@tekitsolution.com / 7489981667",
+      "original_url": "https://www.linkedin.com/posts/deepal-negi-151102_hiring-kubernetes-devops-activity-7539219230026788865-Xosv",
+      "linkedin_url": "https://www.linkedin.com/posts/deepal-negi-151102_hiring-kubernetes-devops-activity-7539219230026788865-Xosv",
+      "career_url": null,
+      "posted_at": "2026-12-17T06:45:36+00:00",
+      "discovered_at": "2027-01-01T02:11:20+00:00",
+      "updated_at": "2027-01-01T02:11:20+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "Kubernetes",
+        "SRE"
+      ],
+      "match_score": 58,
+      "match_category": "Reject",
+      "matched_skills": [
+        "Kubernetes"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: Kubernetes; experience requirement not stated; location not stated",
+      "match_gaps": "full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": "Interested candidates, please share your updated CV along with your certification details at shehnila.r@tekitsolution.com / 7489981667",
+      "evidence_url": "https://www.linkedin.com/posts/deepal-negi-151102_hiring-kubernetes-devops-activity-7539219230026788865-Xosv",
+      "description_excerpt": "Kubernetes Administrator DevOps Engineer SRE Wanted ...\nInterested candidates, please share your updated CV along with your certification details at shehnila.r@tekitsolution.com / 7489981667",
+      "contact": null,
+      "verification_status": "Email application confirmed",
+      "review_reason": "Email application confirmed, but match score below threshold: match score 58 < 60"
+    },
+    {
       "id": "9d69592eab494c5f",
       "title": "Cloud Engineer",
       "company": "quantumcorrp.com (from email domain)",
@@ -11603,8 +11744,8 @@
         "Terraform"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Terraform; title close to 'Cloud Engineer'; needs 7+ yrs (candidate 3.4); US-market post (USA)",
-      "match_gaps": "needs 7+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: Terraform; title close to 'Cloud Engineer'; needs 7+ yrs (candidate 3.5); US-market post (USA)",
+      "match_gaps": "needs 7+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Share your resume on parth.kognolikar@quantumcorrp.com … please DM me or share your resume at saloni@anekats.com. #Hiring #Terraform",
       "evidence_url": "https://www.linkedin.com/posts/reachvikassuhag_were-hiring-cloud-engineers-location-activity-7533912785559162880-PdmI",
       "description_excerpt": "Cloud Engineer Jobs in Alpharetta GA and NYC\nInterested candidates? Share your resume on parth.kognolikar@quantumcorrp.com … please DM me or share your resume at saloni@anekats.com. #Hiring #Terraform",
@@ -11776,11 +11917,55 @@
       "missing_skills": [
         "SRE"
       ],
-      "match_explanation": "title close to 'DevOps Engineer'; needs 6+ yrs (candidate 3.4); location not stated",
-      "match_gaps": "Missing: SRE; needs 6+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "title close to 'DevOps Engineer'; needs 6+ yrs (candidate 3.5); location not stated",
+      "match_gaps": "Missing: SRE; needs 6+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Role: DevOps Engineer Send me your resume to my Email : swathi@bluerocktalentgroup.com Responsibilities: 6+ years of experience in DevOps, SRE, ...",
       "evidence_url": "https://www.linkedin.com/posts/swathi-swathi-5a67a7261_role-devops-engineer-send-me-your-resume-activity-7534261069301780482-IhSV",
       "description_excerpt": "DevOps Engineer Send me your resume to my ...\nRole: DevOps Engineer Send me your resume to my Email : swathi@bluerocktalentgroup.com Responsibilities: 6+ years of experience in DevOps, SRE, ...",
+      "contact": null,
+      "verification_status": "Email application confirmed",
+      "review_reason": "Email application confirmed, but match score below threshold: match score 57 < 60"
+    },
+    {
+      "id": "3dd83cb33923956a",
+      "title": "Experienced Ansible Automation Engineer",
+      "company": "diligenttec.com (from email domain)",
+      "location": "India",
+      "work_mode": "remote",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "recruiter_email": "aseena@diligenttec.com",
+      "application_instructions": "Interested candidates, please share your updated resume. 📩 Email: aseena@diligenttec.com",
+      "original_url": "https://www.linkedin.com/posts/matthew-thomas-09489716b_ansible-engineer-contract-remote-activity-7538188196216651776-OOXy",
+      "linkedin_url": "https://www.linkedin.com/posts/matthew-thomas-09489716b_ansible-engineer-contract-remote-activity-7538188196216651776-OOXy",
+      "career_url": null,
+      "posted_at": "2026-12-14T10:28:38+00:00",
+      "discovered_at": "2027-01-01T02:11:20+00:00",
+      "updated_at": "2027-01-01T02:11:20+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "Ansible"
+      ],
+      "match_score": 57,
+      "match_category": "Reject",
+      "matched_skills": [],
+      "missing_skills": [
+        "Ansible"
+      ],
+      "match_explanation": "experience requirement not stated; remote",
+      "match_gaps": "Missing: Ansible; full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": "Interested candidates, please share your updated resume. 📩 Email: aseena@diligenttec.com",
+      "evidence_url": "https://www.linkedin.com/posts/matthew-thomas-09489716b_ansible-engineer-contract-remote-activity-7538188196216651776-OOXy",
+      "description_excerpt": "Matthew Thomas - Remote Ansible Engineer Contract India\nWe are looking for an experienced Ansible Automation Engineer. Interested candidates, please share your updated resume. 📩 Email: aseena@diligenttec.com",
       "contact": null,
       "verification_status": "Email application confirmed",
       "review_reason": "Email application confirmed, but match score below threshold: match score 57 < 60"
@@ -11820,8 +12005,8 @@
         "AWS"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 10+ yrs (candidate 3.4); US-market post (W2)",
-      "match_gaps": "needs 10+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 10+ yrs (candidate 3.5); US-market post (W2)",
+      "match_gaps": "needs 10+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Please share your updated resume or connect. Email: vamsi@reyansys.com.",
       "evidence_url": "https://www.linkedin.com/posts/reyansys_hiringnow-activity-7530680757422407680-U42_",
       "description_excerpt": "AWS DevOps Engineer Hiring in Atlanta GA\nPosition: AWS DevOps engineer Location: Atlanta, GA onsite Experience: 10+ Years Visa: W2 Only. Please share your updated resume or connect with. Email: vamsi@ ...",
@@ -11908,7 +12093,7 @@
       "missing_skills": [
         "Ansible"
       ],
-      "match_explanation": "title close to 'Infrastructure Automation Engineer'; 3.4 yrs fits 3+ yrs; US-market post (USA)",
+      "match_explanation": "title close to 'Infrastructure Automation Engineer'; 3.5 yrs fits 3+ yrs; US-market post (USA)",
       "match_gaps": "Missing: Ansible; full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Please share your updated resume at vishal@diligenttec.com.",
       "evidence_url": "https://www.linkedin.com/posts/vishal-kumar-t1108_we-are-hiring-ansible-automation-engineer-activity-7536883306324340736-zc1q",
@@ -11992,8 +12177,8 @@
         "AWS"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 17+ yrs (candidate 3.4); location not stated",
-      "match_gaps": "needs 17+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 17+ yrs (candidate 3.5); location not stated",
+      "match_gaps": "needs 17+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Dallas, TX Kindly share resumes to Deepak@hclglobal.com",
       "evidence_url": "https://www.linkedin.com/posts/sai-deepak-b8200124_role-aws-mlops-engineer-need-17-years-experience-activity-7535832599278096385-ZSmu",
       "description_excerpt": "Dallas, TX Kindly share resumes to Deepak@hclglobal.com\nRole: AWS MLOPS Engineer Need 17+ Years Experience ONLY LOCALS Location: Dallas, TX Kindly share resumes to Deepak@hclglobal.com.",
@@ -12078,8 +12263,8 @@
         "DevSecOps"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Black Duck, DevSecOps; needs 7+ yrs (candidate 3.4); remote",
-      "match_gaps": "needs 7+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: Black Duck, DevSecOps; needs 7+ yrs (candidate 3.5); remote",
+      "match_gaps": "needs 7+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Remote Immediate Joiners preferred Interested can share your cv to shalma@thetechgalore.com … 7+ Years #Budget: ₹90K/Month",
       "evidence_url": "https://www.linkedin.com/posts/neenu-p-r-286a2886_job-description-synopsys-black-duck-devsecops-activity-7538522710310559744-cnxz",
       "description_excerpt": "Synopsys Black Duck DevSecOps Specialist Remote ...\nInterested candidates: Share your updated resume via DM or contact me directly. Please share this opportunity with your network! Contact Details ...",
@@ -12122,8 +12307,8 @@
         "Azure"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Azure; title close to 'Platform Engineer'; needs 10+ yrs (candidate 3.4); US-market post (USA)",
-      "match_gaps": "needs 10+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: Azure; title close to 'Platform Engineer'; needs 10+ yrs (candidate 3.5); US-market post (USA)",
+      "match_gaps": "needs 10+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Interested candidates, please share your resume to sreekanth@burgeonits.net.",
       "evidence_url": "https://www.linkedin.com/posts/mallikharjuna-reddy-340755289_hiring-azurejobs-azureplatformengineer-activity-7539426662401187840-onG9",
       "description_excerpt": "Azure Platform Engineer (Mid-Level/Senior) - USA Remote\nInterested candidates, please share your resume to sreekanth@burgeonits.net. Total Experience: 10 Years Relevant Experience: 7 Years Job Type: Contract to Hire ...",
@@ -12220,8 +12405,8 @@
         "Linux"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Azure, Kubernetes, Jenkins, Python; needs 20+ yrs (candidate 3.4); US-market post (USA); relevant experience: healthcare, serverless",
-      "match_gaps": "needs 20+ yrs (candidate 3.4); principal level is above candidate's mid level",
+      "match_explanation": "Skills: Azure, Kubernetes, Jenkins, Python; needs 20+ yrs (candidate 3.5); US-market post (USA); relevant experience: healthcare, serverless",
+      "match_gaps": "needs 20+ yrs (candidate 3.5); principal level is above candidate's mid level",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Principal Consultant (DevOps)\nXebia is a pioneering Software Engineering and IT consultancy company, transforming and executing at the intersection of Domain and Technology to create digital leaders for our people, clients, partners, and communities.\n\nWith over 20 years of experience, we help the world’s top 250 companies and category leaders overcome digital challenges, embrace innovation, adopt new technology, and implement new business models. In addition to high-quality consulting, we also provide offshoring and nearshoring services.\n\nWe are organized in complementary chapters – teams wit…",
@@ -12300,8 +12485,8 @@
       "match_category": "Reject",
       "matched_skills": [],
       "missing_skills": [],
-      "match_explanation": "title close to 'Cloud Infrastructure Engineer'; needs 10+ yrs (candidate 3.4); location not stated",
-      "match_gaps": "needs 10+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "title close to 'Cloud Infrastructure Engineer'; needs 10+ yrs (candidate 3.5); location not stated",
+      "match_gaps": "needs 10+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Share your updated resume to anamika@hyresnap.com.",
       "evidence_url": "https://www.linkedin.com/posts/veenaram-recruiter_cloud-infrastructure-engineer-remote-freelancer-activity-7531603115175759872-bJSv",
       "description_excerpt": "Cloud Infrastructure Engineer - 10+ Years Exp, EST Shift\nShare your updated resume to anamika@hyresnap.com. Share your updated CV at: abbas.kagalwala@harjai.com. Feel free to tag or share this opportunity!",
@@ -12325,7 +12510,7 @@
       "career_url": null,
       "posted_at": "2026-12-15T14:28:05+00:00",
       "discovered_at": "2026-12-27T05:34:02+00:00",
-      "updated_at": "2026-12-27T05:34:02+00:00",
+      "updated_at": "2027-01-01T02:11:20+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
@@ -12344,8 +12529,8 @@
       "missing_skills": [
         "Ansible"
       ],
-      "match_explanation": "title close to 'DevOps Engineer'; needs 10+ yrs (candidate 3.4); location not stated",
-      "match_gaps": "Missing: Ansible; needs 10+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "title close to 'DevOps Engineer'; needs 10+ yrs (candidate 3.5); location not stated",
+      "match_gaps": "Missing: Ansible; needs 10+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Interested candidates, please share your updated resume at deepak@eitprofessionals.com or DM me.",
       "evidence_url": "https://www.linkedin.com/posts/deepak--ravi_hiring-devops-engineer-with-ansible-local-activity-7538610843660439552-DnS2",
       "description_excerpt": "DevOps Engineer with Ansible - Charlotte, NC\nDevOps Engineer with Ansible. Contract experience: 10+ Years. Interested candidates, please share your updated resume at deepak@eitprofessionals.com or DM me.",
@@ -12393,11 +12578,55 @@
       "missing_skills": [
         "ArgoCD"
       ],
-      "match_explanation": "Skills: GitOps; title close to 'DevOps Engineer'; needs 14+ yrs (candidate 3.4); location not stated; relevant experience: gitops",
-      "match_gaps": "Missing: ArgoCD; needs 14+ yrs (candidate 3.4); senior level is above candidate's mid level",
+      "match_explanation": "Skills: GitOps; title close to 'DevOps Engineer'; needs 14+ yrs (candidate 3.5); location not stated; relevant experience: gitops",
+      "match_gaps": "Missing: ArgoCD; needs 14+ yrs (candidate 3.5); senior level is above candidate's mid level",
       "evidence_excerpt": "DM me or drop your resume at akhil.pogaku@sysintelli.com · 1 · Like Comment.",
       "evidence_url": "https://www.linkedin.com/posts/sridhar-ganta-18550811b_hiring-sr-devops-engineer-santa-clara-activity-7534265856227250176-utEA",
       "description_excerpt": "senior lead 14+ years GitOps… | Sridhar Ganta\nHiring: Sr. DevOps Engineer … senior lead 14+ years GitOps and CI/CD: Argo CD. Required Skills: 4+ years DevOps / Platform Engineering Argo CD, GitOps & CI/CD ...",
+      "contact": null,
+      "verification_status": "Email application confirmed",
+      "review_reason": "Email application confirmed, but match score below threshold: match score 54 < 60"
+    },
+    {
+      "id": "4c7aca8c2dccd139",
+      "title": "Certified Kubernetes Administrator",
+      "company": "vcsexperts.com (from email domain)",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "recruiter_email": "afsha.f@vcsexperts.com",
+      "application_instructions": "Certified Kubernetes Administrator (CKA) CKA – Certified Kubernetes Administrator Please share profiles at afsha.f@vcsexperts.com",
+      "original_url": "https://www.linkedin.com/posts/afshash_urgent-hiring-activity-7536781921238822912--Ndk",
+      "linkedin_url": "https://www.linkedin.com/posts/afshash_urgent-hiring-activity-7536781921238822912--Ndk",
+      "career_url": null,
+      "posted_at": "2026-12-10T13:20:36+00:00",
+      "discovered_at": "2027-01-01T02:11:20+00:00",
+      "updated_at": "2027-01-01T02:11:20+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "Kubernetes"
+      ],
+      "match_score": 54,
+      "match_category": "Reject",
+      "matched_skills": [
+        "Kubernetes"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: Kubernetes; experience requirement not stated; location not stated",
+      "match_gaps": "Certs asked: CKA; full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": "Certified Kubernetes Administrator (CKA) CKA – Certified Kubernetes Administrator Please share profiles at afsha.f@vcsexperts.com",
+      "evidence_url": "https://www.linkedin.com/posts/afshash_urgent-hiring-activity-7536781921238822912--Ndk",
+      "description_excerpt": "Afsha Firdous' Post - urgent #hiring\nCertified Kubernetes Administrator (CKA) CKA – Certified Kubernetes Administrator Please share profiles at afsha.f@vcsexperts.com",
       "contact": null,
       "verification_status": "Email application confirmed",
       "review_reason": "Email application confirmed, but match score below threshold: match score 54 < 60"
@@ -12477,8 +12706,8 @@
       "match_category": "Reject",
       "matched_skills": [],
       "missing_skills": [],
-      "match_explanation": "title close to 'Cloud Infrastructure Engineer'; needs 8+ yrs (candidate 3.4); in India",
-      "match_gaps": "needs 8+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "title close to 'Cloud Infrastructure Engineer'; needs 8+ yrs (candidate 3.5); in India",
+      "match_gaps": "needs 8+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Send your resume to Mathiyazhagan.Chinnadurai@innovasolutions.com or DM me here on LinkedIn.",
       "evidence_url": "https://www.linkedin.com/posts/soniyaa-tripaathi-a1876a1a0_hiring-cloudai-mlops-activity-7538541304075472897-Gli4",
       "description_excerpt": "Cloud AI Infrastructure & MLOps Engineer Wanted\nWe are looking for an experienced Cloud. Send your resume to Mathiyazhagan.Chinnadurai@innovasolutions.com or DM me here on LinkedIn. Location: PAN India 💼 ...",
@@ -12561,8 +12790,8 @@
       "match_category": "Reject",
       "matched_skills": [],
       "missing_skills": [],
-      "match_explanation": "title close to 'DevOps Engineer'; needs 8+ yrs (candidate 3.4); location not stated",
-      "match_gaps": "needs 8+ yrs (candidate 3.4); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "title close to 'DevOps Engineer'; needs 8+ yrs (candidate 3.5); location not stated",
+      "match_gaps": "needs 8+ yrs (candidate 3.5); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Role: Senior DevOps Engineer Send me your Resume to my E- sukesh@nebulapartners.comsukesh@nebulapartners.com You Have: 8+ years of experience in the ...",
       "evidence_url": "https://www.linkedin.com/posts/sukeshs11_onsite-hybrid-remote-activity-7539332354746507264-v693",
       "description_excerpt": "Senior DevOps Engineer Wanted | sukesh s posted on the ...\nRole: Senior DevOps Engineer Send me your Resume to my E- sukesh@nebulapartners.comsukesh@nebulapartners.com You Have: 8+ years of experience in the ...",
@@ -12607,8 +12836,8 @@
         "Azure DevOps"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Azure, Azure DevOps; needs 8+ yrs (candidate 3.4); location not stated",
-      "match_gaps": "needs 8+ yrs (candidate 3.4); lead level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: Azure, Azure DevOps; needs 8+ yrs (candidate 3.5); location not stated",
+      "match_gaps": "needs 8+ yrs (candidate 3.5); lead level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Senior .NET Azure Application Support Lead Job NYC\nRequirements: • 7–8+ years. Experience with Azure DevOps. Do NOT send CVs via LinkedIn DM. ✅ Apply directly through the employer's email.",
@@ -12664,6 +12893,50 @@
       "review_reason": "Email application confirmed, but match score below threshold: match score 52 < 60"
     },
     {
+      "id": "08206c974a42b868",
+      "title": "Experienced Ansible Automation Engineer",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "recruiter_email": null,
+      "application_instructions": null,
+      "original_url": "https://www.linkedin.com/posts/haseena-sheikh-75258b296_hiring-ansible-ansibleautomation-activity-7536875723597230080-w74i",
+      "linkedin_url": "https://www.linkedin.com/posts/haseena-sheikh-75258b296_hiring-ansible-ansibleautomation-activity-7536875723597230080-w74i",
+      "career_url": null,
+      "posted_at": "2026-12-10T19:33:20+00:00",
+      "discovered_at": "2027-01-01T02:11:20+00:00",
+      "updated_at": "2027-01-01T02:11:20+00:00",
+      "classification": "NEEDS_MANUAL_VERIFICATION",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "Ansible"
+      ],
+      "match_score": 52,
+      "match_category": "Reject",
+      "matched_skills": [],
+      "missing_skills": [
+        "Ansible"
+      ],
+      "match_explanation": "experience requirement not stated; location not stated",
+      "match_gaps": "Missing: Ansible; full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": null,
+      "evidence_url": null,
+      "description_excerpt": "Haseena Sheikh's Post\nWe are looking for an experienced Ansible Automation Engineer. Interested candidates, please share your updated resume. 📩 Email:",
+      "contact": null,
+      "verification_status": "NEEDS_MANUAL_VERIFICATION",
+      "review_reason": "Email application mentioned but the address could not be verified automatically: email application mentioned but no address present in the readable text"
+    },
+    {
       "id": "5a05e32bfd697933",
       "title": "DevOps Engineer",
       "company": "eraytec.com (from email domain)",
@@ -12694,8 +12967,8 @@
       "match_category": "Reject",
       "matched_skills": [],
       "missing_skills": [],
-      "match_explanation": "title close to 'DevOps Engineer'; needs 8+ yrs (candidate 3.4); remote but restricted (Remote (US)",
-      "match_gaps": "needs 8+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "title close to 'DevOps Engineer'; needs 8+ yrs (candidate 3.5); remote but restricted (Remote (US)",
+      "match_gaps": "needs 8+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Hiring : \"DevOps Engineer\" AND \" Dot Net developer\" Send resume : Srinivas.m@eraytec.com Hiring: DevOps Engineer Location: Remote (US) Experience: 8-10 ...",
       "evidence_url": "https://www.linkedin.com/posts/srinivas-m-210654255_hiring-devops-engineer-and-dot-net-activity-7531391241649926144-ckck",
       "description_excerpt": "DevOps Engineer & .NET C# Developer Jobs - Remote US\nHiring : \"DevOps Engineer\" AND \" Dot Net developer\" Send resume : Srinivas.m@eraytec.com Hiring: DevOps Engineer Location: Remote (US) Experience: 8-10 ...",
@@ -12734,8 +13007,8 @@
       "match_category": "Reject",
       "matched_skills": [],
       "missing_skills": [],
-      "match_explanation": "title close to 'DevOps Engineer'; needs 8+ yrs (candidate 3.4); location not stated",
-      "match_gaps": "needs 8+ yrs (candidate 3.4); lead level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "title close to 'DevOps Engineer'; needs 8+ yrs (candidate 3.5); location not stated",
+      "match_gaps": "needs 8+ yrs (candidate 3.5); lead level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "📩Interested candidates can share their updated resumes via LinkedIn to kavitha@costaffglobal.com … please share your updated resume via DM",
       "evidence_url": "https://www.linkedin.com/posts/hemalatha-putturu-8b6b44251_hiring-leaddevops-devopsjobs-activity-7538823649139650560-9sD4",
       "description_excerpt": "Lead DevOps Engineer Job Opening - 8+ Years Experience\n📩Interested candidates can share their updated resumes via LinkedIn to kavitha@costaffglobal.com … please share your updated resume via DM",
@@ -12774,8 +13047,8 @@
       "match_category": "Reject",
       "matched_skills": [],
       "missing_skills": [],
-      "match_explanation": "title close to 'DevOps Engineer'; needs 9+ yrs (candidate 3.4); US-market post (W2)",
-      "match_gaps": "needs 9+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "title close to 'DevOps Engineer'; needs 9+ yrs (candidate 3.5); US-market post (W2)",
+      "match_gaps": "needs 9+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Experience: 9+ years Requirements: 🔹10+ years in DevOps, Share your updated resume at sumits@offsoar.com",
       "evidence_url": "https://www.linkedin.com/posts/aayushi-naag-608250234_hiring-urgenthiring-w2-activity-7538648642933587968-DqfX",
       "description_excerpt": "DevOps Engineer (Gen AI) W2 Chicago IL\nVERY URGENT OPENING | DevOps Engineer (Gen AI) | W2 only Note: LinkedIn Id is mandatory to be shared with your resume. No consideration elsewise.",
@@ -12862,8 +13135,8 @@
         "Kubernetes"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Kubernetes; title close to 'Kubernetes Engineer'; needs 10+ yrs (candidate 3.4); US-market post (USA)",
-      "match_gaps": "needs 10+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "match_explanation": "Skills: Kubernetes; title close to 'Kubernetes Engineer'; needs 10+ yrs (candidate 3.5); US-market post (USA)",
+      "match_gaps": "needs 10+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Share your updated resume via DM or pavansaikandala.hr@gmail.com Let's connect with the right talent! 🤝 #Hiring #KubernetesJobs",
       "evidence_url": "https://www.linkedin.com/posts/anisha-kammanathi-2ab43227_kubernetes-devops-oms-activity-7534602898324733953-KKm2",
       "description_excerpt": "Kubernetes OMS Deployment Engineer Remote USA\nInterested candidates? Share your updated resume via DM or pavansaikandala.hr@gmail.com Let's connect with the right talent! 🤝 #Hiring #KubernetesJobs",
