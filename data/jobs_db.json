@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T18:15:00+00:00",
+  "updated_at": "2027-01-01T23:44:08+00:00",
   "jobs": {
     "2981bb0c7ac8d692": {
       "id": "2981bb0c7ac8d692",
@@ -26,7 +26,7 @@
       "posted_at": "2026-12-16T16:37:54+00:00",
       "discovered_at": "2026-12-21T17:09:59+00:00",
       "updated_at": "2026-12-21T17:09:59+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -8418,7 +8418,7 @@
       "posted_at": "2026-12-21T09:31:29+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-31T00:06:57+00:00",
-      "last_seen_at": "2027-01-01T18:14:39+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-platform-engineer-basel-173766)"
@@ -10280,7 +10280,7 @@
       "posted_at": "2026-12-19T03:31:24+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-31T21:26:13+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/microsoft-cloud-infrastructure-architect-zurich-240408)"
@@ -10787,7 +10787,7 @@
       "posted_at": "2026-12-18T12:31:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-31T21:26:13+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-25128)"
@@ -11899,7 +11899,7 @@
       "posted_at": "2026-12-18T12:31:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-31T21:26:13+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/cloud-and-platform-engineer-zurich-261365)"
@@ -11993,7 +11993,7 @@
       "posted_at": "2026-12-18T12:31:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-31T21:26:13+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-infrastructure-engineer-bern-122345)"
@@ -24466,7 +24466,7 @@
       "posted_at": "2026-12-01T17:01:37+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2027-01-01T18:14:38+00:00",
-      "last_seen_at": "2027-01-01T18:14:42+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/axon/jobs/graduate-site-reliability-engineer?utm_source=api)"
@@ -24797,7 +24797,7 @@
       "posted_at": "2026-11-19T17:02:14+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-31T14:56:11+00:00",
-      "last_seen_at": "2027-01-01T18:14:42+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/makersite/jobs/senior-site-reliability-engineer-sre-m-f-x?utm_source=api)"
@@ -40416,7 +40416,7 @@
       "title": "Experienced Azure DevOps Engineer",
       "company": "Unknown company",
       "location": "Chennai, Coimbatore, Bangalore",
-      "work_mode": "unknown",
+      "work_mode": "remote",
       "experience_text": "Minimum 3 years",
       "exp_min": 3.0,
       "exp_max": null,
@@ -40433,8 +40433,8 @@
       "posting_id": "linkedin:7537473647041519616",
       "posted_at": "2026-12-12T11:09:16+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
-      "updated_at": "2026-12-27T05:34:02+00:00",
-      "last_seen_at": "2026-12-27T05:34:02+00:00",
+      "updated_at": "2027-01-01T23:43:58+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -40454,7 +40454,7 @@
         "missing_skills": [],
         "matched_certifications": [],
         "missing_certifications": [],
-        "explanation": "Skills: Azure, Azure DevOps; title close to 'DevOps Engineer'; 3.5 yrs fits 3+ yrs; in India",
+        "explanation": "Skills: Azure, Azure DevOps; title close to 'DevOps Engineer'; 3.5 yrs fits 3+ yrs; remote",
         "gaps": "full skill list not visible in the indexed post text: open the post to check",
         "breakdown": {
           "title": 0.95,
@@ -40462,7 +40462,7 @@
           "cloud": 1.0,
           "experience": 1.0,
           "seniority": 0.8,
-          "location": 0.85,
+          "location": 1.0,
           "projects": 0.0,
           "certifications": 0.7
         },
@@ -41130,7 +41130,7 @@
       "posted_at": "2026-12-15T10:55:30+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-23T04:48:16+00:00",
-      "last_seen_at": "2026-12-29T10:04:30+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'share their updated CV' next to priya.gupta@webmobril.com",
@@ -42431,7 +42431,7 @@
       "posted_at": "2026-12-11T22:01:12+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-31T00:06:56+00:00",
-      "last_seen_at": "2027-01-01T09:49:07+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'share resume' next to jeet@iconma.com",
@@ -52388,7 +52388,7 @@
       "posted_at": "2026-12-22T18:31:32+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-31T14:56:11+00:00",
-      "last_seen_at": "2027-01-01T18:14:39+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-cloud-developer-bonn-371389)"
@@ -52483,7 +52483,7 @@
       "posted_at": "2026-12-22T18:31:32+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-31T14:56:11+00:00",
-      "last_seen_at": "2027-01-01T18:14:45+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-486301)"
@@ -52576,7 +52576,7 @@
       "posted_at": "2026-12-22T18:31:32+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-31T14:56:11+00:00",
-      "last_seen_at": "2027-01-01T18:14:39+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-218839)"
@@ -57279,7 +57279,7 @@
       "posted_at": "2026-12-23T12:31:53+00:00",
       "discovered_at": "2026-12-23T17:54:51+00:00",
       "updated_at": "2027-01-01T02:11:20+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-devsecops-engineer-nurnberg-mittelfranken-8560)"
@@ -57393,7 +57393,7 @@
       "posted_at": "2026-12-23T12:31:53+00:00",
       "discovered_at": "2026-12-23T17:54:51+00:00",
       "updated_at": "2027-01-01T02:11:20+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-385201)"
@@ -57501,7 +57501,7 @@
       "posted_at": "2026-12-23T12:31:53+00:00",
       "discovered_at": "2026-12-23T17:54:51+00:00",
       "updated_at": "2027-01-01T02:11:20+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-376347)"
@@ -63475,7 +63475,7 @@
       "posted_at": "2026-12-24T01:56:56+00:00",
       "discovered_at": "2026-12-24T05:02:53+00:00",
       "updated_at": "2027-01-01T02:11:20+00:00",
-      "last_seen_at": "2027-01-01T18:14:39+00:00",
+      "last_seen_at": "2027-01-01T23:44:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://jobicy.com/jobs/171003-sr-lead-of-platform-engineering-data-intelligence-platform)"
@@ -74764,7 +74764,7 @@
       "posted_at": "2026-12-13T09:59:20+00:00",
       "discovered_at": "2026-12-27T05:34:02+00:00",
       "updated_at": "2026-12-27T05:34:02+00:00",
-      "last_seen_at": "2026-12-29T23:39:54+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -76292,7 +76292,7 @@
       "posted_at": "2026-12-18T19:46:14+00:00",
       "discovered_at": "2026-12-27T05:34:02+00:00",
       "updated_at": "2026-12-30T03:46:11+00:00",
-      "last_seen_at": "2026-12-31T00:06:56+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'Share updated resumes' next to shalini@techinfo.co",
@@ -77243,7 +77243,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "title": "Kubernetes Engineer",
-      "company": "Unknown company",
+      "company": "codehutit.com (from email domain)",
       "location": "Not specified",
       "work_mode": "onsite",
       "experience_text": null,
@@ -77264,20 +77264,30 @@
       "posting_id": "linkedin:7533990309039575040",
       "posted_at": "2026-12-02T20:27:44+00:00",
       "discovered_at": "2026-12-27T05:34:02+00:00",
-      "updated_at": "2026-12-28T19:02:10+00:00",
-      "last_seen_at": "2027-01-01T02:11:20+00:00",
-      "classification": "NO_EMAIL_FOUND",
+      "updated_at": "2027-01-01T23:43:58+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
-        "no email address in the posting"
+        "explicit instruction 'send your updated resume' next to ganesh@codehutit.com",
+        "verified from search-engine indexed text of the public post"
       ],
-      "recruiter_email": null,
-      "all_emails": [],
-      "application_instructions": null,
-      "evidence": {},
+      "recruiter_email": "ganesh@codehutit.com",
+      "all_emails": [
+        "ganesh@codehutit.com"
+      ],
+      "application_instructions": "If you're interested or know someone who is, please send your updated resume to ganesh@codehutit.com.",
+      "evidence": {
+        "excerpt": "If you're interested or know someone who is, please send your updated resume to ganesh@codehutit.com.",
+        "source_url": "https://www.linkedin.com/posts/ganesh-chitme-2a22b0257_hiring-kuberneteslinuxplatform-operations-activity-7533990309039575040-nWLc",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "send your updated resume",
+        "email": "ganesh@codehutit.com",
+        "obfuscated": false
+      },
       "match": {
         "score": 65,
         "category": "Moderate Match",
-        "primary": false,
+        "primary": true,
         "matched_skills": [
           "Kubernetes",
           "Linux"
@@ -77301,16 +77311,14 @@
         },
         "caps_applied": [],
         "closest_target_role": "Kubernetes Engineer",
-        "filter_reasons": [
-          "classification NO_EMAIL_FOUND",
-          "no verified recruiter email",
-          "no saved evidence sentence"
-        ],
+        "filter_reasons": [],
         "apply_link": false
       },
       "fingerprints": {
         "url": "7faa8cad4aac670c749ca9899f52fc61e68f7ca6",
         "posting_id": "e5afcc0a2e947d94c826fd477a304a18bcc1bbdc",
+        "company_title_email": "a1f6f479adf5113fa3b08dcf8ac4b2ea098cfebb",
+        "company_title": "c8c3b6ace280eb77c8cd88661e55f8184cbcfeaa",
         "description": "61056d71f4348d330e3d65909db7f89dce620ab1"
       },
       "sources_seen": [
@@ -77319,7 +77327,10 @@
       "urls_seen": [
         "https://www.linkedin.com/posts/ganesh-chitme-2a22b0257_hiring-kuberneteslinuxplatform-operations-activity-7533990309039575040-nWLc"
       ],
-      "notification": {},
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2027-01-01T23:44:07+00:00"
+      },
       "evidence_type": "search_snippet",
       "engagement": "job",
       "contact": {}
@@ -78616,7 +78627,7 @@
       "posted_at": "2026-12-03T14:42:40+00:00",
       "discovered_at": "2026-12-27T05:34:02+00:00",
       "updated_at": "2026-12-29T18:03:26+00:00",
-      "last_seen_at": "2026-12-29T18:03:26+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'drop your resume' next to akhil.pogaku@sysintelli.com",
@@ -78796,8 +78807,8 @@
       "posting_id": "linkedin:7537513858140254208",
       "posted_at": "2026-12-12T13:49:04+00:00",
       "discovered_at": "2026-12-27T05:34:02+00:00",
-      "updated_at": "2026-12-27T05:34:02+00:00",
-      "last_seen_at": "2026-12-27T05:34:02+00:00",
+      "updated_at": "2027-01-01T23:44:03+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -101753,7 +101764,7 @@
       "posted_at": "2026-12-27T21:55:37+00:00",
       "discovered_at": "2026-12-28T01:07:54+00:00",
       "updated_at": "2026-12-28T01:07:54+00:00",
-      "last_seen_at": "2027-01-01T18:14:39+00:00",
+      "last_seen_at": "2027-01-01T23:44:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/gardacp/infrastructure-engineer-geneva-geneva-251511)"
@@ -102853,7 +102864,7 @@
       "posted_at": "2026-12-17T09:25:27+00:00",
       "discovered_at": "2026-12-28T14:10:26+00:00",
       "updated_at": "2026-12-28T14:10:26+00:00",
-      "last_seen_at": "2026-12-28T14:10:26+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -105074,7 +105085,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "title": "Kubernetes Engineer",
-      "company": "Unknown company",
+      "company": "northern-base.com (from email domain)",
       "location": "Remote",
       "work_mode": "remote",
       "experience_text": "8+ years",
@@ -105093,16 +105104,26 @@
       "posting_id": "linkedin:7534620525118218240",
       "posted_at": "2026-12-04T14:11:59+00:00",
       "discovered_at": "2026-12-28T19:02:10+00:00",
-      "updated_at": "2026-12-28T19:02:10+00:00",
-      "last_seen_at": "2026-12-28T19:02:10+00:00",
-      "classification": "NO_EMAIL_FOUND",
+      "updated_at": "2027-01-01T23:43:58+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
-        "no email address in the posting"
+        "explicit instruction 'Send your resume' next to parishkesh@northern-base.com",
+        "verified from search-engine indexed text of the public post"
       ],
-      "recruiter_email": null,
-      "all_emails": [],
-      "application_instructions": null,
-      "evidence": {},
+      "recruiter_email": "parishkesh@northern-base.com",
+      "all_emails": [
+        "parishkesh@northern-base.com"
+      ],
+      "application_instructions": "Send your resume: parishkesh@northern-base.com Looking for ...",
+      "evidence": {
+        "excerpt": "Send your resume: parishkesh@northern-base.com Looking for ...",
+        "source_url": "https://www.linkedin.com/posts/harsha-reddy-7b34a0167_kubernetes-iac-aws-activity-7534620525118218240-eIzt",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "Send your resume",
+        "email": "parishkesh@northern-base.com",
+        "obfuscated": false
+      },
       "match": {
         "score": 59,
         "category": "Reject",
@@ -105132,9 +105153,6 @@
         ],
         "closest_target_role": "Kubernetes Engineer",
         "filter_reasons": [
-          "classification NO_EMAIL_FOUND",
-          "no verified recruiter email",
-          "no saved evidence sentence",
           "match score 59 < 60"
         ],
         "apply_link": false
@@ -105142,6 +105160,8 @@
       "fingerprints": {
         "url": "648d6d8e592d368ca4ecedc8bd33ed38c2a198c4",
         "posting_id": "fdb2630e85e795549841a44e2786488348cb857b",
+        "company_title_email": "9622255115a16901521c47d0320d857b786348f1",
+        "company_title": "36987bc6958ef1d12c30305d82105aea4a289635",
         "description": "a7569f4be00192e5aeba7b04e16d9a583d8fcaa9"
       },
       "sources_seen": [
@@ -105604,7 +105624,7 @@
       "posted_at": "2026-12-28T14:00:43+00:00",
       "discovered_at": "2026-12-28T19:02:11+00:00",
       "updated_at": "2026-12-28T19:02:11+00:00",
-      "last_seen_at": "2027-01-01T18:14:39+00:00",
+      "last_seen_at": "2027-01-01T23:44:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/synovolt-ag/automation-engineer-sps-programmierer-thun-177316)"
@@ -106968,8 +106988,8 @@
       "posting_id": "linkedin:7539245582414938112",
       "posted_at": "2026-12-17T08:30:19+00:00",
       "discovered_at": "2026-12-29T02:25:52+00:00",
-      "updated_at": "2026-12-30T11:21:59+00:00",
-      "last_seen_at": "2026-12-30T11:21:24+00:00",
+      "updated_at": "2027-01-01T23:44:05+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -109583,7 +109603,7 @@
       "posted_at": "2026-12-15T19:32:20+00:00",
       "discovered_at": "2026-12-29T10:04:30+00:00",
       "updated_at": "2026-12-31T14:56:11+00:00",
-      "last_seen_at": "2026-12-31T14:56:11+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'Send your resume' next to harish@agentsphereinc.com",
@@ -111591,7 +111611,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "title": "DevOps Engineer",
-      "company": "Unknown company",
+      "company": "$48/hr on C2C ⚡ Duration: 1 Year. Rate: $38/hr on W2 ...",
       "location": "United States",
       "work_mode": "remote",
       "experience_text": "2–5 Years",
@@ -111614,8 +111634,8 @@
       "posting_id": "linkedin:7539358086663254017",
       "posted_at": "2026-12-17T15:57:22+00:00",
       "discovered_at": "2026-12-29T11:52:32+00:00",
-      "updated_at": "2026-12-29T11:52:32+00:00",
-      "last_seen_at": "2026-12-29T11:52:32+00:00",
+      "updated_at": "2027-01-01T23:43:58+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -111666,6 +111686,7 @@
       "fingerprints": {
         "url": "ea8d81095fce50bc3d690d9078098c84fe785641",
         "posting_id": "43044b982cca72ff3aa599e1ef96fdaedec1d5aa",
+        "company_title": "3edf505d7c1953cb205d5ff865809d4c8d7d3241",
         "description": "46ff64ee0cb43bc62f34730f51ba86d92ae9fbc7"
       },
       "sources_seen": [
@@ -112227,8 +112248,8 @@
       "posting_id": "linkedin:7539740954568699904",
       "posted_at": "2026-12-18T17:18:45+00:00",
       "discovered_at": "2026-12-29T11:52:32+00:00",
-      "updated_at": "2026-12-29T11:52:32+00:00",
-      "last_seen_at": "2026-12-29T11:52:32+00:00",
+      "updated_at": "2027-01-01T23:44:05+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -124004,7 +124025,7 @@
       "posted_at": "2026-12-30T15:55:22+00:00",
       "discovered_at": "2026-12-30T18:44:33+00:00",
       "updated_at": "2026-12-30T18:44:33+00:00",
-      "last_seen_at": "2027-01-01T18:14:39+00:00",
+      "last_seen_at": "2027-01-01T23:44:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/datadog/senior-ai-research-engineer-llm-training-inference-infrastructure-paris-112880)"
@@ -126188,7 +126209,7 @@
       "posted_at": "2026-12-30T18:40:16+00:00",
       "discovered_at": "2026-12-31T00:06:57+00:00",
       "updated_at": "2026-12-31T00:06:57+00:00",
-      "last_seen_at": "2027-01-01T18:14:39+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/stream/staff-software-engineer-infrastructure-amsterdam-172123)"
@@ -128651,7 +128672,7 @@
       "posted_at": "2026-12-31T03:55:17+00:00",
       "discovered_at": "2026-12-31T06:24:37+00:00",
       "updated_at": "2026-12-31T06:24:37+00:00",
-      "last_seen_at": "2027-01-01T18:14:39+00:00",
+      "last_seen_at": "2027-01-01T23:44:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/mirakllabs/senior-data-platform-engineer-cdi-bordeaux-87498)"
@@ -128768,7 +128789,7 @@
       "posted_at": "2026-12-31T03:55:17+00:00",
       "discovered_at": "2026-12-31T06:24:37+00:00",
       "updated_at": "2026-12-31T06:24:37+00:00",
-      "last_seen_at": "2027-01-01T18:14:39+00:00",
+      "last_seen_at": "2027-01-01T23:44:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/mirakllabs/data-platform-engineer-paris-289436)"
@@ -128880,7 +128901,7 @@
       "posted_at": "2026-12-31T03:07:19+00:00",
       "discovered_at": "2026-12-31T06:24:37+00:00",
       "updated_at": "2026-12-31T06:24:37+00:00",
-      "last_seen_at": "2027-01-01T18:14:39+00:00",
+      "last_seen_at": "2027-01-01T23:44:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/veepee/site-reliability-engineer-data-platform-paris-380009)"
@@ -130910,7 +130931,7 @@
       "posted_at": "2026-12-31T12:30:57+00:00",
       "discovered_at": "2026-12-31T14:56:11+00:00",
       "updated_at": "2026-12-31T14:56:11+00:00",
-      "last_seen_at": "2027-01-01T18:14:39+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/senior-it-systemadministrator-m365-azure-berlin-311993)"
@@ -130996,7 +131017,7 @@
       "posted_at": "2026-12-31T09:40:13+00:00",
       "discovered_at": "2026-12-31T14:56:11+00:00",
       "updated_at": "2026-12-31T14:56:11+00:00",
-      "last_seen_at": "2027-01-01T18:14:39+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/n8n/staff-platform-engineer-agentic-engineering-germany-262082)"
@@ -131090,7 +131111,7 @@
       "posted_at": "2026-12-31T09:27:11+00:00",
       "discovered_at": "2026-12-31T14:56:11+00:00",
       "updated_at": "2026-12-31T14:56:11+00:00",
-      "last_seen_at": "2027-01-01T18:14:39+00:00",
+      "last_seen_at": "2027-01-01T23:44:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/jobgether/cloud-ai-data-engineer-databricks-remote-deutschlandweit-germany-487833)"
@@ -131183,7 +131204,7 @@
       "posted_at": "2026-12-31T09:27:11+00:00",
       "discovered_at": "2026-12-31T14:56:11+00:00",
       "updated_at": "2026-12-31T14:56:11+00:00",
-      "last_seen_at": "2027-01-01T18:14:39+00:00",
+      "last_seen_at": "2027-01-01T23:44:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/hypersonica/senior-power-systems-engineer-munich-58024)"
@@ -131536,7 +131557,7 @@
       "posted_at": "2026-12-31T12:40:17+00:00",
       "discovered_at": "2026-12-31T14:56:11+00:00",
       "updated_at": "2026-12-31T14:56:11+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/genesis/embedded-linux-engineer-yocto-specialist-paris-371539)"
@@ -131623,7 +131644,7 @@
       "posted_at": "2026-12-31T09:27:09+00:00",
       "discovered_at": "2026-12-31T14:56:11+00:00",
       "updated_at": "2026-12-31T14:56:11+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/diabolocom/head-of-infrastructure-paris-367134)"
@@ -131710,7 +131731,7 @@
       "posted_at": "2026-12-31T06:31:51+00:00",
       "discovered_at": "2026-12-31T14:56:11+00:00",
       "updated_at": "2026-12-31T14:56:11+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-beheerder-devops-assen-311846)"
@@ -131801,7 +131822,7 @@
       "posted_at": "2026-12-31T06:31:51+00:00",
       "discovered_at": "2026-12-31T14:56:11+00:00",
       "updated_at": "2026-12-31T14:56:11+00:00",
-      "last_seen_at": "2027-01-01T18:14:39+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-platform-engineer-den-haag-258689)"
@@ -134406,7 +134427,7 @@
       "posted_at": "2026-12-31T19:00:45+00:00",
       "discovered_at": "2026-12-31T21:26:12+00:00",
       "updated_at": "2026-12-31T21:26:12+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/nxtgen-athlete-gmbh/ki-entwickler-automation-engineer-frankfurt-am-main-440681)"
@@ -134490,7 +134511,7 @@
       "posted_at": "2026-12-31T18:55:28+00:00",
       "discovered_at": "2026-12-31T21:26:12+00:00",
       "updated_at": "2026-12-31T21:26:12+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/smartlyio/senior-machine-learning-engineer-ai-platform-berlin-berlin-50419)"
@@ -134589,7 +134610,7 @@
       "posted_at": "2026-12-31T18:40:13+00:00",
       "discovered_at": "2026-12-31T21:26:12+00:00",
       "updated_at": "2026-12-31T21:26:12+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/doctolib/staff-site-reliability-engineer-berlin-404083)"
@@ -134694,7 +134715,7 @@
       "posted_at": "2026-12-31T18:55:34+00:00",
       "discovered_at": "2026-12-31T21:26:12+00:00",
       "updated_at": "2026-12-31T21:26:12+00:00",
-      "last_seen_at": "2027-01-01T18:14:39+00:00",
+      "last_seen_at": "2027-01-01T23:44:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/firmus/senior-platform-security-engineer-sydney-australia-67574)"
@@ -134785,7 +134806,7 @@
       "posted_at": "2026-12-31T18:55:34+00:00",
       "discovered_at": "2026-12-31T21:26:12+00:00",
       "updated_at": "2026-12-31T21:26:12+00:00",
-      "last_seen_at": "2027-01-01T18:14:39+00:00",
+      "last_seen_at": "2027-01-01T23:44:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/firmus/senior-platform-reliability-engineer-fabric-interconnection-sydney-australia-55337)"
@@ -134868,7 +134889,7 @@
       "posted_at": "2026-12-31T18:55:34+00:00",
       "discovered_at": "2026-12-31T21:26:12+00:00",
       "updated_at": "2026-12-31T21:26:12+00:00",
-      "last_seen_at": "2027-01-01T18:14:39+00:00",
+      "last_seen_at": "2027-01-01T23:44:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/privateequityinsights/marketing-automation-engineer-london-25533)"
@@ -135108,7 +135129,7 @@
       "posted_at": "2026-12-31T18:55:38+00:00",
       "discovered_at": "2026-12-31T21:26:13+00:00",
       "updated_at": "2026-12-31T21:26:13+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/junior-data-scientist-downstream-demand-forecast-value-chain/operation-leader-data-ai-platform-paris-paris-villeneuve-dascq-nord-107521)"
@@ -135204,7 +135225,7 @@
       "posted_at": "2026-12-31T18:40:13+00:00",
       "discovered_at": "2026-12-31T21:26:13+00:00",
       "updated_at": "2026-12-31T21:26:13+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/doctolib/senior-agents-platform-engineer-levallois-perret-295335)"
@@ -135592,7 +135613,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "title": "Kubernetes Engineer",
-      "company": "Unknown company",
+      "company": "talentemail.com (from email domain)",
       "location": "Not specified",
       "work_mode": "onsite",
       "experience_text": null,
@@ -135610,16 +135631,26 @@
       "posting_id": "linkedin:7540864678365839360",
       "posted_at": "2026-12-21T19:44:01+00:00",
       "discovered_at": "2027-01-01T02:11:20+00:00",
-      "updated_at": "2027-01-01T02:11:20+00:00",
-      "last_seen_at": "2027-01-01T02:11:20+00:00",
-      "classification": "NO_EMAIL_FOUND",
+      "updated_at": "2027-01-01T23:43:58+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
-        "no email address in the posting"
+        "explicit instruction 'share their resumes' next to amit.suryawanshi@talentemail.com",
+        "verified from search-engine indexed text of the public post"
       ],
-      "recruiter_email": null,
-      "all_emails": [],
-      "application_instructions": null,
-      "evidence": {},
+      "recruiter_email": "amit.suryawanshi@talentemail.com",
+      "all_emails": [
+        "amit.suryawanshi@talentemail.com"
+      ],
+      "application_instructions": "#ArgoCD, Flux Helm Charts, Interested candidates can share their resumes at: amit.suryawanshi@talentemail.com ・ tools: ArgoCD, Flux.",
+      "evidence": {
+        "excerpt": "#ArgoCD, Flux Helm Charts, Interested candidates can share their resumes at: amit.suryawanshi@talentemail.com ・ tools: ArgoCD, Flux.",
+        "source_url": "https://www.linkedin.com/posts/amit-suryawanshi-032337271_portland-oregon-onsite-activity-7540864678365839360-Ko7R",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "share their resumes",
+        "email": "amit.suryawanshi@talentemail.com",
+        "obfuscated": false
+      },
       "match": {
         "score": 59,
         "category": "Reject",
@@ -135647,9 +135678,6 @@
         ],
         "closest_target_role": "Kubernetes Engineer",
         "filter_reasons": [
-          "classification NO_EMAIL_FOUND",
-          "no verified recruiter email",
-          "no saved evidence sentence",
           "match score 59 < 60"
         ],
         "apply_link": false
@@ -135657,6 +135685,8 @@
       "fingerprints": {
         "url": "6eeca905296243573f9309e4920f6a919a51d486",
         "posting_id": "5ce1210dcbbf2fd5b2d27ce3cf1d8f795eefd54e",
+        "company_title_email": "c3bd0b86983f9ef4d37013114f2f7c48b0dd7e09",
+        "company_title": "73d5366079e6866ec5996c47f0b9f64690afc13f",
         "description": "32688b170f5b8599ed96d5db50a96c337a912c9c"
       },
       "sources_seen": [
@@ -137176,7 +137206,7 @@
       "posted_at": "2027-01-01T00:09:35+00:00",
       "discovered_at": "2027-01-01T02:11:20+00:00",
       "updated_at": "2027-01-01T02:11:20+00:00",
-      "last_seen_at": "2027-01-01T09:49:08+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/emma-the-sleep-company/senior-it-systems-engineer-frankfurt-243120)"
@@ -137247,7 +137277,7 @@
       "exp_max": null,
       "skills": [],
       "certifications": [],
-      "description": "Junior AI Automation Engineer (m/w/d) Vollzeit oder Teilzeit\nÜber uns\n\nWir bei VanSprint sind ein E-Commerce-Unternehmen, das sich auf E-Bikes spezialisiert hat. Wir verbinden unsere Leidenschaft für Fahrräder mit E-Commerce, sowohl in unserem Ladengeschäft in Darmstadt als auch deutschlandweit über unseren Onlineshop.\n\nUm unsere Abläufe einfacher und schneller zu machen, bauen wir den Bereich KI und Automatisierung aus.\n\nDeine Rolle\n\nDu unterstützt uns dabei, wiederkehrende Aufgaben mit KI und Automatisierung zu vereinfachen. Du startest mit kleineren Projekten, lernst Schritt für Schritt dazu und übernimmst nach und nach mehr Verantwortung.\n\nDie Stelle eignet sich für den Berufseinstieg und auch neben dem Studium: Du kannst in Vollzeit oder Teilzeit arbeiten. Deine Arbeitszeiten stimmen wir mit Deinem Stundenplan ab.\n\nDeine Aufgaben\n\nMitarbeit beim Aufbau KI-gestützter Workflows, z. B. für Kundenservice, Produktdaten oder Auftragsabwicklung\n\nUmsetzung kleinerer Automatisierungen mit Tools wie n8n, Make oder Zapier\n\nTesten von KI-Tools und Prompts für unseren Arbeitsalltag\n\nUnterstützung bei der Anbindung von Onlineshop und internen Systemen über APIs\n\nÜberprüfung der Ergebnisse, Fehlersuche und Dokumentation\n\nDas bringst Du mit\n\nLaufendes oder abgeschlossenes Studium bzw. Ausbildung im IT-Bereich, z. B. Informatik oder Wirtschaftsinformatik, oder vergleichbare Kenntnisse\n\nInteresse an KI und Automatisierung und erste Erfahrungen mit KI-Tools wie ChatGPT oder Claude\n\nTechnisches Grundverständnis\n\nLernbereitschaft und eine sorgfältige Arbeitsweise\n\nGute Deutsch- oder Englischkenntnisse\n\nVon Vorteil, aber kein Muss: erste eigene Projekte, Programmierkenntnisse oder Erfahrung mit APIs\n\nBerufserfahrung ist nicht erforderlich. Projekte aus Studium, Ausbildung oder Freizeit zählen für uns genauso.\n\nWas wir Dir bieten\n\n30 Urlaubstage pro Jahr bei Vollzeit, in Teilzeit anteilig\n\nVollzeit oder Teilzeit, auch neben dem Studium\n\nDeutschlandticket als Jobticket oder monatlicher Tankgutschein im Wert von 50 €\n\nBetriebliche Altersvorsorge\n\nBonuszahlungen zusätzlich zum Jahresgehalt\n\nAufstiegsmöglichkeiten und fachliche Weiterentwicklung\n\nLeihfahrrad und attraktive Mitarbeiterrabatte\n\nKaffee, Getränke und Snacks sowie regelmäßige Team-Events\n\nFlache Hierarchien und kurze Entscheidungswege\n\nDie Gehaltsangabe bezieht sich auf Vollzeit (40 Stunden pro Woche). In Teilzeit gilt sie anteilig.\n\nKlingt gut?\n\nDann bewirb Dich jetzt mit Deinem Lebenslauf. Wir freuen uns auf Bewerbungen aller Menschen, unabhängig von Geschlecht, Herkunft, Religion, Behinderung, Alter oder sexueller Identität.\n\nFind more English Speaking Jobs in Germany on Arbeitnow",
+      "description": "Junior AI Automation Engineer (m/w/d) Vollzeit oder Teilzeit\nDein Einstieg in KI und Automatisierung, mit bis zu 4.000 € Bonus pro Jahr zusätzlich zum Gehalt. \n\nDu probierst gern neue KI-Tools aus und willst daraus etwas bauen, das wirklich genutzt wird? Bei uns startest Du mit kleineren Projekten, lernst Schritt für Schritt dazu und übernimmst nach und nach mehr Verantwortung. Berufserfahrung brauchst Du nicht.\n\nDu kannst in Vollzeit oder Teilzeit arbeiten, auch neben dem Studium. Deine Arbeitszeiten stimmen wir mit Deinem Stundenplan ab.\n\nDeine Aufgaben\n\nKI-gestützte Workflows mit aufbauen, z. B. für Kundenservice, Produktdaten oder Auftragsabwicklung\n\nKleinere Automatisierungen mit Tools wie n8n, Make oder Zapier umsetzen\n\nKI-Tools und Prompts für unseren Arbeitsalltag testen\n\nOnlineshop und interne Systeme über APIs verbinden, mit Unterstützung aus dem Team\n\nErgebnisse prüfen, Fehler finden und Lösungen dokumentieren\n\nDas bringst Du mit\n\nEin laufendes oder abgeschlossenes Studium bzw. eine Ausbildung im IT-Bereich oder vergleichbare Kenntnisse\n\nInteresse an KI und erste Erfahrungen mit Tools wie ChatGPT oder Claude\n\nTechnisches Grundverständnis, Lernbereitschaft und Sorgfalt\n\nGute Deutsch- oder Englischkenntnisse\n\nEigene Projekte, Programmierkenntnisse oder Erfahrung mit APIs sind ein Plus, aber kein Muss. Projekte aus Studium, Ausbildung oder Freizeit zählen für uns genauso wie Berufserfahrung.\n\nDein Bonus\n\nDu bekommst 10 % des Nutzens, den Deine Automatisierungen im ersten Jahr nachweislich bringen, bis zu 4.000 € pro Jahr (in Teilzeit anteilig). Dazu zählen zum Beispiel eingesparte Arbeitszeit, geringere Kosten, weniger Fehler und mehr Umsatz. Bei gemeinsamen Projekten zählt Dein Anteil.\n\nBeispiel: Spart Deine Automatisierung 20.000 € im Jahr, bekommst Du in Vollzeit 2.000 € Bonus.\n\nWie wir den Nutzen messen, legen wir vorab gemeinsam mit Dir fest.\n\nWas wir Dir außerdem bieten\n\n30 Urlaubstage pro Jahr bei Vollzeit, in Teilzeit anteilig\n\nDeutschlandticket als Jobticket oder monatlicher Tankgutschein im Wert von 50 €\n\nBetriebliche Altersvorsorge\n\nAufstiegsmöglichkeiten und fachliche Weiterentwicklung\n\nLeihfahrrad und attraktive Mitarbeiterrabatte\n\nKaffee, Getränke und Snacks sowie regelmäßige Team-Events\n\nFlache Hierarchien und kurze Entscheidungswege\n\nDie Gehaltsangabe bezieht sich auf Vollzeit (40 Stunden pro Woche). In Teilzeit gilt sie anteilig.\n\nÜber uns\n\nVanSprint ist ein E-Commerce-Unternehmen, das sich auf E-Bikes spezialisiert hat. Wir verkaufen in unserem Ladengeschäft in Darmstadt und über unseren Onlineshop in ganz Deutschland.\n\nKlingt gut?\n\nDann bewirb Dich jetzt, Dein Lebenslauf genügt. Wir freuen uns auf Bewerbungen aller Menschen, unabhängig von Geschlecht, Herkunft, Religion, Behinderung, Alter oder sexueller Identität.\n\nFind Jobs in Germany on Arbeitnow",
       "original_url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/junior-ai-automation-engineer-vollzeit-oder-teilzeit-darmstadt-158249",
       "linkedin_url": null,
       "career_url": null,
@@ -137255,8 +137285,8 @@
       "posting_id": "arbeitnow:junior-ai-automation-engineer-vollzeit-oder-teilzeit-darmstadt-158249",
       "posted_at": "2026-12-31T23:30:34+00:00",
       "discovered_at": "2027-01-01T02:11:20+00:00",
-      "updated_at": "2027-01-01T02:11:20+00:00",
-      "last_seen_at": "2027-01-01T09:49:08+00:00",
+      "updated_at": "2027-01-01T23:43:59+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/junior-ai-automation-engineer-vollzeit-oder-teilzeit-darmstadt-158249)"
@@ -137323,12 +137353,9 @@
       "experience_text": null,
       "exp_min": null,
       "exp_max": null,
-      "skills": [
-        "Observability",
-        "Python"
-      ],
+      "skills": [],
       "certifications": [],
-      "description": "AI Automation Engineer (m/w/d)\nÜber uns\n\nWir bei VanSprint sind ein Einzelhändler, der sich auf E-Bikes spezialisiert hat. Wir verbinden unsere Leidenschaft für Fahrräder mit E-Commerce, sowohl in unserem Ladengeschäft in Darmstadt als auch deutschlandweit über unseren Onlineshop.\n\nUm unsere Abläufe einfacher und schneller zu machen, suchen wir Verstärkung im Bereich KI und Automatisierung.\n\nDeine Rolle\n\nDu findest heraus, wo Automatisierung und KI unserem Team wirklich Arbeit abnehmen, und setzt die passenden Lösungen um. Dabei begleitest Du Deine Projekte von der ersten Idee bis zum laufenden Betrieb.\n\nDeine Aufgaben\n\nAnalyse interner Abläufe und Auswahl sinnvoller Automatisierungen\n\nEntwicklung und Betrieb KI-gestützter Workflows, z. B. für Kundenservice, Produktdaten oder Auftragsabwicklung\n\nIntegration von KI-Modellen und KI-Tools in unsere täglichen Arbeitsabläufe\n\nAnbindung von Onlineshop, internen Systemen und externen Diensten über APIs\n\nQualitätskontrolle, Monitoring und laufende Verbesserung der Automatisierungen\n\nBerücksichtigung von Datenschutz und Informationssicherheit\n\nDokumentation und Schulung des Teams im Umgang mit den Lösungen\n\nDas bringst Du mit\n\nPraktische Erfahrung in der Automatisierung von Prozessen oder in der Softwareentwicklung\n\nGute Kenntnisse in Python oder JavaScript\n\nErfahrung mit APIs, Webhooks und Datenbanken\n\nErfahrung mit großen Sprachmodellen (LLMs) und Prompting, z. B. über die APIs von OpenAI oder Anthropic\n\nKenntnisse in Automatisierungstools wie n8n, Make oder Zapier\n\nAnalytische, selbstständige und lösungsorientierte Arbeitsweise\n\nFähigkeit, technische Themen verständlich zu erklären\n\nGute Deutsch- oder Englischkenntnisse\n\nVon Vorteil: Erfahrung im E-Commerce, mit KI-Agenten oder RAG-Systemen\n\nDu erfüllst nicht jeden Punkt? Wenn Du die Kernaufgaben beherrschst, freuen wir uns trotzdem auf Deine Bewerbung.\n\nWas wir Dir bieten\n\n30 Urlaubstage pro Jahr\n\nDeutschlandticket als Jobticket oder monatlicher Tankgutschein im Wert von 50 €\n\nBetriebliche Altersvorsorge\n\nBonuszahlungen zusätzlich zum Jahresgehalt\n\nAufstiegsmöglichkeiten und fachliche Weiterentwicklung\n\nLeihfahrrad und attraktive Mitarbeiterrabatte\n\nKaffee, Getränke und Snacks sowie regelmäßige Team-Events\n\nFlache Hierarchien und kurze Entscheidungswege\n\nKlingt gut?\n\nDann bewirb Dich jetzt mit Deinem Lebenslauf. Wir freuen uns auf Bewerbungen aller Menschen, unabhängig von Geschlecht, Herkunft, Religion, Behinderung, Alter oder sexueller Identität.\n\nFind Jobs in Germany on Arbeitnow",
+      "description": "AI Automation Engineer (m/w/d)\nDeine Automatisierungen wirken, und Du profitierst davon: bis zu 7.000 € Bonus pro Jahr zusätzlich zum Gehalt. \n\nDu willst KI nicht nur ausprobieren, sondern im echten Betrieb einsetzen? Bei uns findest Du heraus, wo Automatisierung dem Team wirklich Arbeit abnimmt, baust die passende Lösung und siehst direkt, was sie bewirkt.\n\nDeine Aufgaben\n\nAbläufe im Unternehmen analysieren und entscheiden, wo sich Automatisierung lohnt\n\nKI-gestützte Workflows entwickeln und betreiben, z. B. für Kundenservice, Produktdaten oder Auftragsabwicklung\n\nKI-Modelle und KI-Tools in unseren Arbeitsalltag integrieren\n\nOnlineshop, interne Systeme und externe Dienste über APIs verbinden\n\nErgebnisse überwachen, verbessern und dabei Datenschutz und Sicherheit im Blick behalten\n\nDas Team im Umgang mit Deinen Lösungen schulen\n\nDas bringst Du mit\n\nPraktische Erfahrung mit Automatisierung oder Softwareentwicklung\n\nErfahrung mit APIs, Webhooks und Datenbanken\n\nErfahrung mit großen Sprachmodellen und Prompting, z. B. über die APIs von OpenAI oder Anthropic\n\nKenntnisse in Tools wie n8n, Make oder Zapier\n\nEine selbstständige Arbeitsweise und die Fähigkeit, Technik verständlich zu erklären\n\nGute Deutsch- oder Englischkenntnisse\n\nVon Vorteil: Erfahrung im E-Commerce, mit KI-Agenten oder RAG-Systemen\n\nDu erfüllst nicht jeden Punkt? Bewirb Dich trotzdem. Wichtiger als ein perfekter Lebenslauf ist uns, dass Du Automatisierungen zum Laufen bringst.\n\nDein Bonus\n\nDu bekommst 10 % des Nutzens, den Deine Automatisierungen im ersten Jahr nachweislich bringen, bis zu 7.000 € pro Jahr. Dazu zählen zum Beispiel eingesparte Arbeitszeit, geringere Kosten, weniger Fehler und mehr Umsatz.\n\nBeispiel: Spart eine Automatisierung 30.000 € im Jahr, bekommst Du 3.000 € Bonus.\n\nWie wir den Nutzen messen, legen wir vorab gemeinsam mit Dir fest.\n\nWas wir Dir außerdem bieten\n\n30 Urlaubstage pro Jahr\n\nDeutschlandticket als Jobticket oder monatlicher Tankgutschein im Wert von 50 €\n\nBetriebliche Altersvorsorge\n\nAufstiegsmöglichkeiten und fachliche Weiterentwicklung\n\nLeihfahrrad und attraktive Mitarbeiterrabatte\n\nKaffee, Getränke und Snacks sowie regelmäßige Team-Events\n\nFlache Hierarchien und kurze Entscheidungswege\n\nÜber uns\n\nVanSprint ist ein E-Commerce-Unternehmen, das sich auf E-Bikes spezialisiert hat. Wir verkaufen in unserem Ladengeschäft in Darmstadt und über unseren Onlineshop in ganz Deutschland.\n\nKlingt gut?\n\nDann bewirb Dich jetzt, Dein Lebenslauf genügt. Wir freuen uns auf Bewerbungen aller Menschen, unabhängig von Geschlecht, Herkunft, Religion, Behinderung, Alter oder sexueller Identität.\n\nFind Jobs in Germany on Arbeitnow",
       "original_url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/ai-automation-engineer-darmstadt-328488",
       "linkedin_url": null,
       "career_url": null,
@@ -137336,8 +137363,8 @@
       "posting_id": "arbeitnow:ai-automation-engineer-darmstadt-328488",
       "posted_at": "2026-12-31T22:30:30+00:00",
       "discovered_at": "2027-01-01T02:11:20+00:00",
-      "updated_at": "2027-01-01T02:11:20+00:00",
-      "last_seen_at": "2027-01-01T09:49:08+00:00",
+      "updated_at": "2027-01-01T23:43:59+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/ai-automation-engineer-darmstadt-328488)"
@@ -137347,21 +137374,18 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 57,
+        "score": 36,
         "category": "Reject",
         "primary": false,
-        "matched_skills": [
-          "Observability",
-          "Python"
-        ],
+        "matched_skills": [],
         "missing_skills": [],
         "matched_certifications": [],
         "missing_certifications": [],
-        "explanation": "Skills: Python; title close to 'Infrastructure Automation Engineer'; experience requirement not stated; onsite outside India",
+        "explanation": "title close to 'Infrastructure Automation Engineer'; experience requirement not stated; onsite outside India",
         "gaps": "",
         "breakdown": {
           "title": 0.61,
-          "skills": 0.708,
+          "skills": 0.0,
           "cloud": 0.5,
           "experience": 0.5,
           "seniority": 0.8,
@@ -137375,7 +137399,7 @@
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
           "no saved evidence sentence",
-          "match score 57 < 60"
+          "match score 36 < 60"
         ],
         "apply_link": false
       },
@@ -137430,7 +137454,7 @@
         "Datadog"
       ],
       "certifications": [],
-      "description": "Senior DevOps Engineer (m/w/d)\nÜber uns\n\nWir bei VanSprint sind ein E-Commerce-Unternehmen, das sich auf E-Bikes spezialisiert hat. Wir verbinden unsere Leidenschaft für Fahrräder mit E-Commerce, sowohl in unserem Ladengeschäft in Darmstadt als auch deutschlandweit über unseren Onlineshop.\n\nDamit neue Funktionen schnell und zuverlässig bei unseren Kunden ankommen, suchen wir Verstärkung im Bereich DevOps.\n\nDeine Rolle\n\nAls Senior DevOps Engineer verantwortest Du unser Deployment-System von der Architektur bis zum laufenden Betrieb. Du triffst technische Entscheidungen zu Tools und Prozessen und gibst Dein Wissen im Team weiter.\n\nDeine Aufgaben\n\nAufbau und Pflege von CI/CD-Pipelines für automatisierte Tests und Releases\n\nVerwaltung unserer Cloud-Infrastruktur mit Infrastructure as Code\n\nEinrichtung von Monitoring und Alarmierung für Onlineshop und interne Anwendungen\n\nSteuerung von Releases einschließlich Rollback-Planung\n\nVerwaltung von Secrets, Zugriffsrechten und Sicherheitsscans\n\nKoordination bei Störungen und nachhaltige Fehlervermeidung\n\nDokumentation der Systeme und Unterstützung des Entwicklungsteams\n\nDas bringst Du mit\n\nMindestens 5 Jahre Berufserfahrung in DevOps, Platform Engineering oder SRE mit Verantwortung für produktive Systeme\n\nNachweisliche Erfahrung im Aufbau von CI/CD-Systemen, z. B. mit GitHub Actions, GitLab CI oder Jenkins, sowie sehr gute Git-Kenntnisse\n\nTiefgehende Kenntnisse in AWS, Azure oder Google Cloud, einschließlich Architektur, Sicherheit und Kostenkontrolle\n\nFundierte Praxis mit Docker, Kubernetes und Terraform oder ähnlichen Tools\n\nSehr gute Skripting-Kenntnisse in Bash, Python oder PowerShell\n\nErfahrung in der Leitung von Störungseinsätzen und klare Kommunikation unter Druck\n\nErfahrung in der fachlichen Anleitung oder im Mentoring von Kollegen (m/w/d)\n\nGute Deutsch- oder Englischkenntnisse\n\nVon Vorteil: Grafana, Prometheus oder Datadog sowie Erfahrung im E-Commerce\n\nDu erfüllst nicht jeden Punkt? Wenn Du die Kernaufgaben beherrschst, freuen wir uns trotzdem auf Deine Bewerbung.\n\nWas wir Dir bieten\n\n30 Urlaubstage pro Jahr\n\nDeutschlandticket als Jobticket oder monatlicher Tankgutschein im Wert von 50 €\n\nBetriebliche Altersvorsorge\n\nBonuszahlungen zusätzlich zum Jahresgehalt\n\nAufstiegsmöglichkeiten und fachliche Weiterentwicklung\n\nLeihfahrrad und attraktive Mitarbeiterrabatte\n\nKaffee, Getränke und Snacks sowie regelmäßige Team-Events\n\nFlache Hierarchien und kurze Entscheidungswege\n\nKlingt gut?\n\nDann bewirb Dich jetzt mit Deinem Lebenslauf. Wir freuen uns auf Bewerbungen aller Menschen, unabhängig von Geschlecht, Herkunft, Religion, Behinderung, Alter oder sexueller Identität.\n\nFind Jobs in Germany on Arbeitnow",
+      "description": "Senior DevOps Engineer & AI Lead (m/w/d)\nZwei Themen, eine Schlüsselrolle: Du verantwortest unser Deployment-System und führst uns beim Thema KI voran.\n\nDu willst nicht nur Tickets abarbeiten, sondern die Technik wirklich prägen? Bei uns entscheidest Du über Tools, Prozesse und den Einsatz von KI. Du sorgst dafür, dass neue Funktionen und KI-Lösungen schnell, sicher und zuverlässig in Betrieb gehen. Und wenn Deine KI-Projekte und Deployments messbar etwas bringen, bekommst Du bis zu 8.000 € Bonus pro Jahr.\n\nDeine Aufgaben als AI Lead\n\nUnsere KI-Strategie entwickeln und entscheiden, welche KI-Projekte sich lohnen\n\nKI-Lösungen vom ersten Test in den stabilen Betrieb bringen\n\nDas Team bei KI und Automatisierung fachlich anleiten\n\nStandards für Qualität, Datenschutz, Sicherheit und Kosten von KI-Lösungen festlegen\n\nDeine Aufgaben im DevOps-Bereich\n\nCI/CD-Pipelines für automatisierte Tests und Releases aufbauen und pflegen\n\nUnsere Cloud-Infrastruktur mit Infrastructure as Code verwalten\n\nMonitoring und Alarmierung für Onlineshop, interne Anwendungen und KI-Lösungen einrichten\n\nReleases steuern und Rollbacks planen\n\nSecrets, Zugriffsrechte und Sicherheitsscans verwalten\n\nDie Behebung von Störungen koordinieren und dafür sorgen, dass sie nicht wieder auftreten\n\nDas bringst Du mit\n\nMindestens 5 Jahre Berufserfahrung in DevOps, Platform Engineering oder SRE mit Verantwortung für produktive Systeme\n\nPraktische Erfahrung mit KI-Lösungen im Betrieb, z. B. mit großen Sprachmodellen, KI-Agenten oder KI-gestützten Workflows\n\nErfahrung im Aufbau von CI/CD-Systemen, z. B. mit GitHub Actions, GitLab CI oder Jenkins, und sehr gute Git-Kenntnisse\n\nTiefgehende Kenntnisse in AWS, Azure oder Google Cloud, einschließlich Architektur, Sicherheit und Kostenkontrolle\n\nPraxis mit Docker, Kubernetes und Terraform oder ähnlichen Tools\n\nSehr gute Skripting-Kenntnisse in Bash, Python oder PowerShell\n\nErfahrung in der fachlichen Anleitung oder im Mentoring und klare Kommunikation, auch unter Druck\n\nGute Deutsch- oder Englischkenntnisse\n\nVon Vorteil: Grafana, Prometheus oder Datadog sowie Erfahrung im E-Commerce\n\nDu erfüllst nicht jeden Punkt? Wenn Du in DevOps zu Hause bist und KI voranbringen willst, bewirb Dich trotzdem.\n\nDein Bonus\n\nDein Bonus belohnt beide Seiten Deiner Rolle: bis zu 8.000 € pro Jahr zusätzlich zum Gehalt, je zur Hälfte für KI-Ergebnisse und für Dein Deployment-System.\n\nKI-Ergebnisse, bis zu 4.000 €: messbarer Nutzen Deiner KI-Projekte, z. B. eingesparte Arbeitszeit, geringere Kosten oder mehr Umsatz\n\nZuverlässigkeit, bis zu 2.000 €: weniger fehlgeschlagene Deployments und schnelle Wiederherstellung bei Störungen\n\nGeschwindigkeit, bis zu 1.000 €: kürzere Zeit vom fertigen Code bis zum Live-Betrieb und häufigere Releases\n\nEffektivität, bis zu 1.000 €: weniger manueller Aufwand für das Team und geringere Cloud-Kosten\n\nAusgangswerte und Ziele legen wir vorab gemeinsam mit Dir fest.\n\nWas wir Dir bieten\n\n30 Urlaubstage pro Jahr\n\nDeutschlandticket als Jobticket oder monatlicher Tankgutschein im Wert von 50 €\n\nBetriebliche Altersvorsorge\n\nAufstiegsmöglichkeiten und fachliche Weiterentwicklung\n\nLeihfahrrad und attraktive Mitarbeiterrabatte\n\nKaffee, Getränke und Snacks sowie regelmäßige Team-Events\n\nFlache Hierarchien und kurze Entscheidungswege\n\nÜber uns\n\nVanSprint ist ein E-Commerce-Unternehmen, das sich auf E-Bikes spezialisiert hat. Wir verkaufen in unserem Ladengeschäft in Darmstadt und über unseren Onlineshop in ganz Deutschland.\n\nKlingt gut?\n\nDann bewirb Dich jetzt, Dein Lebenslauf genügt. Wir freuen uns auf Bewerbungen aller Menschen, unabhängig von Geschlecht, Herkunft, Religion, Behinderung, Alter oder sexueller Identität.\n\nFind Jobs in Germany on Arbeitnow",
       "original_url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/devops-engineer-darmstadt-43152",
       "linkedin_url": null,
       "career_url": null,
@@ -137438,8 +137462,8 @@
       "posting_id": "arbeitnow:devops-engineer-darmstadt-43152",
       "posted_at": "2026-12-31T22:30:30+00:00",
       "discovered_at": "2027-01-01T02:11:20+00:00",
-      "updated_at": "2027-01-01T09:49:08+00:00",
-      "last_seen_at": "2027-01-01T09:49:08+00:00",
+      "updated_at": "2027-01-01T23:43:59+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/devops-engineer-darmstadt-43152)"
@@ -137547,7 +137571,7 @@
       "posted_at": "2026-12-31T21:32:35+00:00",
       "discovered_at": "2027-01-01T02:11:20+00:00",
       "updated_at": "2027-01-01T02:11:20+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/omniit/platform-engineer-open-source-cloud-infrastructure-germany-336080)"
@@ -137643,7 +137667,7 @@
       "posted_at": "2026-12-31T21:55:29+00:00",
       "discovered_at": "2027-01-01T02:11:20+00:00",
       "updated_at": "2027-01-01T02:11:20+00:00",
-      "last_seen_at": "2027-01-01T18:14:39+00:00",
+      "last_seen_at": "2027-01-01T23:44:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/sonyinteractiveentertainmentglobal/senior-manager-service-reliability-software-engineering-london-356896)"
@@ -137730,7 +137754,7 @@
       "posted_at": "2026-12-31T21:40:12+00:00",
       "discovered_at": "2027-01-01T02:11:20+00:00",
       "updated_at": "2027-01-01T02:11:20+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/exa/software-engineer-knowledge-engine-data-infrastructure-zurich-69746)"
@@ -137813,7 +137837,7 @@
       "posted_at": "2027-01-01T00:09:34+00:00",
       "discovered_at": "2027-01-01T02:11:21+00:00",
       "updated_at": "2027-01-01T02:11:21+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/insify/software-engineer-insurance-platform-amsterdam-455)"
@@ -139032,7 +139056,7 @@
       "posted_at": "2027-01-01T06:55:18+00:00",
       "discovered_at": "2027-01-01T09:49:08+00:00",
       "updated_at": "2027-01-01T09:49:08+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/graphcore/principal-cloud-engineer-bristol-446783)"
@@ -139137,7 +139161,7 @@
       "posted_at": "2027-01-01T06:55:16+00:00",
       "discovered_at": "2027-01-01T09:49:08+00:00",
       "updated_at": "2027-01-01T09:49:08+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/ensono/cloud-platform-engineer-aws-london-249623)"
@@ -139243,7 +139267,7 @@
       "posted_at": "2027-01-01T06:40:13+00:00",
       "discovered_at": "2027-01-01T09:49:08+00:00",
       "updated_at": "2027-01-01T09:49:08+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/hiverge/platform-engineer-cambridge-174254)"
@@ -139330,7 +139354,7 @@
       "posted_at": "2027-01-01T06:40:12+00:00",
       "discovered_at": "2027-01-01T09:49:08+00:00",
       "updated_at": "2027-01-01T09:49:08+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/9fin/senior-product-manager-platform-developer-experience-london-39906)"
@@ -139408,7 +139432,7 @@
       "posted_at": "2027-01-01T06:07:32+00:00",
       "discovered_at": "2027-01-01T09:49:08+00:00",
       "updated_at": "2027-01-01T09:49:08+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/loftorbital/rf-systems-engineer-toulouse-occitanie-406148)"
@@ -139486,7 +139510,7 @@
       "posted_at": "2027-01-01T03:08:01+00:00",
       "discovered_at": "2027-01-01T09:49:08+00:00",
       "updated_at": "2027-01-01T09:49:08+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/valiantys/atlassian-senior-consultant-cloud-practice-rotterdam-south-holland-netherlands-395299)"
@@ -141228,7 +141252,7 @@
       "posted_at": "2027-01-01T09:40:11+00:00",
       "discovered_at": "2027-01-01T18:14:38+00:00",
       "updated_at": "2027-01-01T18:14:38+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/0g/remote-product-manager-agent-platform-88618)"
@@ -141316,7 +141340,7 @@
       "posted_at": "2027-01-01T09:40:09+00:00",
       "discovered_at": "2027-01-01T18:14:38+00:00",
       "updated_at": "2027-01-01T18:14:38+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/remote-senior-staff-platform-engineer-rust-us-citizen-366910)"
@@ -141416,7 +141440,7 @@
       "posted_at": "2027-01-01T09:40:09+00:00",
       "discovered_at": "2027-01-01T18:14:38+00:00",
       "updated_at": "2027-01-01T18:14:38+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/remote-senior-staff-platform-engineer-rust-43908)"
@@ -141503,7 +141527,7 @@
       "posted_at": "2027-01-01T15:40:16+00:00",
       "discovered_at": "2027-01-01T18:14:38+00:00",
       "updated_at": "2027-01-01T18:14:38+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/isembard/automation-engineer-london-178282)"
@@ -141581,7 +141605,7 @@
       "posted_at": "2027-01-01T09:55:13+00:00",
       "discovered_at": "2027-01-01T18:14:38+00:00",
       "updated_at": "2027-01-01T18:14:38+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/hrtechx/marketing-automation-engineer-london-329101)"
@@ -141659,7 +141683,7 @@
       "posted_at": "2027-01-01T09:55:13+00:00",
       "discovered_at": "2027-01-01T18:14:38+00:00",
       "updated_at": "2027-01-01T18:14:38+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/hrtechx/ai-automation-engineer-london-272022)"
@@ -141737,7 +141761,7 @@
       "posted_at": "2027-01-01T13:30:47+00:00",
       "discovered_at": "2027-01-01T18:14:38+00:00",
       "updated_at": "2027-01-01T18:14:38+00:00",
-      "last_seen_at": "2027-01-01T18:14:38+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/ant-tech/business-development-manager-data-center-and-ai-infrastructure-paris-227307)"
@@ -142173,6 +142197,1439 @@
         "attempts": 1,
         "sent_at": "2027-01-01T18:15:00+00:00"
       },
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "65a514e0b603744d": {
+      "id": "65a514e0b603744d",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "AWS DevOps Engineer",
+      "company": "mwidm.com (from email domain)",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "AWS",
+        "GitHub Actions",
+        "CI/CD"
+      ],
+      "certifications": [],
+      "description": "AWS DevOps Engineer - GitHub Actions, CI/CD & Cloud ...\nInterested candidates can share their updated resumes. Interested candidates can share their updated CV at: ritika.gupta@mwidm.comritika.gupta@mwidm.com",
+      "original_url": "https://www.linkedin.com/posts/swetha-duggisetty-841a5799_devops-devopsengineer-cloudengineer-activity-7538200969705111553-q3bi",
+      "linkedin_url": "https://www.linkedin.com/posts/swetha-duggisetty-841a5799_devops-devopsengineer-cloudengineer-activity-7538200969705111553-q3bi",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7538200969705111553",
+      "posted_at": "2026-12-14T11:19:24+00:00",
+      "discovered_at": "2027-01-01T23:43:58+00:00",
+      "updated_at": "2027-01-01T23:43:58+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "classification_reasons": [
+        "explicit instruction 'share their updated CV' next to ritika.gupta@mwidm.com",
+        "verified from search-engine indexed text of the public post"
+      ],
+      "recruiter_email": "ritika.gupta@mwidm.com",
+      "all_emails": [
+        "ritika.gupta@mwidm.com"
+      ],
+      "application_instructions": "Interested candidates can share their updated CV at: ritika.gupta@mwidm.comritika.gupta@mwidm.com",
+      "evidence": {
+        "excerpt": "Interested candidates can share their updated CV at: ritika.gupta@mwidm.comritika.gupta@mwidm.com",
+        "source_url": "https://www.linkedin.com/posts/swetha-duggisetty-841a5799_devops-devopsengineer-cloudengineer-activity-7538200969705111553-q3bi",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "share their updated CV",
+        "email": "ritika.gupta@mwidm.com",
+        "obfuscated": false
+      },
+      "match": {
+        "score": 73,
+        "category": "Good Match",
+        "primary": true,
+        "matched_skills": [
+          "AWS",
+          "GitHub Actions",
+          "CI/CD"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS, GitHub Actions; title close to 'AWS DevOps Engineer'; experience requirement not stated; location not stated",
+        "gaps": "full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.708,
+          "cloud": 1.0,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.5,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "AWS DevOps Engineer",
+        "filter_reasons": [],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "9e3f5e6755d3ea105597dced1c7d3c89a1073210",
+        "posting_id": "65a514e0b603744df544e5fec7dcc81d03b9b6b0",
+        "company_title_email": "f39f2817618d819aa4d1632cbd5f34a316a483e1",
+        "company_title": "ee7ec656e9795b2de583fa0689b5df76fef1ea22",
+        "description": "38c1d0b51d65677c71df90a2c3a84c68f05af3cf"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/swetha-duggisetty-841a5799_devops-devopsengineer-cloudengineer-activity-7538200969705111553-q3bi"
+      ],
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2027-01-01T23:44:07+00:00"
+      },
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "b27fa1159dc5e5a9": {
+      "id": "b27fa1159dc5e5a9",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "DevOps ENGINEER",
+      "company": "Unknown company",
+      "location": "Navi Mumbai",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "GitHub Actions"
+      ],
+      "certifications": [],
+      "description": "GitHub Actions & Automation Job in Turbhe, Navi Mumbai\nWE ARE HIRING | DEVOPS ENGINEER – GITHUB ACTIONS & AUTOMATION Looking for an ... Share your CV: grishma.infinitycareeredge@gmail.com #Hiring ...",
+      "original_url": "https://www.linkedin.com/posts/rutuja-chechre-816a9a221_hiring-devopsengineer-githubactions-activity-7537425718188761088-Qxdg",
+      "linkedin_url": "https://www.linkedin.com/posts/rutuja-chechre-816a9a221_hiring-devopsengineer-githubactions-activity-7537425718188761088-Qxdg",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7537425718188761088",
+      "posted_at": "2026-12-12T07:58:49+00:00",
+      "discovered_at": "2027-01-01T23:43:58+00:00",
+      "updated_at": "2027-01-01T23:43:58+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "classification_reasons": [
+        "explicit instruction 'Share your CV' next to grishma.infinitycareeredge@gmail.com",
+        "verified from search-engine indexed text of the public post"
+      ],
+      "recruiter_email": "grishma.infinitycareeredge@gmail.com",
+      "all_emails": [
+        "grishma.infinitycareeredge@gmail.com"
+      ],
+      "application_instructions": "Share your CV: grishma.infinitycareeredge@gmail.com #Hiring ...",
+      "evidence": {
+        "excerpt": "Share your CV: grishma.infinitycareeredge@gmail.com #Hiring ...",
+        "source_url": "https://www.linkedin.com/posts/rutuja-chechre-816a9a221_hiring-devopsengineer-githubactions-activity-7537425718188761088-Qxdg",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "Share your CV",
+        "email": "grishma.infinitycareeredge@gmail.com",
+        "obfuscated": false
+      },
+      "match": {
+        "score": 70,
+        "category": "Good Match",
+        "primary": true,
+        "matched_skills": [
+          "GitHub Actions"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: GitHub Actions; title close to 'DevOps Engineer'; experience requirement not stated; in India",
+        "gaps": "full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.708,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.85,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "fa5e20026458c0e81ea505bc9444b585aa20866f",
+        "posting_id": "b27fa1159dc5e5a9ce0f5c0481b841715d37f13f",
+        "company_title_email": "bc67857e35370f0d7b43c5f58eb49303ae8f94fe",
+        "description": "c82b381d83c446643d9e29126c96ddd7c8fc5a06"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/rutuja-chechre-816a9a221_hiring-devopsengineer-githubactions-activity-7537425718188761088-Qxdg"
+      ],
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2027-01-01T23:44:07+00:00"
+      },
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "992fad0c88edb6a7": {
+      "id": "992fad0c88edb6a7",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Senior Azure DevOps Engineer",
+      "company": "$46/hr on C2C ⚡ Duration: 1 Year ・ 📩 Share resumes: shiv. ...",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": "3–5 Years",
+      "exp_min": 3.0,
+      "exp_max": 5.0,
+      "skills": [
+        "Azure",
+        "Azure DevOps"
+      ],
+      "certifications": [],
+      "description": "Senior Azure DevOps Engineer with GitHub Experience ...\nSenior Azure DevOps with GitHub DevOps Engineer exp. Experience: 3–5 Years ・ 💰 Rate: $38/hr on W2 | $46/hr on C2C ⚡ Duration: 1 Year ・ 📩 Share resumes: shiv. ...",
+      "original_url": "https://www.linkedin.com/posts/kartik-sana-5b07a5255_seniorazuredevopswithgithubdevopsengineerexp-activity-7538978426406195200-5qLA",
+      "linkedin_url": "https://www.linkedin.com/posts/kartik-sana-5b07a5255_seniorazuredevopswithgithubdevopsengineerexp-activity-7538978426406195200-5qLA",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7538978426406195200",
+      "posted_at": "2026-12-16T14:48:44+00:00",
+      "discovered_at": "2027-01-01T23:43:58+00:00",
+      "updated_at": "2027-01-01T23:43:58+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 59,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "Azure",
+          "Azure DevOps"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; 3.5 yrs fits 3–5 yrs; US-market post (W2)",
+        "gaps": "senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.708,
+          "cloud": 1.0,
+          "experience": 1.0,
+          "seniority": 0.65,
+          "location": 0.1,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [
+          "capped at 59: location not open to the candidate (US-market post (W2))"
+        ],
+        "closest_target_role": "Azure DevOps Engineer",
+        "filter_reasons": [
+          "no contact method (email, LinkedIn DM or WhatsApp) in the post",
+          "match score 59 < 60"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "47e8c08ac4d31239e7a0a128dccce9e17dfc4d72",
+        "posting_id": "992fad0c88edb6a762aaa7abb214b771aff3d1d5",
+        "company_title": "6208e22d771757b3d3e004ab2aa6487f2f94e910",
+        "description": "c64c10df2033e5fd00305a8687641ec4ba877eb1"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/kartik-sana-5b07a5255_seniorazuredevopswithgithubdevopsengineerexp-activity-7538978426406195200-5qLA"
+      ],
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2027-01-01T23:44:08+00:00"
+      },
+      "evidence_type": "search_snippet",
+      "engagement": "freelance",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false
+      }
+    },
+    "9ce33483338272f0": {
+      "id": "9ce33483338272f0",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "AI-Driven Automation Engineer",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "Python",
+        "Bash",
+        "GitHub Actions",
+        "Jenkins",
+        "CI/CD"
+      ],
+      "certifications": [],
+      "description": "AI-Driven Automation Engineer Wanted in New York NY\nKey Skills: ✅ Strong Python & Bash scripting ✅ GitHub Actions, GitHub Advanced Security. DM me or share your resume. GitHub Actions/Jenkins CI/CD pipelines.",
+      "original_url": "https://www.linkedin.com/posts/rohit-raj-5b8594232_hiring-automationengineer-python-activity-7538363209087500288-hM-K",
+      "linkedin_url": "https://www.linkedin.com/posts/rohit-raj-5b8594232_hiring-automationengineer-python-activity-7538363209087500288-hM-K",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7538363209087500288",
+      "posted_at": "2026-12-14T22:04:05+00:00",
+      "discovered_at": "2027-01-01T23:43:58+00:00",
+      "updated_at": "2027-01-01T23:43:58+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
+      "classification": "LINKEDIN_DIRECT_APPLICATION",
+      "classification_reasons": [
+        "application only via LinkedIn (apply button / DM / comment)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 65,
+        "category": "Moderate Match",
+        "primary": false,
+        "matched_skills": [
+          "Python",
+          "Bash",
+          "GitHub Actions",
+          "Jenkins",
+          "CI/CD"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: Python, Bash, GitHub Actions, Jenkins; title close to 'Infrastructure Automation Engineer'; experience requirement not stated; location not stated",
+        "gaps": "",
+        "breakdown": {
+          "title": 0.657,
+          "skills": 0.883,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.5,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Infrastructure Automation Engineer",
+        "filter_reasons": [
+          "classification LINKEDIN_DIRECT_APPLICATION",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "da85929c4124b0a243a5c1d1f7ee17fcec52fc63",
+        "posting_id": "9ce33483338272f0b74f8fcd87d0de6a2f8b0686",
+        "description": "37b755224a7b07804d8bc0bdbef87d931ea0f2ac"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/rohit-raj-5b8594232_hiring-automationengineer-python-activity-7538363209087500288-hM-K"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "ad8900695c635d4c": {
+      "id": "ad8900695c635d4c",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Unknown role",
+      "company": "Sara",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [],
+      "certifications": [],
+      "description": "Abhinav Monga posted this\nHi our team is Hiring for this role on immediate basis Please share your resumes at Sara.lee@blazehubconsulting.com Or reach out to me.",
+      "original_url": "https://www.linkedin.com/posts/abhinav-monga-412aa5230_hi-our-team-is-hiring-for-this-role-on-immediate-activity-7537279506458423296-z2Ec",
+      "linkedin_url": "https://www.linkedin.com/posts/abhinav-monga-412aa5230_hi-our-team-is-hiring-for-this-role-on-immediate-activity-7537279506458423296-z2Ec",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7537279506458423296",
+      "posted_at": "2026-12-11T22:17:50+00:00",
+      "discovered_at": "2027-01-01T23:43:58+00:00",
+      "updated_at": "2027-01-01T23:43:58+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "classification_reasons": [
+        "explicit instruction 'share your resumes' next to sara.lee@blazehubconsulting.com",
+        "verified from search-engine indexed text of the public post"
+      ],
+      "recruiter_email": "sara.lee@blazehubconsulting.com",
+      "all_emails": [
+        "sara.lee@blazehubconsulting.com"
+      ],
+      "application_instructions": "Hi our team is Hiring for this role on immediate basis Please share your resumes at Sara.lee@blazehubconsulting.com Or reach out to me.",
+      "evidence": {
+        "excerpt": "Hi our team is Hiring for this role on immediate basis Please share your resumes at Sara.lee@blazehubconsulting.com Or reach out to me.",
+        "source_url": "https://www.linkedin.com/posts/abhinav-monga-412aa5230_hi-our-team-is-hiring-for-this-role-on-immediate-activity-7537279506458423296-z2Ec",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "share your resumes",
+        "email": "sara.lee@blazehubconsulting.com",
+        "obfuscated": false
+      },
+      "match": {
+        "score": 46,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "experience requirement not stated; location not stated",
+        "gaps": "full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 0.29,
+          "skills": 0.5,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.5,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Kubernetes Engineer",
+        "filter_reasons": [
+          "match score 46 < 60"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "432a0877923b8c352eb510a3265d2cc18464d40b",
+        "posting_id": "ad8900695c635d4cde0d7d273b54184ac9003395",
+        "description": "0915b16573e94f9361ff6d7dcfac77d3ce014575"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/abhinav-monga-412aa5230_hi-our-team-is-hiring-for-this-role-on-immediate-activity-7537279506458423296-z2Ec"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "88b10a38fa60203e": {
+      "id": "88b10a38fa60203e",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Experienced DevOps / Migration Engineer",
+      "company": "Years We",
+      "location": "Bangalore",
+      "work_mode": "unknown",
+      "experience_text": "8+ Years",
+      "exp_min": 8.0,
+      "exp_max": null,
+      "skills": [
+        "Azure",
+        "Azure DevOps"
+      ],
+      "certifications": [],
+      "description": "Azure DevOps to GitHub Migration Engineer Wanted in ...\nHiring: Azure DevOps to GitHub Migration Engineer | Bangalore | 5+ / 8+ Years We are looking for an experienced DevOps / Migration Engineer to lead ...",
+      "original_url": "https://www.linkedin.com/posts/roshni-thapa-358438313_devopsjobs-azuredevops-githubactions-activity-7540674975649865728-YaWR",
+      "linkedin_url": "https://www.linkedin.com/posts/roshni-thapa-358438313_devopsjobs-azuredevops-githubactions-activity-7540674975649865728-YaWR",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7540674975649865728",
+      "posted_at": "2026-12-21T07:10:13+00:00",
+      "discovered_at": "2027-01-01T23:43:58+00:00",
+      "updated_at": "2027-01-01T23:43:58+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 59,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "Azure",
+          "Azure DevOps"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: Azure, Azure DevOps; needs 8+ yrs (candidate 3.5); in India",
+        "gaps": "needs 8+ yrs (candidate 3.5); full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 0.559,
+          "skills": 0.708,
+          "cloud": 1.0,
+          "experience": 0.0,
+          "seniority": 0.8,
+          "location": 0.85,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [
+          "capped at 59: needs 8+ yrs, candidate has 3.5"
+        ],
+        "closest_target_role": "Cloud DevOps Engineer",
+        "filter_reasons": [
+          "classification NO_EMAIL_FOUND",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 59 < 60"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "9fabd6a031685b59f6ec6383b22914c05c6029a8",
+        "posting_id": "88b10a38fa60203e2048bc973cefcff9fa7000fa",
+        "company_title": "ae4ef6bca9cb900da81a07d0fcdffb89fdb9094b",
+        "description": "08ace814adde9c503d77153822ba5a28e182b765"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/roshni-thapa-358438313_devopsjobs-azuredevops-githubactions-activity-7540674975649865728-YaWR"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "bd1c047294faa208": {
+      "id": "bd1c047294faa208",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "DevSecOps Engineer",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "hybrid",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "DevSecOps"
+      ],
+      "certifications": [],
+      "description": "DevSecOps Engineer Job in Columbus, OH\nImmediate Hiring! Role - DevSecOps Engineer Location - Columbus, OH – Hybrid (Day one Onsite) – 12 years or above only Skills – Harness Experience mandatory ...",
+      "original_url": "https://www.linkedin.com/posts/yogesh-sharma-015b13219_c2c-corp2corp-benchsales-activity-7541550842353602560-LAKa",
+      "linkedin_url": "https://www.linkedin.com/posts/yogesh-sharma-015b13219_c2c-corp2corp-benchsales-activity-7541550842353602560-LAKa",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7541550842353602560",
+      "posted_at": "2026-12-23T17:10:36+00:00",
+      "discovered_at": "2027-01-01T23:43:58+00:00",
+      "updated_at": "2027-01-01T23:43:58+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 67,
+        "category": "Moderate Match",
+        "primary": false,
+        "matched_skills": [
+          "DevSecOps"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: DevSecOps; title close to 'DevSecOps Engineer'; experience requirement not stated; location not stated",
+        "gaps": "full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.708,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.5,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevSecOps Engineer",
+        "filter_reasons": [
+          "classification NO_EMAIL_FOUND",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "55a14523196f4dbfef3fff9b9e14725c697f8a2b",
+        "posting_id": "bd1c047294faa2086f372b0a34a59041a8824096",
+        "description": "3f3a9b35cb0ef5078db4845fc12446931dcf4536"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/yogesh-sharma-015b13219_c2c-corp2corp-benchsales-activity-7541550842353602560-LAKa"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "a5018ba21fa55fc5": {
+      "id": "a5018ba21fa55fc5",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "USA DevOps Engineer",
+      "company": "Tanu Kharb posted ...",
+      "location": "USA",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "Helm",
+        "ArgoCD",
+        "Python"
+      ],
+      "certifications": [],
+      "description": "USA DevOps Engineer Job Opening | Tanu Kharb posted ...\n... Helm and Argo CD ✔️ Python scripting ✔️ Cloud certifications Apply by sending your resume to Tanyakharb47@gmail.com #Hiring #DevOps #DevOpsEngineer ...",
+      "original_url": "https://www.linkedin.com/posts/tanu-kharb-b22547326_hiring-now-devops-engineer-usa-usa-activity-7540839699163176960-nOMj",
+      "linkedin_url": "https://www.linkedin.com/posts/tanu-kharb-b22547326_hiring-now-devops-engineer-usa-usa-activity-7540839699163176960-nOMj",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7540839699163176960",
+      "posted_at": "2026-12-21T18:04:46+00:00",
+      "discovered_at": "2027-01-01T23:43:58+00:00",
+      "updated_at": "2027-01-01T23:43:58+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "classification_reasons": [
+        "explicit instruction 'resume to' next to tanyakharb47@gmail.com",
+        "verified from search-engine indexed text of the public post"
+      ],
+      "recruiter_email": "tanyakharb47@gmail.com",
+      "all_emails": [
+        "tanyakharb47@gmail.com"
+      ],
+      "application_instructions": "Helm and Argo CD ✔️ Python scripting ✔️ Cloud certifications Apply by sending your resume to Tanyakharb47@gmail.com #Hiring #DevOps #DevOpsEngineer ...",
+      "evidence": {
+        "excerpt": "Helm and Argo CD ✔️ Python scripting ✔️ Cloud certifications Apply by sending your resume to Tanyakharb47@gmail.com #Hiring #DevOps #DevOpsEngineer ...",
+        "source_url": "https://www.linkedin.com/posts/tanu-kharb-b22547326_hiring-now-devops-engineer-usa-usa-activity-7540839699163176960-nOMj",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "resume to",
+        "email": "tanyakharb47@gmail.com",
+        "obfuscated": false
+      },
+      "match": {
+        "score": 57,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "Helm",
+          "Python"
+        ],
+        "missing_skills": [
+          "ArgoCD"
+        ],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: Helm, Python; title close to 'DevOps Engineer'; experience requirement not stated; US-market post (USA)",
+        "gaps": "Missing: ArgoCD",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.55,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.1,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [
+          "match score 57 < 60"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "ae35d6185d2b9c0293005c1fec4e5e1a99e24cde",
+        "posting_id": "a5018ba21fa55fc579238b1aed8c8cd2c9a594cb",
+        "company_title_email": "007e3ff97c7863a751299bc45caafbe285d709d4",
+        "company_title": "6d8f9649f305f411178ba06d55c4c1b101b1e7b4",
+        "description": "d78bf32ad252be53b6f3ac62698a949cd7577f8d"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/tanu-kharb-b22547326_hiring-now-devops-engineer-usa-usa-activity-7540839699163176960-nOMj"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "f65515199f226bb3": {
+      "id": "f65515199f226bb3",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "USA DevOps Engineer",
+      "company": "Tanu Kharb posted on ...",
+      "location": "USA",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "Helm",
+        "ArgoCD",
+        "Python"
+      ],
+      "certifications": [],
+      "description": "USA DevOps Engineer Hiring Now | Tanu Kharb posted on ...\n... Helm and Argo CD ✔️ Python scripting ✔️ Cloud certifications Apply by sending your resume to Tanyakharb47@gmail.com #Hiring #DevOps #DevOpsEngineer ...",
+      "original_url": "https://www.linkedin.com/posts/tanu-kharb-b22547326_hiring-now-devops-engineer-usa-usa-activity-7541177591932739584-IbeG",
+      "linkedin_url": "https://www.linkedin.com/posts/tanu-kharb-b22547326_hiring-now-devops-engineer-usa-usa-activity-7541177591932739584-IbeG",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7541177591932739584",
+      "posted_at": "2026-12-22T16:27:26+00:00",
+      "discovered_at": "2027-01-01T23:43:58+00:00",
+      "updated_at": "2027-01-01T23:43:58+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "classification_reasons": [
+        "explicit instruction 'resume to' next to tanyakharb47@gmail.com",
+        "verified from search-engine indexed text of the public post"
+      ],
+      "recruiter_email": "tanyakharb47@gmail.com",
+      "all_emails": [
+        "tanyakharb47@gmail.com"
+      ],
+      "application_instructions": "Helm and Argo CD ✔️ Python scripting ✔️ Cloud certifications Apply by sending your resume to Tanyakharb47@gmail.com #Hiring #DevOps #DevOpsEngineer ...",
+      "evidence": {
+        "excerpt": "Helm and Argo CD ✔️ Python scripting ✔️ Cloud certifications Apply by sending your resume to Tanyakharb47@gmail.com #Hiring #DevOps #DevOpsEngineer ...",
+        "source_url": "https://www.linkedin.com/posts/tanu-kharb-b22547326_hiring-now-devops-engineer-usa-usa-activity-7541177591932739584-IbeG",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "resume to",
+        "email": "tanyakharb47@gmail.com",
+        "obfuscated": false
+      },
+      "match": {
+        "score": 57,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "Helm",
+          "Python"
+        ],
+        "missing_skills": [
+          "ArgoCD"
+        ],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: Helm, Python; title close to 'DevOps Engineer'; experience requirement not stated; US-market post (USA)",
+        "gaps": "Missing: ArgoCD",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.55,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.1,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [
+          "match score 57 < 60"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "40b21991bcb1c871d7d39f20215de649e8788204",
+        "posting_id": "f65515199f226bb3b64d04af949a233ef79f70f1",
+        "company_title_email": "81ce800ffebed567ea0ec2d92e7cca98c20800fd",
+        "company_title": "42c3bee5c94ad1a9fe831e826dcf3490090c561b",
+        "description": "11397077e353beb99a8c4913112fb0e776a567b0"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/tanu-kharb-b22547326_hiring-now-devops-engineer-usa-usa-activity-7541177591932739584-IbeG"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "6d359961d2a3996d": {
+      "id": "6d359961d2a3996d",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "USA Platform Engineer",
+      "company": "Unknown company",
+      "location": "USA",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "Linux",
+        "Kubernetes",
+        "AWS",
+        "CI/CD"
+      ],
+      "certifications": [],
+      "description": "USA Platform Engineer Jobs - Linux Kubernetes AWS\nIMMEDIATE HIRING | Platform Engineer. CI/CD Fundamentals ⭐. Send your resume to: singhdeosuchi@gmail.com",
+      "original_url": "https://www.linkedin.com/posts/om-mehare-3a916831b_connections-hiring-platformengineer-activity-7537246081265479681-lgEp",
+      "linkedin_url": "https://www.linkedin.com/posts/om-mehare-3a916831b_connections-hiring-platformengineer-activity-7537246081265479681-lgEp",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7537246081265479681",
+      "posted_at": "2026-12-11T20:05:01+00:00",
+      "discovered_at": "2027-01-01T23:43:58+00:00",
+      "updated_at": "2027-01-01T23:43:58+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "classification_reasons": [
+        "explicit instruction 'Send your resume' next to singhdeosuchi@gmail.com",
+        "verified from search-engine indexed text of the public post"
+      ],
+      "recruiter_email": "singhdeosuchi@gmail.com",
+      "all_emails": [
+        "singhdeosuchi@gmail.com"
+      ],
+      "application_instructions": "Send your resume to: singhdeosuchi@gmail.com",
+      "evidence": {
+        "excerpt": "Send your resume to: singhdeosuchi@gmail.com",
+        "source_url": "https://www.linkedin.com/posts/om-mehare-3a916831b_connections-hiring-platformengineer-activity-7537246081265479681-lgEp",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "Send your resume",
+        "email": "singhdeosuchi@gmail.com",
+        "obfuscated": false
+      },
+      "match": {
+        "score": 59,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "AWS",
+          "Linux",
+          "Kubernetes",
+          "CI/CD"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS, Kubernetes; title close to 'Platform Engineer'; experience requirement not stated; US-market post (USA)",
+        "gaps": "",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.708,
+          "cloud": 1.0,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.1,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [
+          "capped at 59: location not open to the candidate (US-market post (USA))"
+        ],
+        "closest_target_role": "Platform Engineer",
+        "filter_reasons": [
+          "match score 59 < 60"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "55c1685f6dc1e6036c728c54fcc063a38f1ce227",
+        "posting_id": "6d359961d2a3996d281a8abf196d83020cf8315c",
+        "company_title_email": "fcf5148d5b2fbca7f58f9c9d67854beb6f174f2f",
+        "description": "be163e9d7c4ff630c43bd9f8b675b6472c7041dc"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/om-mehare-3a916831b_connections-hiring-platformengineer-activity-7537246081265479681-lgEp"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "ffedfcee716f1673": {
+      "id": "ffedfcee716f1673",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "DevOps Engineer",
+      "company": "Kantiv",
+      "location": "India",
+      "work_mode": "remote",
+      "experience_text": "2–3 years",
+      "exp_min": 2.0,
+      "exp_max": 3.0,
+      "skills": [],
+      "certifications": [],
+      "description": "Kantiv DevOps Engineer Security Compliance Job Remote ...\nKantiv is hiring: DevOps Engineer - Security and Compliance Remote (India) 2–3 years Not Disclosed This is a full-time role open to remote ...",
+      "original_url": "https://www.linkedin.com/posts/hiredoor-in_hiredoor-jobs-remotejobs-activity-7541710673840635904-seS3",
+      "linkedin_url": "https://www.linkedin.com/posts/hiredoor-in_hiredoor-jobs-remotejobs-activity-7541710673840635904-seS3",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7541710673840635904",
+      "posted_at": "2026-12-24T03:45:42+00:00",
+      "discovered_at": "2027-01-01T23:43:58+00:00",
+      "updated_at": "2027-01-01T23:43:58+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 71,
+        "category": "Good Match",
+        "primary": false,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "title close to 'DevOps Engineer'; 3.5 yrs fits 2–3 yrs; remote",
+        "gaps": "full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.5,
+          "cloud": 0.5,
+          "experience": 1.0,
+          "seniority": 0.8,
+          "location": 1.0,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [
+          "classification NO_EMAIL_FOUND",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "f69abd187185752e1e5314197154a77b52f6ff6d",
+        "posting_id": "ffedfcee716f1673148ea9876a94f3434a1139c7",
+        "company_title": "6e249b7c010df5def8ed18d145f8c3dba9f29f4d",
+        "description": "6a357f735610c539977499d6fd4a8f70bc9d36d9"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/hiredoor-in_hiredoor-jobs-remotejobs-activity-7541710673840635904-seS3"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "b10527e464e812db": {
+      "id": "b10527e464e812db",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Cloud Infrastructure DevOps Engineer",
+      "company": "hypha-mentor.com (from email domain)",
+      "location": "Remote",
+      "work_mode": "remote",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [],
+      "certifications": [],
+      "description": "Cloud Infrastructure DevOps Engineer Job Open Remote ...\nShare your updated CV: referrals@hypha-mentor.com The Hypha Cohorts team will review suitable profiles and connect shortlisted candidates with the hiring ...",
+      "original_url": "https://www.linkedin.com/posts/hypha-cohorts_hiring-devops-cloudinfrastructure-activity-7541548761781764096-Yn-v",
+      "linkedin_url": "https://www.linkedin.com/posts/hypha-cohorts_hiring-devops-cloudinfrastructure-activity-7541548761781764096-Yn-v",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7541548761781764096",
+      "posted_at": "2026-12-23T17:02:20+00:00",
+      "discovered_at": "2027-01-01T23:43:58+00:00",
+      "updated_at": "2027-01-01T23:43:58+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "classification_reasons": [
+        "explicit instruction 'Share your updated CV' next to referrals@hypha-mentor.com",
+        "verified from search-engine indexed text of the public post"
+      ],
+      "recruiter_email": "referrals@hypha-mentor.com",
+      "all_emails": [
+        "referrals@hypha-mentor.com"
+      ],
+      "application_instructions": "Share your updated CV: referrals@hypha-mentor.com The Hypha Cohorts team will review suitable profiles and connect shortlisted candidates with the hiring ...",
+      "evidence": {
+        "excerpt": "Share your updated CV: referrals@hypha-mentor.com The Hypha Cohorts team will review suitable profiles and connect shortlisted candidates with the hiring ...",
+        "source_url": "https://www.linkedin.com/posts/hypha-cohorts_hiring-devops-cloudinfrastructure-activity-7541548761781764096-Yn-v",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "Share your updated CV",
+        "email": "referrals@hypha-mentor.com",
+        "obfuscated": false
+      },
+      "match": {
+        "score": 64,
+        "category": "Moderate Match",
+        "primary": true,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "title close to 'DevOps Engineer'; experience requirement not stated; remote",
+        "gaps": "full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.5,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 1.0,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "c4fcd9c86f123ffe68ea46b9f118ed124cf79f08",
+        "posting_id": "b10527e464e812dbc5288c8532bf58a1c0e5d715",
+        "company_title_email": "47283ea826ff7bb4d6282c1f8eea28d23500b904",
+        "company_title": "937a983a9595ff4bbc44494b47a9075b8e6e4136",
+        "description": "08f0559dce003726fb47c3a0fb975b5df38ceb97"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/hypha-cohorts_hiring-devops-cloudinfrastructure-activity-7541548761781764096-Yn-v"
+      ],
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2027-01-01T23:44:08+00:00"
+      },
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "a455d1eb9185f49e": {
+      "id": "a455d1eb9185f49e",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "DevOps Engineer",
+      "company": "ciklum.com (from email domain)",
+      "location": "India",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "Azure",
+        "Azure DevOps"
+      ],
+      "certifications": [],
+      "description": "Ciklum Hiring DevOps Engineer Azure DevOps India\n... DevOps team leadership Please share your resume to sunaa@ciklum.com Know someone who fits? Tag them below #Hiring #AzureDevOps #DevOps #DevOpsLead ...",
+      "original_url": "https://www.linkedin.com/posts/malar-arunsunai-5840958a_payment-hiring-azuredevops-activity-7538931707232780289-xFrx",
+      "linkedin_url": "https://www.linkedin.com/posts/malar-arunsunai-5840958a_payment-hiring-azuredevops-activity-7538931707232780289-xFrx",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7538931707232780289",
+      "posted_at": "2026-12-16T11:43:05+00:00",
+      "discovered_at": "2027-01-01T23:43:58+00:00",
+      "updated_at": "2027-01-01T23:43:58+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "classification_reasons": [
+        "explicit instruction 'share your resume' next to sunaa@ciklum.com",
+        "verified from search-engine indexed text of the public post"
+      ],
+      "recruiter_email": "sunaa@ciklum.com",
+      "all_emails": [
+        "sunaa@ciklum.com"
+      ],
+      "application_instructions": "DevOps team leadership Please share your resume to sunaa@ciklum.com Know someone who fits?",
+      "evidence": {
+        "excerpt": "DevOps team leadership Please share your resume to sunaa@ciklum.com Know someone who fits?",
+        "source_url": "https://www.linkedin.com/posts/malar-arunsunai-5840958a_payment-hiring-azuredevops-activity-7538931707232780289-xFrx",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "share your resume",
+        "email": "sunaa@ciklum.com",
+        "obfuscated": false
+      },
+      "match": {
+        "score": 76,
+        "category": "Good Match",
+        "primary": true,
+        "matched_skills": [
+          "Azure",
+          "Azure DevOps"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: Azure, Azure DevOps; title close to 'DevOps Engineer'; experience requirement not stated; in India",
+        "gaps": "full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.708,
+          "cloud": 1.0,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.85,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "084e3e2c5545b5cd535e1648a9bbb63a5f699596",
+        "posting_id": "a455d1eb9185f49e9c0f9bf21f66bfa3fdad68a2",
+        "company_title_email": "6e3e877eb7cdf710a3eb9146d261eb6ac92f78ec",
+        "company_title": "fd22b5a3746ab2c5a8bb3419b0b421ab20ea0736",
+        "description": "203eef75d4650dbc06bbfbb16e8e8a014a179341"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/malar-arunsunai-5840958a_payment-hiring-azuredevops-activity-7538931707232780289-xFrx"
+      ],
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2027-01-01T23:44:07+00:00"
+      },
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "3c5dda604d46fd2f": {
+      "id": "3c5dda604d46fd2f",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Senior Salesforce Azure DevOps Consultant",
+      "company": "exlneo.com (from email domain)",
+      "location": "India",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "Azure",
+        "Azure DevOps"
+      ],
+      "certifications": [],
+      "description": "Senior Salesforce Azure DevOps Consultant Hiring Pan India\nOpen to candidates across Pan India locations. Interested candidates, please share your updated resume at: **anju@exlneo.com** If you know someone who ...",
+      "original_url": "https://www.linkedin.com/posts/anju-687872313_hiring-immediatejoiners-salesforcejobs-activity-7540756625163448320-msaA",
+      "linkedin_url": "https://www.linkedin.com/posts/anju-687872313_hiring-immediatejoiners-salesforcejobs-activity-7540756625163448320-msaA",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7540756625163448320",
+      "posted_at": "2026-12-21T12:34:39+00:00",
+      "discovered_at": "2027-01-01T23:43:58+00:00",
+      "updated_at": "2027-01-01T23:43:58+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "classification_reasons": [
+        "explicit instruction 'share your updated resume' next to anju@exlneo.com",
+        "verified from search-engine indexed text of the public post"
+      ],
+      "recruiter_email": "anju@exlneo.com",
+      "all_emails": [
+        "anju@exlneo.com"
+      ],
+      "application_instructions": "Interested candidates, please share your updated resume at: **anju@exlneo.com** If you know someone who ...",
+      "evidence": {
+        "excerpt": "Interested candidates, please share your updated resume at: **anju@exlneo.com** If you know someone who ...",
+        "source_url": "https://www.linkedin.com/posts/anju-687872313_hiring-immediatejoiners-salesforcejobs-activity-7540756625163448320-msaA",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "share your updated resume",
+        "email": "anju@exlneo.com",
+        "obfuscated": false
+      },
+      "match": {
+        "score": 65,
+        "category": "Moderate Match",
+        "primary": true,
+        "matched_skills": [
+          "Azure",
+          "Azure DevOps"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: Azure, Azure DevOps; experience requirement not stated; in India",
+        "gaps": "senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 0.491,
+          "skills": 0.708,
+          "cloud": 1.0,
+          "experience": 0.5,
+          "seniority": 0.65,
+          "location": 0.85,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Azure DevOps Engineer",
+        "filter_reasons": [],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "dcf1a5f15516492c217bbaba9c11e6da748f27d1",
+        "posting_id": "3c5dda604d46fd2f3b382f680433c3a1c5d34edb",
+        "company_title_email": "827e8da58a8d9a32dae2f4c54d52e5440fdee358",
+        "company_title": "cc84f5e3a75244e99dd54230166d10b589d40c4e",
+        "description": "75b335cdca46af4f154e5bc9febdebf9c3840aad"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/anju-687872313_hiring-immediatejoiners-salesforcejobs-activity-7540756625163448320-msaA"
+      ],
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2027-01-01T23:44:08+00:00"
+      },
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "29101e0312637f12": {
+      "id": "29101e0312637f12",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Data Platform Engineer",
+      "company": "Fanduel",
+      "location": "Edinburgh",
+      "work_mode": "onsite",
+      "experience_text": "3+ years",
+      "exp_min": 3.0,
+      "exp_max": null,
+      "skills": [
+        "Observability",
+        "Kafka",
+        "Databricks",
+        "AWS",
+        "GCP",
+        "Azure",
+        "Infrastructure as Code",
+        "Python",
+        "Java"
+      ],
+      "certifications": [],
+      "description": "Data Platform Engineer\nFanDuel Group is a world-class team of brands and products that deliver sports betting, gaming and entertainment to millions of US sports fans every day. That’s no easy task and wouldn't be possible without a fantastic team who have helped us pioneer new products and innovative features that make us a leader in the industry. \n\nThe company is based in New York with US offices in Los Angeles, Atlanta, and Jersey City, as well as global offices in Canada and Scotland. The company’s affiliates have offices worldwide, including in Ireland, Portugal, Romania, and Australia.\n\nFanDuel Group is a subsidiary of Flutter Entertainment, the world's largest sports betting and gaming operator with a portfolio of globally recognized brands and traded on the New York Stock Exchange (NYSE: FLUT).\n\nTHE POSITION\n\nOur roster has an opening with your name on it\n\nWe are seeking a Data Engineer to help lead the technical design and implementation of our most critical data infrastructure and products. You’ll be responsible for designing scalable systems, setting data architecture standards, and solving complex technical challenges that power analytics, data science, and business function use cases across the company.\n\nYou will work closely with engineers, product managers, and business stakeholders to architect data solutions that are performant, reliable, and built with a long-term, customer-centric mindset.\n\nIf you’re excited by this challenge and want to work within a dynamic company, then we’d love to hear from you.\n\nTHE GAME PLAN\nEveryone on our team has a part to play\n\nImplement High-Impact Data Systems\n\nImplement and help design scalable, maintainable, and secure real-time and streaming data infrastructure and architectures that support enterprise-wide data needs\n\nDefine standards for real-time system design and real-time tooling using modern tools and cloud-native technologies, and driving technical roadmaps for multi-phase and cross-team initiatives\n\nCollaborate with cross-functional stakeholders to translate business and analytical requirements into end-to-end data solutions\n\nDrive Engineering Best Practices\n\nEmbody engineering best practices around code quality, testing, documentation, and deployment\n\nContribute to the evolution of the data platform, ensuring systems are modular, interoperable, and resilient\n\nContribute to technical design and code reviews, mentoring peers and raising the bar for engineering excellence\n\nContribute to Strategic Initiatives\n\nPartner with data platform, data engineering, analytics, data science, and product engineering teams to deliver reusable data assets and shared infrastructure\n\nIdentify and resolve structural and performance bottlenecks in the current data platform and propose improvements that reduce complexity and boost performance\n\nHelp define and deliver on metrics and initiatives that improve system reliability, scalability, data quality, lineage, and observability\n\nTHE STATS\n\nWhat we’re looking for in our next teammate\n\n3+ years of experience in data engineering or a related field, with a focus on building scalable data systems and platforms.\n\nExpertise in modern streaming data tools and frameworks such as Kafka, Spark, Databricks, and cloud-native services (AWS, GCP, or Azure).\n\nDeep understanding of streaming architectures, distributed systems, ETL/ELT pipelines, infrastructure-as-code, and build processes.\n\nProficiency at least one object-oriented programming language (e.g., Python, Java, Scala) and scripting\n\nDemonstrated experience working on complex technical systems end-to-end, from design through production\n\nExcellent communication skills with the ability to explain technical concepts to both technical and non-technical audiences\n\nPreferred Qualifications\n\nExperience working on complex and large-scale data platforms that support analytics, machine learning, and operational workloads\n\nFamiliarity with data governance, privacy, and compliance frameworks\n\nBackground in customer-centric or product-driven environments (e.g., digital, eCommerce, SaaS)\n\nExperience with data modelling and data processing tooling and best practices\n\nPLAYER BENEFITS \nWe treat our team right\nInteresting work - Working in a fast-paced and ever-changing industry, new problems and exciting solutions are never too far away. There are always opportunities to learn new skills and broaden your horizons.\n\nA sense of achievement - Our teams own the outcome. When that awesome new feature ships to users and the positive feedback starts rolling in, you can feel really proud of what you and your team created.\n\nPersonal development – We strive to create clear and defined career pathways for every role at every level and give our employees the tools they need to learn, develop, and become leaders.\n\nBelonging - Everyone at FanDuel supports one another: we win together, make mistakes together to learn from them and to focus on the future, and have lots of fun doing it.\n\nTrust - A trusting work environment where productivity is valued above all else, giving you autonomy and ownership of your time and work.\n\nGreat financial package - Including salary, bonus, pension, private healthcare, share save scheme, flexible working & holiday policy, along with a number of other benefits.\n\nFanDuel is an equal opportunities employer and we believe, as one of our principles states, “We are One Team!”. As such, we are committed to equal employment opportunity regardless of race, color, ethnicity, ancestry, religion, creed, sex, national origin, sexual orientation, age, citizenship status, marital status, disability, gender identity, gender expression, veteran status, or any other characteristic protected by law. We believe FanDuel is strongest and best able to compete if all employees feel valued, respected, and included.\n\nFind more English Speaking Jobs in United Kingdom on Arbeitnow",
+      "original_url": "https://www.arbeitnow.co.uk/jobs/companies/fanduel/data-platform-engineer-edinburgh-284055",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/fanduel/data-platform-engineer-edinburgh-284055",
+      "posting_id": "arbeitnow:data-platform-engineer-edinburgh-284055",
+      "posted_at": "2027-01-01T21:55:16+00:00",
+      "discovered_at": "2027-01-01T23:43:58+00:00",
+      "updated_at": "2027-01-01T23:43:58+00:00",
+      "last_seen_at": "2027-01-01T23:43:58+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.co.uk/jobs/companies/fanduel/data-platform-engineer-edinburgh-284055)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 76,
+        "category": "Good Match",
+        "primary": false,
+        "matched_skills": [
+          "AWS",
+          "GCP",
+          "Azure",
+          "Observability",
+          "Databricks",
+          "Infrastructure as Code",
+          "Python"
+        ],
+        "missing_skills": [
+          "Java"
+        ],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS, GCP, Azure, Databricks, Python; title close to 'Platform Engineer'; 3.5 yrs fits 3+ yrs; onsite outside India; relevant experience: data platform, healthcare",
+        "gaps": "Missing: Java",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.604,
+          "cloud": 1.0,
+          "experience": 1.0,
+          "seniority": 0.8,
+          "location": 0.35,
+          "projects": 0.667,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Platform Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "6b9521e83096a839f9a9b56b6d7ad0538a051a6e",
+        "posting_id": "29101e0312637f12d6de40911080b658c41b4d58",
+        "company_title": "9ff8b2d84a41ecdd5a3a666e01784496cd919f71",
+        "description": "e513343f63881f1de7ab2569309349ea929c72a9"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.co.uk/jobs/companies/fanduel/data-platform-engineer-edinburgh-284055"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "b9c8ecddbfda08f2": {
+      "id": "b9c8ecddbfda08f2",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Model-Based Systems Engineer",
+      "company": "Quantware",
+      "location": "Delft",
+      "work_mode": "hybrid",
+      "experience_text": "3+ years",
+      "exp_min": 3.0,
+      "exp_max": null,
+      "skills": [
+        "Python"
+      ],
+      "certifications": [],
+      "description": "Model-Based Systems Engineer\nAbout Us \n\nQuantWare is building the world’s most powerful quantum processors to solve humanity's greatest challenges. We do this with our unique VIO™ technology, the only QPU architecture that breaks the hardware barriers that have held quantum computing back, unlocking the path to MegaQubit quantum processors.\n\nWith VIO, we are paving the way for the hyper-scale quantum computers that will change the world. And delivering on that vision demands people who don’t shy away from tackling the hardest challenges of our time. That’s where you come in! \n\nOur Systems Integration Team is seeking a Model-Based Systems Engineer to build the tools and framework we use to design the systems that operate our VIO and QPU technology. This role is focused on establishing QuantWare’s MBSE methodology and turning knowledge from cryogenics, wiring, control electronics and software into a single, executable system model. You will define how we model our systems and build the libraries, analyses and integrations that make the model useful day to day. Working closely with processor, hardware and software teams, you will play an important role in enabling the design of the large-scale quantum computers built around VIO-powered QPUs.\n\nWhat are you going to do?\n\nDefine and own QuantWare’s MBSE methodology, modelling conventions and architecture framework for quantum computing systems, covering the quantum processor, cryostat, signal chain, control and readout electronics, and software stack.\n\nSelect, set up and maintain the MBSE toolchain (e.g. SysML v2, Capella or Cameo), including version control, model reviews and integration with existing engineering tools.\n\nBuild reusable model libraries for key subsystems, including QPU interfaces, cryogenic wiring and attenuation, microwave signal paths, and control electronics.\n\nDevelop automated analyses on top of the model, such as heat-load, signal-integrity and noise budgets, channel counts, scalability, and full-system metrics such as power consumption as qubit counts grow.\n\nEstablish requirements traceability from customer and system-level requirements down to component specifications and verification tests.\n\nConnect the system model to simulation and measurement data, creating a digital thread between design and test.\n\nSupport system architecture and trade studies for new VIO and QPU generations and customer system integrations.\n\nDrive adoption across the company, training and supporting engineers in using the models and tools in their day-to-day work.\n\nQualifications\n\nCore Requirements:\n\nBSc. or MSc. in systems engineering, electrical engineering, physics, mechanical engineering or a related field.\n\n3+ years of hands-on MBSE experience, including building or extending a modelling framework rather than only using existing ones.\n\nHands on experience with hardware system models that encompass multiple subsystems with differing requirements and interfaces.\n\nStrong working knowledge of SysML (v1 and/or v2) and at least one MBSE tool, such as Cameo, Capella or equivalent.\n\nProficiency in Python for model automation, analysis and tool integration via APIs.\n\nA solid track record in requirements engineering and verification of complex, multidisciplinary hardware systems.\n\nStrong organisational and communication skills. You thrive in a cross-disciplinary environment and are comfortable taking ownership from day one.\n\nBonus Points\n\nExperience with cryogenic, RF/microwave or precision instrumentation systems, or direct experience with superconducting quantum hardware.\n\nBackground in high-tech, semiconductor, aerospace or scientific instrumentation industries.\n\nExperience introducing MBSE into an organisation and driving its adoption.\n\nFamiliarity with SysML v2 APIs, digital thread concepts or co-simulation (e.g. FMI), as well as systems engineering standards such as ISO/IEC 15288.\n\nDon't tick every box? Apply anyway! Research shows women often self-select out if they don't meet every requirement. Here's our take: nobody ticks every box. This is a description of our ideal candidate, not a filter. If most resonates and you're keen to learn the gaps, apply. We hire for trajectory, not perfection. \n\nWhat We Offer:\n\nAt QuantWare, you’ll be part of a high-performing team of world-class experts in an ambitious, fast-moving environment. From day one, you’ll have the trust, tools, and support to do your best work. Here’s what you can expect:\n\nCompetitive salary - A salary that reflects the impact and importance of the role (and of course 8% holiday allowance)\n\nPension that’s built to last - A generous and future-proof pension plan that includes partner and dependent coverage.\n\nFlexibility built on trust - We focus on outcomes. Work flexibly, in a hybrid setup, with an open vacation policy that lets you manage your time\n\nPersonal growth - We invest in your L&D, with a budget available to each team member, dependent on their individual ambitions, development needs, and performance\n\nA connected team - We make space to celebrate wins together, with team events, offsites, and spontaneous moments that bring us closer\n\nDiversity & Inclusion at QuantWare\n\nWe’re an ambitious company, not only for our goals but also to become an even more diverse and inclusive team. We know great candidates don't always follow a straight path, and we value diverse experience, perspectives, and ways of thinking. We know this helps us make better decisions, drives more innovation, and strengthens our culture. \n\nQuantware is an equal opportunity employer. All qualified applicants will receive consideration without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other protected characteristic.\n\nAs part of our recruitment process, candidates may be required to undergo pre-employment screening.\n\nFind Jobs in Netherlands on Arbeitnow",
+      "original_url": "https://www.arbeitnow.nl/jobs/companies/quantware/model-based-systems-engineer-delft-476293",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.nl/jobs/companies/quantware/model-based-systems-engineer-delft-476293",
+      "posting_id": "arbeitnow:model-based-systems-engineer-delft-476293",
+      "posted_at": "2027-01-01T18:40:15+00:00",
+      "discovered_at": "2027-01-01T23:43:59+00:00",
+      "updated_at": "2027-01-01T23:43:59+00:00",
+      "last_seen_at": "2027-01-01T23:43:59+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.nl/jobs/companies/quantware/model-based-systems-engineer-delft-476293)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 59,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "Python"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: Python; 3.5 yrs fits 3+ yrs; hybrid outside India",
+        "gaps": "",
+        "breakdown": {
+          "title": 0.548,
+          "skills": 0.708,
+          "cloud": 0.5,
+          "experience": 1.0,
+          "seniority": 0.8,
+          "location": 0.35,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [
+          "capped at 59: fewer than 2 matching core skills"
+        ],
+        "closest_target_role": "DevSecOps Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 59 < 60"
+        ],
+        "apply_link": false
+      },
+      "fingerprints": {
+        "url": "8328d5c51b104a110ee4d55b135bb89df3794bf4",
+        "posting_id": "b9c8ecddbfda08f2fe80e3584595f30955604a71",
+        "company_title": "9a6ebe2c61ac88cd1e484cbab72146fb1f3141df",
+        "description": "176dd293bc0b1179c1ca76b5a72e2b8f108617a4"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.nl/jobs/companies/quantware/model-based-systems-engineer-delft-476293"
+      ],
+      "notification": {},
       "evidence_type": "api_description",
       "engagement": "job",
       "contact": {}
